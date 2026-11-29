@@ -1,12 +1,12 @@
 // رسم إطار الريل على canvas (عمودي 1080×1920 أو 4:5 أو مربع أو أفقي). نفس الدالة للمعاينة والتصدير.
-import { detailTarget, tileKey, getTileMap } from './tiles.js?v=mwz88usq';
-import { MED_DISCLAIMER, phrases } from './reel.js?v=mwz88usq';
-import { drawAvatars, drawStudio, mouthAt, avatarWindow } from './avatar.js?v=mwz88usq';
-import { hostOf } from './feeds.js?v=mwz88usq';
-import QR from '../vendor/qrcode/qrcode.mjs?v=mwz88usq';
-import { drawBg } from './bg.js?v=mwz88usq';
-import { cutFrame } from './cutout.js?v=mwz88usq';
-import { drawExplainer } from './explainer.js?v=mwz88usq';
+import { detailTarget, tileKey, getTileMap } from './tiles.js?v=mx26h0qr';
+import { MED_DISCLAIMER, phrases } from './reel.js?v=mx26h0qr';
+import { drawAvatars, drawStudio, mouthAt, avatarWindow } from './avatar.js?v=mx26h0qr';
+import { hostOf } from './feeds.js?v=mx26h0qr';
+import QR from '../vendor/qrcode/qrcode.mjs?v=mx26h0qr';
+import { drawBg } from './bg.js?v=mx26h0qr';
+import { cutFrame } from './cutout.js?v=mx26h0qr';
+import { drawExplainer } from './explainer.js?v=mx26h0qr';
 
 // مقاسات الإخراج. W/H متغيّرين (live binding) والتصدير بيقراهم وقت التصدير
 export const FORMATS = {

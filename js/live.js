@@ -1,12 +1,12 @@
 // وضع اللايف: شاشة بث مستمرة (طابور + دورة خلفية + شاشة انتظار) وبث لعدة منصات عن طريق وسيط محلي (tools/live-relay.mjs)
-import { normalizeReel, buildReelTimeline, allLines, lineKey } from './reel.js?v=mwz88usq';
-import { peekLine, pvOf, TTS_PROVIDERS } from './tts.js?v=mwz88usq';
-import { audioCtx, mixTimeline, decode, SAMPLE_RATE } from './audio.js?v=mwz88usq';
-import { drawFrame, drawSlate, sceneAt, clipSegAt } from './render.js?v=mwz88usq';
-import { loadBg, playBg } from './bg.js?v=mwz88usq';
-import { getBlob } from './mediastore.js?v=mwz88usq';
-import { getSettings } from './storage.js?v=mwz88usq';
-import { ensureSegmenter } from './cutout.js?v=mwz88usq';
+import { normalizeReel, buildReelTimeline, allLines, lineKey } from './reel.js?v=mx26h0qr';
+import { peekLine, pvOf, TTS_PROVIDERS } from './tts.js?v=mx26h0qr';
+import { audioCtx, mixTimeline, decode, SAMPLE_RATE } from './audio.js?v=mx26h0qr';
+import { drawFrame, drawSlate, sceneAt, clipSegAt } from './render.js?v=mx26h0qr';
+import { loadBg, playBg } from './bg.js?v=mx26h0qr';
+import { getBlob } from './mediastore.js?v=mx26h0qr';
+import { getSettings } from './storage.js?v=mx26h0qr';
+import { ensureSegmenter } from './cutout.js?v=mx26h0qr';
 
 // بيجهّز ريل للتشغيل. من غير opts: الصوت من الكاش (من غير رصيد). مع opts.audioMap/manual: من الاستوديو مباشرة (من غير حفظ)
 export async function prepare(raw, opts = {}) {

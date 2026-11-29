@@ -1543,7 +1543,7 @@ export default {
  "بدل صور البحث: البرنامج بيكتب برومبت جاهز لكل مشهد، تنسخه وتولّد بيه في الأداة من اشتراكك، وبعدين ترجّع الملفات هنا مرة واحدة وتتركّب على المشاهد بالترتيب.": "Instead of stock search: the app writes a ready prompt for every scene; copy it, generate in the tool from your subscription, then bring the files back here in one go and they are placed on the scenes in order.",
  "الأسلوب": "Style", "الأداة": "Tool",
  "واقعي سينمائي": "Cinematic realistic", "أنيميشن 2D": "2D animation", "أنيميشن 3D كرتون": "3D cartoon animation", "أرشيفي أبيض وأسود (قديم)": "Black-and-white archival (old)", "موشن جرافيك / إنفوجرافيك": "Motion graphics / infographic", "لوحة مرسومة": "Painted illustration",
- "Google Flow (فيديو Veo)": "Google Flow (Veo video)", "Higgsfield (فيديو)": "Higgsfield (video)", "Gemini (صورة)": "Gemini (image)", "ChatGPT (صورة)": "ChatGPT (image)",
+ "Google Flow (فيديو Veo)": "Google Flow (Veo video)", "Higgsfield (فيديو)": "Higgsfield (video)", "FilmCraft / ArtCraft (فيديو)": "FilmCraft / ArtCraft (video)", "Gemini (صورة)": "Gemini (image)", "ChatGPT (صورة)": "ChatGPT (image)",
  "✍️ اكتب برومبت لكل مشهد": "✍️ Write a prompt for every scene",
  "📋 انسخ كل البرومبتات": "📋 Copy all prompts",
  "↗ افتح الأداة": "↗ Open the tool",
