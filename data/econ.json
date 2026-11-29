@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T18:54:45.310Z",
+ "updated": "2026-11-29T00:35:19.403Z",
  "sources": {
   "bls": {
    "status": "ok",
@@ -19,13 +19,13 @@
   },
   "banks": {
    "status": "partial",
-   "ok": "2026-11-28T18:54:45.310Z",
+   "ok": "2026-11-29T00:35:19.403Z",
    "n": 2,
    "error": "ecb: مفيش بيان في الـ RSS (15 خبر؛ أولهم: Boris Vujčić: Interview with Kurier / Decisions taken by the Governing Council of the EC / ECB Consumer Expectations Survey results – October)"
   },
   "markets": {
    "status": "ok",
-   "ok": "2026-11-28T18:54:45.310Z",
+   "ok": "2026-11-29T00:35:19.403Z",
    "n": 8,
    "error": "stooq 403: <meta charset=utf-8><title>Stooq</title><center style=font-f"
   }
@@ -394,11 +394,11 @@
    "s": "btcusd",
    "label": "البيتكوين",
    "unit": "$",
-   "date": "2026-11-28",
-   "close": 59420.2891,
+   "date": "2026-11-29",
+   "close": 59160.5195,
    "prev": 59866.3711,
-   "chg": -0.75,
-   "wk": -2.93,
+   "chg": -1.18,
+   "wk": -3.35,
    "source": "Yahoo Finance",
    "sourceUrl": "https://finance.yahoo.com/quote/BTC-USD"
   }
