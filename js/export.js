@@ -1,9 +1,9 @@
 // تصدير MP4 سريع بالـ WebCodecs (H.264 + AAC) — بيشتغل في Chrome و Edge
-import { Muxer, ArrayBufferTarget } from '../vendor/mp4-muxer/mp4-muxer.mjs?v=mwz88usq';
-import { SAMPLE_RATE, mixTimeline } from './audio.js?v=mwz88usq';
-import { W, H, drawFrame, setFormat, sceneAt, clipSegAt } from './render.js?v=mwz88usq';
-import { seekBg } from './bg.js?v=mwz88usq';
-import { ensureSegmenter } from './cutout.js?v=mwz88usq';
+import { Muxer, ArrayBufferTarget } from '../vendor/mp4-muxer/mp4-muxer.mjs?v=mx26h0qr';
+import { SAMPLE_RATE, mixTimeline } from './audio.js?v=mx26h0qr';
+import { W, H, drawFrame, setFormat, sceneAt, clipSegAt } from './render.js?v=mx26h0qr';
+import { seekBg } from './bg.js?v=mx26h0qr';
+import { ensureSegmenter } from './cutout.js?v=mx26h0qr';
 
 export const FPS = 30;
 const AVC = ['avc1.640028', 'avc1.4d0028', 'avc1.640032', 'avc1.42e028'];

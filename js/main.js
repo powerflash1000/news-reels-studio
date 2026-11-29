@@ -1,32 +1,32 @@
-import { load, save, getSettings, setSettings, charsUsed, resetElevenSettings, cacheClear, takeList, takeGet, takeDel } from './storage.js?v=mwz88usq';
-import { listReels, getReel, upsertReel, deleteReel, setStatus as setReelStatus, currentId, setCurrentId, buildBackup, applyBackup } from './library.js?v=mwz88usq';
-import { reloadFeeds, runFeedsNow, loadConfig, loadFeeds, timeAgo, hostOf } from './feeds.js?v=mwz88usq';
-import { ensureExFonts, loadIcons, attachIcons, repairBoard, boardTimes, storyWords, scriptTokens, boardPrompt, reviewPrompt, useCustomFont, BOARD_SCHEMA, SCRIPT_STYLE, SCRIPT_SCHEMA, SCENE_TYPES, EX_TPLS } from './explainer.js?v=mwz88usq';
-import { GFX_SFX, gfxSfxOf, newReel, newStory, normalizeReel, isEmptyStory, parseScript, buildReelTimeline, allLines, lineKey, STATUSES, KINDS, TEMPLATES, PROOF_STATUS, newProofSource } from './reel.js?v=mwz88usq';
-import { transcribeWords, alignWords, normWord, similarity } from './align.js?v=mwz88usq';
-import { tagModel, isV4, gemUsage, GEM_FREE_RPD, azRegion, pvOf, TTS_PROVIDERS, TTS_NAMES, AZURE_VOICES, OPENAI_VOICES, OPENAI_TTS_MODELS, OPENAI_STYLE, azureVoicesList, estimatedTiming, speakGroupGemini, isolateVoice, adoptTake, saveWords, speakLine, speakSnippet, prepareText as ttsPrepare, peekLine, voiceFor, usingGemini, GEMINI_VOICES, GEMINI_FEMALE, GEMINI_TTS_MODELS, MODELS, fetchSubscription, lastSubscription, fetchVoices } from './tts.js?v=mwz88usq';
-import { openWordFix } from './wordfix.js?v=mwz88usq';
-import { detectBeats, audioCtx, mixTimeline, Recorder, decode, SAMPLE_RATE, FX_PRESETS, applyFxToBuffer, trimSilence, SegRecorder, concatBuffers, denoise } from './audio.js?v=mwz88usq';
-import { buildSrt, wavBlob, download, zipBlob, tcShort } from './exportfiles.js?v=mwz88usq';
-import { mouthAt, drawPhotoPreview, previewToImage } from './avatar.js?v=mwz88usq';
-import { drawGuide, sceneAt, clipSegAt, drawCover, THUMB_STYLES, drawFrame, FORMATS, setWorld, worldLoaded, toLatinDigits, proofSources } from './render.js?v=mwz88usq';
-import { exportSupport, exportReel } from './export.js?v=mwz88usq';
-import { PROVIDERS, searchAll, fetchBlob, fileFromStockPage, stockSiteOf, imageViaProxy, officialPortraits } from './media.js?v=mwz88usq';
-import { SECTIONS, runAgent, STYLES, inSource, numberInSource } from './agent.js?v=mwz88usq';
-import { cutReady, ensureSegmenter, cornerColor } from './cutout.js?v=mwz88usq';
-import { draftScript, listModels, CLAUDE_MODELS, AI_PROVIDERS, aiJSON, voiceNote } from './draft.js?v=mwz88usq';
-import { localMatches, searchPlaces, searchWide, postalOf } from './geo.js?v=mwz88usq';
-import { detailTarget, loadTileMap } from './tiles.js?v=mwz88usq';
-import { buildPack, compose, summarize, engagement, PLATFORMS, ytTitle, chaptersText, cleanTags, TAG_COUNT } from './publish.js?v=mwz88usq';
-import { putBlob, getBlob, delBlob } from './mediastore.js?v=mwz88usq';
-import { loadBg, playBg, seekBg } from './bg.js?v=mwz88usq';
-import { searchMusic, fetchTrack, musicCredit, MUSIC_SOURCES } from './music.js?v=mwz88usq';
-import { prepare as livePrepare, createEngine, createBroadcaster } from './live.js?v=mwz88usq';
-import { buildIndex, verifyClaim, VERDICT_TXT } from './verify.js?v=mwz88usq';
-import { parseLink, analyzeYouTube, analyzeFile, analyzeText, channelVideos, ytAt, styleYouTube, styleFile, fileSignatures, ideaYouTube, ideaFile, ideaText, ideaAngle } from './external.js?v=mwz88usq';
-import { readUrl, cleanPasted } from './reader.js?v=mwz88usq';
-import { initI18n, ui } from './i18n.js?v=mwz88usq';
-import { loadArchive, storyInfo, films as arFilmsOf, filmsFor, wordCount, onThisDay } from './archive.js?v=mwz88usq';
+import { load, save, getSettings, setSettings, charsUsed, resetElevenSettings, cacheClear, takeList, takeGet, takeDel } from './storage.js?v=mx26h0qr';
+import { listReels, getReel, upsertReel, deleteReel, setStatus as setReelStatus, currentId, setCurrentId, buildBackup, applyBackup } from './library.js?v=mx26h0qr';
+import { reloadFeeds, runFeedsNow, loadConfig, loadFeeds, timeAgo, hostOf } from './feeds.js?v=mx26h0qr';
+import { ensureExFonts, loadIcons, attachIcons, repairBoard, boardTimes, storyWords, scriptTokens, boardPrompt, reviewPrompt, useCustomFont, BOARD_SCHEMA, SCRIPT_STYLE, SCRIPT_SCHEMA, SCENE_TYPES, EX_TPLS } from './explainer.js?v=mx26h0qr';
+import { GFX_SFX, gfxSfxOf, newReel, newStory, normalizeReel, isEmptyStory, parseScript, buildReelTimeline, allLines, lineKey, STATUSES, KINDS, TEMPLATES, PROOF_STATUS, newProofSource } from './reel.js?v=mx26h0qr';
+import { transcribeWords, alignWords, normWord, similarity } from './align.js?v=mx26h0qr';
+import { tagModel, isV4, gemUsage, GEM_FREE_RPD, azRegion, pvOf, TTS_PROVIDERS, TTS_NAMES, AZURE_VOICES, OPENAI_VOICES, OPENAI_TTS_MODELS, OPENAI_STYLE, azureVoicesList, estimatedTiming, speakGroupGemini, isolateVoice, adoptTake, saveWords, speakLine, speakSnippet, prepareText as ttsPrepare, peekLine, voiceFor, usingGemini, GEMINI_VOICES, GEMINI_FEMALE, GEMINI_TTS_MODELS, MODELS, fetchSubscription, lastSubscription, fetchVoices } from './tts.js?v=mx26h0qr';
+import { openWordFix } from './wordfix.js?v=mx26h0qr';
+import { detectBeats, audioCtx, mixTimeline, Recorder, decode, SAMPLE_RATE, FX_PRESETS, applyFxToBuffer, trimSilence, SegRecorder, concatBuffers, denoise } from './audio.js?v=mx26h0qr';
+import { buildSrt, wavBlob, download, zipBlob, tcShort } from './exportfiles.js?v=mx26h0qr';
+import { mouthAt, drawPhotoPreview, previewToImage } from './avatar.js?v=mx26h0qr';
+import { drawGuide, sceneAt, clipSegAt, drawCover, THUMB_STYLES, drawFrame, FORMATS, setWorld, worldLoaded, toLatinDigits, proofSources } from './render.js?v=mx26h0qr';
+import { exportSupport, exportReel } from './export.js?v=mx26h0qr';
+import { PROVIDERS, searchAll, fetchBlob, fileFromStockPage, stockSiteOf, imageViaProxy, officialPortraits } from './media.js?v=mx26h0qr';
+import { SECTIONS, runAgent, STYLES, inSource, numberInSource } from './agent.js?v=mx26h0qr';
+import { cutReady, ensureSegmenter, cornerColor } from './cutout.js?v=mx26h0qr';
+import { draftScript, listModels, CLAUDE_MODELS, AI_PROVIDERS, aiJSON, voiceNote } from './draft.js?v=mx26h0qr';
+import { localMatches, searchPlaces, searchWide, postalOf } from './geo.js?v=mx26h0qr';
+import { detailTarget, loadTileMap } from './tiles.js?v=mx26h0qr';
+import { buildPack, compose, summarize, engagement, PLATFORMS, ytTitle, chaptersText, cleanTags, TAG_COUNT } from './publish.js?v=mx26h0qr';
+import { putBlob, getBlob, delBlob } from './mediastore.js?v=mx26h0qr';
+import { loadBg, playBg, seekBg } from './bg.js?v=mx26h0qr';
+import { searchMusic, fetchTrack, musicCredit, MUSIC_SOURCES } from './music.js?v=mx26h0qr';
+import { prepare as livePrepare, createEngine, createBroadcaster } from './live.js?v=mx26h0qr';
+import { buildIndex, verifyClaim, VERDICT_TXT } from './verify.js?v=mx26h0qr';
+import { parseLink, analyzeYouTube, analyzeFile, analyzeText, channelVideos, ytAt, styleYouTube, styleFile, fileSignatures, ideaYouTube, ideaFile, ideaText, ideaAngle } from './external.js?v=mx26h0qr';
+import { readUrl, cleanPasted } from './reader.js?v=mx26h0qr';
+import { initI18n, ui } from './i18n.js?v=mx26h0qr';
+import { loadArchive, storyInfo, films as arFilmsOf, filmsFor, wordCount, onThisDay } from './archive.js?v=mx26h0qr';
 
 initI18n();
 
@@ -2758,6 +2758,7 @@ var GEN_TOOLS = { // var: renderScenes بيتنادى قبل السطر ده و�
 
   flow: { name: 'Flow', url: 'https://labs.google/fx/tools/flow', video: true },
   higgsfield: { name: 'Higgsfield', url: 'https://higgsfield.ai', video: true },
+  filmcraft: { name: 'FilmCraft', url: 'https://getartcraft.com', video: true },
   gemini: { name: 'Gemini', url: 'https://gemini.google.com/app', video: false },
   chatgpt: { name: 'ChatGPT', url: 'https://chatgpt.com', video: false },
 };
@@ -2825,7 +2826,7 @@ async function mediaFromLink(url) {
   // روابط المشاركة من أدوات التوليد (Flow / Gemini / Higgsfield / ChatGPT…) صفحات محمية بتسجيل دخولك، مش ملفات:
   // المتصفح مش هيقدر يحمّلها من موقع تاني، فلازم الملف ينزل على جهازك الأول
   let host = ''; try { host = new URL(url).hostname.replace(/^www\./, ''); } catch { /* */ }
-  if (/(^|\.)(labs\.google|gemini\.google\.com|aistudio\.google\.com|g\.co|higgsfield\.ai|chatgpt\.com|chat\.openai\.com|sora\.com|sora\.chatgpt\.com|klingai\.com|runwayml\.com|app\.runwayml\.com|midjourney\.com|leonardo\.ai|pika\.art|hailuoai\.video|capcut\.com)$/.test(host))
+  if (/(^|\.)(labs\.google|gemini\.google\.com|aistudio\.google\.com|g\.co|higgsfield\.ai|getartcraft\.com|chatgpt\.com|chat\.openai\.com|sora\.com|sora\.chatgpt\.com|klingai\.com|runwayml\.com|app\.runwayml\.com|midjourney\.com|leonardo\.ai|pika\.art|hailuoai\.video|capcut\.com)$/.test(host))
     throw new Error(`ده رابط مشاركة من ${host}: صفحة محمية بحسابك، مش ملف، فالموقع بيرفض يدّيه لأي برنامج تاني. الحل: افتح الرابط ← دوس زرار التنزيل (⬇ Download) ← وبعدين هنا دوس «📥 حط الملف المولّد» واختار الملف اللي نزل.`);
   // Google Drive: رابط المشاركة بيتحوّل لرابط تنزيل مباشر
   const dm = /drive\.google\.com\/(?:file\/d\/|open\?id=|uc\?(?:export=download&)?id=)([\w-]{20,})/.exec(url);
