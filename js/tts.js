@@ -1,7 +1,7 @@
 // توليد الصوت من ElevenLabs مع توقيت كل كلمة، وكاش لكل سطر
-import { getSettings, addChars, cacheGet, cachePut, sha1, load, save, takePut } from './storage.js?v=mx3hkee3';
-import { decode } from './audio.js?v=mx3hkee3';
-import { estimateWords, stripTags } from './reel.js?v=mx3hkee3';
+import { getSettings, addChars, cacheGet, cachePut, sha1, load, save, takePut } from './storage.js?v=mx3oi8f3';
+import { decode } from './audio.js?v=mx3oi8f3';
+import { estimateWords, stripTags } from './reel.js?v=mx3oi8f3';
 
 const API = 'https://api.elevenlabs.io';
 

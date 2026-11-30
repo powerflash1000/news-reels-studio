@@ -1,32 +1,32 @@
-import { load, save, getSettings, setSettings, charsUsed, resetElevenSettings, cacheClear, takeList, takeGet, takeDel } from './storage.js?v=mx3hkee3';
-import { listReels, getReel, upsertReel, deleteReel, setStatus as setReelStatus, currentId, setCurrentId, buildBackup, applyBackup } from './library.js?v=mx3hkee3';
-import { reloadFeeds, runFeedsNow, loadConfig, loadFeeds, timeAgo, hostOf } from './feeds.js?v=mx3hkee3';
-import { ensureExFonts, loadIcons, attachIcons, repairBoard, boardTimes, storyWords, scriptTokens, boardPrompt, reviewPrompt, useCustomFont, BOARD_SCHEMA, SCRIPT_STYLE, SCRIPT_SCHEMA, SCENE_TYPES, EX_TPLS } from './explainer.js?v=mx3hkee3';
-import { GFX_SFX, gfxSfxOf, newReel, newStory, normalizeReel, isEmptyStory, parseScript, buildReelTimeline, allLines, lineKey, STATUSES, KINDS, TEMPLATES, PROOF_STATUS, newProofSource } from './reel.js?v=mx3hkee3';
-import { transcribeWords, alignWords, normWord, similarity } from './align.js?v=mx3hkee3';
-import { tagModel, isV4, gemUsage, GEM_FREE_RPD, azRegion, pvOf, TTS_PROVIDERS, TTS_NAMES, AZURE_VOICES, OPENAI_VOICES, OPENAI_TTS_MODELS, OPENAI_STYLE, azureVoicesList, estimatedTiming, speakGroupGemini, isolateVoice, adoptTake, saveWords, speakLine, speakSnippet, prepareText as ttsPrepare, peekLine, voiceFor, usingGemini, GEMINI_VOICES, GEMINI_FEMALE, GEMINI_TTS_MODELS, MODELS, fetchSubscription, lastSubscription, fetchVoices } from './tts.js?v=mx3hkee3';
-import { openWordFix } from './wordfix.js?v=mx3hkee3';
-import { detectBeats, audioCtx, mixTimeline, Recorder, decode, SAMPLE_RATE, FX_PRESETS, applyFxToBuffer, trimSilence, SegRecorder, concatBuffers, denoise } from './audio.js?v=mx3hkee3';
-import { buildSrt, wavBlob, download, zipBlob, tcShort } from './exportfiles.js?v=mx3hkee3';
-import { mouthAt, drawPhotoPreview, previewToImage } from './avatar.js?v=mx3hkee3';
-import { drawGuide, sceneAt, clipSegAt, drawCover, THUMB_STYLES, drawFrame, FORMATS, setWorld, worldLoaded, toLatinDigits, proofSources } from './render.js?v=mx3hkee3';
-import { exportSupport, exportReel } from './export.js?v=mx3hkee3';
-import { PROVIDERS, searchAll, fetchBlob, fileFromStockPage, stockSiteOf, imageViaProxy, officialPortraits } from './media.js?v=mx3hkee3';
-import { SECTIONS, runAgent, STYLES, inSource, numberInSource } from './agent.js?v=mx3hkee3';
-import { cutReady, ensureSegmenter, cornerColor } from './cutout.js?v=mx3hkee3';
-import { draftScript, listModels, CLAUDE_MODELS, AI_PROVIDERS, aiJSON, voiceNote } from './draft.js?v=mx3hkee3';
-import { localMatches, searchPlaces, searchWide, postalOf } from './geo.js?v=mx3hkee3';
-import { detailTarget, loadTileMap } from './tiles.js?v=mx3hkee3';
-import { buildPack, compose, summarize, engagement, PLATFORMS, ytTitle, chaptersText, cleanTags, TAG_COUNT } from './publish.js?v=mx3hkee3';
-import { putBlob, getBlob, delBlob } from './mediastore.js?v=mx3hkee3';
-import { loadBg, playBg, seekBg } from './bg.js?v=mx3hkee3';
-import { searchMusic, fetchTrack, musicCredit, MUSIC_SOURCES } from './music.js?v=mx3hkee3';
-import { prepare as livePrepare, createEngine, createBroadcaster } from './live.js?v=mx3hkee3';
-import { buildIndex, verifyClaim, VERDICT_TXT } from './verify.js?v=mx3hkee3';
-import { parseLink, analyzeYouTube, analyzeFile, analyzeText, channelVideos, ytAt, styleYouTube, styleFile, fileSignatures, ideaYouTube, ideaFile, ideaText, ideaAngle } from './external.js?v=mx3hkee3';
-import { readUrl, cleanPasted } from './reader.js?v=mx3hkee3';
-import { initI18n, ui } from './i18n.js?v=mx3hkee3';
-import { loadArchive, storyInfo, films as arFilmsOf, filmsFor, wordCount, onThisDay } from './archive.js?v=mx3hkee3';
+import { load, save, getSettings, setSettings, charsUsed, resetElevenSettings, cacheClear, takeList, takeGet, takeDel } from './storage.js?v=mx3oi8f3';
+import { listReels, getReel, upsertReel, deleteReel, setStatus as setReelStatus, currentId, setCurrentId, buildBackup, applyBackup } from './library.js?v=mx3oi8f3';
+import { reloadFeeds, runFeedsNow, loadConfig, loadFeeds, timeAgo, hostOf } from './feeds.js?v=mx3oi8f3';
+import { ensureExFonts, loadIcons, attachIcons, repairBoard, boardTimes, storyWords, scriptTokens, boardPrompt, reviewPrompt, useCustomFont, BOARD_SCHEMA, SCRIPT_STYLE, SCRIPT_SCHEMA, SCENE_TYPES, EX_TPLS } from './explainer.js?v=mx3oi8f3';
+import { GFX_SFX, gfxSfxOf, newReel, newStory, normalizeReel, isEmptyStory, parseScript, buildReelTimeline, allLines, lineKey, STATUSES, KINDS, TEMPLATES, PROOF_STATUS, newProofSource } from './reel.js?v=mx3oi8f3';
+import { transcribeWords, alignWords, normWord, similarity } from './align.js?v=mx3oi8f3';
+import { tagModel, isV4, gemUsage, GEM_FREE_RPD, azRegion, pvOf, TTS_PROVIDERS, TTS_NAMES, AZURE_VOICES, OPENAI_VOICES, OPENAI_TTS_MODELS, OPENAI_STYLE, azureVoicesList, estimatedTiming, speakGroupGemini, isolateVoice, adoptTake, saveWords, speakLine, speakSnippet, prepareText as ttsPrepare, peekLine, voiceFor, usingGemini, GEMINI_VOICES, GEMINI_FEMALE, GEMINI_TTS_MODELS, MODELS, fetchSubscription, lastSubscription, fetchVoices } from './tts.js?v=mx3oi8f3';
+import { openWordFix } from './wordfix.js?v=mx3oi8f3';
+import { detectBeats, audioCtx, mixTimeline, Recorder, decode, SAMPLE_RATE, FX_PRESETS, applyFxToBuffer, trimSilence, SegRecorder, concatBuffers, denoise } from './audio.js?v=mx3oi8f3';
+import { buildSrt, wavBlob, download, zipBlob, tcShort } from './exportfiles.js?v=mx3oi8f3';
+import { mouthAt, drawPhotoPreview, previewToImage } from './avatar.js?v=mx3oi8f3';
+import { SC_MOVES, SC_MASKS, GRADS, drawGuide, sceneAt, clipSegAt, drawCover, THUMB_STYLES, drawFrame, FORMATS, setWorld, worldLoaded, toLatinDigits, proofSources } from './render.js?v=mx3oi8f3';
+import { exportSupport, exportReel } from './export.js?v=mx3oi8f3';
+import { PROVIDERS, searchAll, fetchBlob, fileFromStockPage, stockSiteOf, imageViaProxy, officialPortraits } from './media.js?v=mx3oi8f3';
+import { SECTIONS, runAgent, STYLES, inSource, numberInSource } from './agent.js?v=mx3oi8f3';
+import { cutReady, ensureSegmenter, cornerColor } from './cutout.js?v=mx3oi8f3';
+import { draftScript, listModels, CLAUDE_MODELS, AI_PROVIDERS, aiJSON, voiceNote } from './draft.js?v=mx3oi8f3';
+import { localMatches, searchPlaces, searchWide, postalOf } from './geo.js?v=mx3oi8f3';
+import { detailTarget, loadTileMap } from './tiles.js?v=mx3oi8f3';
+import { buildPack, compose, summarize, engagement, PLATFORMS, ytTitle, chaptersText, cleanTags, TAG_COUNT } from './publish.js?v=mx3oi8f3';
+import { putBlob, getBlob, delBlob } from './mediastore.js?v=mx3oi8f3';
+import { loadBg, playBg, seekBg } from './bg.js?v=mx3oi8f3';
+import { searchMusic, fetchTrack, musicCredit, MUSIC_SOURCES } from './music.js?v=mx3oi8f3';
+import { prepare as livePrepare, createEngine, createBroadcaster } from './live.js?v=mx3oi8f3';
+import { buildIndex, verifyClaim, VERDICT_TXT } from './verify.js?v=mx3oi8f3';
+import { parseLink, analyzeYouTube, analyzeFile, analyzeText, channelVideos, ytAt, styleYouTube, styleFile, fileSignatures, ideaYouTube, ideaFile, ideaText, ideaAngle } from './external.js?v=mx3oi8f3';
+import { readUrl, cleanPasted } from './reader.js?v=mx3oi8f3';
+import { initI18n, ui } from './i18n.js?v=mx3oi8f3';
+import { loadArchive, storyInfo, films as arFilmsOf, filmsFor, wordCount, onThisDay } from './archive.js?v=mx3oi8f3';
 
 initI18n();
 
@@ -394,6 +394,7 @@ function fillForm() {
   fillAvatars();
   fillCoverSelects();
   refreshCover();
+  fillGrad();
   $('rTitle').value = reel.title || '';
   $('fCat').value = st.category;
   $('fKind').value = st.claimKind;
@@ -2159,7 +2160,7 @@ function renderTlSel() {
   else {
     const [k, a, b] = tlPick.split(':'), si = Number(a), st = reel.stories[si];
     const mv = `<button class="btn" data-tla="prev" type="button">◀ سطر قبل</button><button class="btn" data-tla="next" type="button">سطر بعد ▶</button>`;
-    if (k === 'scene' && st?.scenes?.[b]) { const sc = st.scenes[b]; inner = `<b>🎬 مشهد</b><span class="muted">بيبدأ من السطر ${sc.li + 1}</span>${mv}<button class="btn" data-tla="split" type="button">✂️ قسّم عند المؤشر</button><button class="btn" data-tla="cutl" type="button" title="Q">⇤ شيل اللي قبل المؤشر</button><button class="btn" data-tla="cutr" type="button" title="W">⇥ شيل اللي بعد المؤشر</button><button class="btn" data-tla="hide" type="button" title="H">${sc.off ? '👁 اظهره' : '👁‍🗨 اخفيه'}</button><button class="btn" data-tla="copy" type="button" title="Ctrl+C">📋 انسخه</button><button class="btn" data-tla="open" type="button">افتح في المونتاج</button><button class="btn ghost" data-tla="del" type="button" title="Delete">✕ شيله</button>`; }
+    if (k === 'scene' && st?.scenes?.[b]) { const sc = st.scenes[b]; inner = `<b>🎬 مشهد</b><span class="muted">بيبدأ من السطر ${sc.li + 1}</span>${mv}<button class="btn" data-tla="split" type="button">✂️ قسّم عند المؤشر</button><button class="btn" data-tla="cutl" type="button" title="Q">⇤ شيل اللي قبل المؤشر</button><button class="btn" data-tla="cutr" type="button" title="W">⇥ شيل اللي بعد المؤشر</button><button class="btn" data-tla="hide" type="button" title="H">${sc.off ? '👁 اظهره' : '👁‍🗨 اخفيه'}</button><button class="btn" data-tla="copy" type="button" title="Ctrl+C">📋 انسخه</button><button class="btn" data-tla="fx" type="button">🎛 تأثيرات</button><button class="btn" data-tla="open" type="button">افتح في المونتاج</button><button class="btn ghost" data-tla="del" type="button" title="Delete">✕ شيله</button>`; }
     else if (k === 'clip' && st?.clips?.[b]) { const c = st.clips[b]; inner = `<b>📺 مقطع: ${esc(c.channel || 'من غير اسم')}</b><span class="muted">${c.at >= 0 && c.at < parseScript(st.script).length ? 'قبل السطر ' + (c.at + 1) : 'في آخر الخبر'} • ${((c.out || 0) - (c.in || 0)).toFixed(1)} ث</span>${mv}<button class="btn" data-tla="hide" type="button" title="H">${c.off ? '👁 اظهر الصورة' : '👁‍🗨 اخفي الصورة'}</button><button class="btn" data-tla="mute" type="button" title="U">${c.mute ? '🔊 رجّع الصوت' : '🔇 اكتم الصوت'}</button><button class="btn" data-tla="open" type="button">افتح المقطع</button><button class="btn ghost" data-tla="del" type="button" title="Delete">✕ شيله</button>`; }
     else if (k === 'line' && st) { const l = parseScript(st.script)[b]; inner = `<b>🎙 سطر ${Number(b) + 1}</b><span class="muted" translate="no">${esc(stripTagsLocal(l?.text || '').slice(0, 70))}</span><button class="btn" data-tla="open" type="button">افتحه في كارت الصوت</button>`; }
     else if (k === 'music' && reel.music) inner = `<b>🎵 موسيقى</b><button class="btn" data-tla="mute" type="button" title="U">${reel.music.mute ? '🔊 رجّع الصوت' : '🔇 اكتم الصوت'}</button>`;
@@ -2346,6 +2347,7 @@ $('tlSel').addEventListener('click', e => {
     if (act === 'prev') sc.li = Math.max(0, sc.li - 1);
     if (act === 'next') sc.li = Math.min(Math.max(0, n - 1), sc.li + 1);
     if (act === 'open') { if (cur !== si) { readForm(); cur = si; fillForm(); } return tlOpen('#scList'); }
+    if (act === 'fx') { if (cur !== si) { readForm(); cur = si; fillForm(); } const d = document.querySelector(`[data-scmove="${sc.li}"]`)?.closest('details'); if (d) { d.open = true; d.closest('.card')?.classList.remove('shut'); d.scrollIntoView({ behavior: 'smooth', block: 'center' }); } return; }
     persist(); renderScenes();
   } else if (k === 'clip') {
     const c = st.clips[b]; if (!c) return;
@@ -2642,7 +2644,7 @@ function syncPlayback(st, t) {
   if (pb?.el && Math.abs(pb.el.currentTime - (t - sc.start)) > 0.25) try { pb.el.currentTime = Math.max(0, t - sc.start); } catch { /* لسه بيحمّل */ }
   // فيديو المشهد بيبدأ من media.in (صفحة الميديا) ويتعاد لو أقصر من الكلام
   const sb = scId && !sc.cur.media.presenter && bgs.get(scId);
-  if (sb?.el && sb.duration && !clipId) { const w = ((sc.cur.media.in || 0) + t - sc.start) % sb.duration; if (Math.abs(sb.el.currentTime - w) > 0.4) try { sb.el.currentTime = Math.max(0, w); } catch { /* لسه بيحمّل */ } }
+  if (sb?.el && sb.duration && !clipId) { const sp = sc.cur.speed || 1; if (sb.el.playbackRate !== sp) sb.el.playbackRate = sp; const w = ((sc.cur.media.in || 0) + (t - sc.start) * sp) % sb.duration; if (Math.abs(sb.el.currentTime - w) > 0.4) try { sb.el.currentTime = Math.max(0, w); } catch { /* لسه بيحمّل */ } }
 }
 
 // ===== 📺 مقاطع القنوات للتعليق: story.clips = [{id, title, channel, date, in, out, at, say}] =====
@@ -2931,9 +2933,48 @@ function renderScenes() {
       <div class="scoffbox" data-scobox="${sc.li}" hidden><div class="row" style="margin:2px 0"><input data-sconame="${sc.li}" dir="auto" placeholder="اسم الشخصية بالإنجليزي (Donald Trump، Barack Obama، Pete Hegseth…)"><button class="btn pri" data-scogo="${sc.li}" type="button">دوّر على صورة رسمية</button></div><div class="scogrid" data-scogrid="${sc.li}"></div></div>
       <div class="row sclinkbox" data-sclbox="${sc.li}" style="margin:2px 0" hidden><input data-sclurl="${sc.li}" dir="ltr" placeholder="https://… رابط صورة أو فيديو، أو لينك صفحة منتج/بوست (البرنامج يسحب صورتها)"><input data-sclcredit="${sc.li}" dir="auto" placeholder="الحقوق: اسم الموقع أو الشركة" style="max-width:190px"><button class="btn pri" data-sclgo="${sc.li}" type="button">حمّل</button></div>
       ${sc.media?.credit ? `<span class="muted" translate="no">${esc(sc.media.credit.slice(0, 80))}</span>` : ''}
+      ${sc.media && !sc.media.none && !sc.media.presenter ? scFxHtml(sc) : ''}
       ${sc.gen?.prompt ? `<textarea class="gp" data-scgp="${sc.li}" dir="ltr" translate="no">${esc(sc.gen.prompt)}</textarea><div class="row" style="margin:2px 0"><button class="btn" data-scgcopy="${sc.li}" type="button">📋 انسخ</button><button class="btn" data-scgopen="${sc.li}" type="button">↗ انسخ وافتح ${esc(GEN_TOOLS[sc.gen.tool]?.name || '')}</button><label class="btn file">📥 حط الملف المولّد<input data-scaifile="${sc.li}" type="file" accept="image/*,video/*" hidden></label></div>` : ''}</div></div>`;
   }).join('') : '';
 }
+// 🎛 تأثيرات المشهد: حركة (نقطة بداية ونهاية)، قناع، دمج مع الخلفية، سرعة الفيديو
+var SC_MOVE_TXT = { none: 'كن بيرنز العادي', zin: 'زووم دخول', zout: 'زووم خروج', left: 'يمين ← شمال', right: 'شمال ← يمين', up: 'لفوق', down: 'لتحت', pip: 'صورة صغيرة في النص', fadein: 'ظهور تدريجي', pop: 'تطلع بنطة', custom: 'مخصص' };
+var SC_MASK_TXT = { none: 'من غير', bars: 'شرايط سينما', circle: 'دايرة', diamond: 'معيّن', heart: 'قلب', star: 'نجمة', split: 'نص الشاشة اللي فوق', text: 'جوه كلمة' };
+var SC_BLEND_TXT = { normal: 'عادي', multiply: 'Multiply (يغمّق)', screen: 'Screen (ينوّر)', overlay: 'Overlay', 'soft-light': 'Soft light', lighten: 'Lighten', darken: 'Darken', difference: 'Difference' };
+function scFxHtml(sc) {
+  const on = sc.kf || (sc.mask && sc.mask !== 'none') || (sc.blend && sc.blend !== 'normal') || (sc.speed && sc.speed !== 1);
+  const opt = (obj, v) => Object.entries(obj).map(([k, t]) => `<option value="${k}"${k === v ? ' selected' : ''}>${t}</option>`).join('');
+  const mv = sc.kf ? sc.move || 'custom' : 'none', A = { s: 1, x: 0, y: 0, o: 1, ...sc.kf?.a }, B = { s: 1, x: 0, y: 0, o: 1, ...sc.kf?.b };
+  const num = (pt, k, v, f, mn, mx) => `<input type="number" data-sckf="${sc.li}|${pt}|${k}" value="${Math.round(v * f)}" min="${mn}" max="${mx}" step="5">`;
+  const kfRow = (pt, P, lab) => `<div class="row kfrow"><b>${lab}</b><label class="inl">حجم % ${num(pt, 's', P.s, 100, 10, 400)}</label><label class="inl">يمين/شمال % ${num(pt, 'x', P.x, 100, -100, 100)}</label><label class="inl">فوق/تحت % ${num(pt, 'y', P.y, 100, -100, 100)}</label><label class="inl">ظهور % ${num(pt, 'o', P.o, 100, 0, 100)}</label></div>`;
+  return `<details class="scfx"${on ? ' open' : ''}><summary>🎛 تأثيرات المشهد${on ? ' •' : ''}</summary>
+    <div class="row"><label class="inl">🎯 الحركة <select data-scmove="${sc.li}">${opt(SC_MOVE_TXT, mv)}</select></label>${sc.kf ? `<label class="inl">النعومة <select data-scease="${sc.li}">${opt({ linear: 'ثابتة', ease: 'ناعمة', out: 'سريعة وبعدين تهدى' }, sc.kf.ease || 'ease')}</select></label>` : ''}</div>
+    ${sc.kf ? kfRow('a', A, '⏮ أول المشهد') + kfRow('b', B, '⏭ آخر المشهد') : ''}
+    <div class="row"><label class="inl">✂️ القناع <select data-scmask="${sc.li}">${opt(SC_MASK_TXT, sc.mask || 'none')}</select></label>${sc.mask === 'text' ? `<input data-scmtext="${sc.li}" value="${esc(sc.maskText || '')}" dir="auto" placeholder="الكلمة اللي الفيديو يبان جواها" style="max-width:200px">` : ''}
+    <label class="inl">🌗 الدمج <select data-scblend="${sc.li}">${opt(SC_BLEND_TXT, sc.blend || 'normal')}</select></label>
+    ${sc.media.kind === 'video' ? `<label class="inl">⏩ السرعة <select data-scspeed="${sc.li}">${[0.25, 0.5, 0.75, 1, 1.5, 2, 3].map(v => `<option value="${v}"${v === (sc.speed || 1) ? ' selected' : ''}>${v}×</option>`).join('')}</select></label>` : ''}</div>
+    <p class="muted">الحجم أقل من ١٠٠٪ أو القناع أو الدمج = خلفية الخبر بتبان ورا المشهد.</p></details>`;
+}
+function scFxChange(e) {
+  const t = e.target, d = t.dataset, key = d.scmove ?? d.scease ?? d.scmask ?? d.scmtext ?? d.scblend ?? d.scspeed ?? d.sckf;
+  if (key == null) return false;
+  const li = Number(String(key).split('|')[0]), sc = (story().scenes || []).find(x => x.li === li); if (!sc) return true;
+  if (d.scmove != null) { const k = t.value; if (k === 'none') { delete sc.kf; delete sc.move; } else if (k === 'custom') { sc.kf = sc.kf || { a: { s: 1 }, b: { s: 1.2 }, ease: 'ease' }; sc.move = 'custom'; } else { sc.kf = { ...JSON.parse(JSON.stringify(SC_MOVES[k])), ease: sc.kf?.ease || 'ease' }; sc.move = k; } }
+  else if (d.scease != null && sc.kf) sc.kf.ease = t.value;
+  else if (d.scmask != null) { sc.mask = t.value; if (sc.mask === 'text' && !sc.maskText) sc.maskText = (story().headline || '').split(/\s+/)[0] || ''; }
+  else if (d.scmtext != null) sc.maskText = t.value;
+  else if (d.scblend != null) sc.blend = t.value;
+  else if (d.scspeed != null) sc.speed = Number(t.value) || 1;
+  else if (d.sckf != null) { const [, pt, k] = d.sckf.split('|'); sc.kf = sc.kf || { a: {}, b: {}, ease: 'ease' }; (sc.kf[pt] ||= {})[k] = (Number(t.value) || 0) / 100; sc.move = 'custom'; }
+  persist(); updateInfo(); redraw(tlSeek || undefined);
+  if (e.type === 'change' && (d.scmove != null || d.scmask != null)) renderScenes();
+  return true;
+}
+// 🌈 خلفية التدرّج
+function fillGrad() { const g = story().grad || {}; $('grOn').checked = !!g.on; $('grA').value = g.a || '#1d2b64'; $('grB').value = g.b || '#f8cdda'; $('grAng').value = String(g.ang ?? 135); $('grPre').value = ''; }
+function gradSave() { const st = story(); st.grad = { on: $('grOn').checked, a: $('grA').value, b: $('grB').value, ang: Number($('grAng').value) || 135 }; persist(); redraw(); }
+['grOn', 'grA', 'grB', 'grAng'].forEach(id => $(id).addEventListener('input', gradSave));
+$('grPre').addEventListener('change', () => { const g = GRADS[$('grPre').value]; if (!g) return; $('grA').value = g[0]; $('grB').value = g[1]; $('grOn').checked = true; gradSave(); });
 async function ensureSceneBgs() {
   let changed = false;
   for (const st of reel.stories) for (const sc of st.scenes || []) {
@@ -3241,9 +3282,10 @@ $('scList').addEventListener('paste', async e => {
   try { await sceneFromBlob(sc, img.getAsFile()); $('scMsg').textContent = '✅ اتحطت الصورة المنسوخة في المشهد.'; persist(); renderScenes(); redraw(); }
   catch (err) { $('scMsg').textContent = '❌ ' + (err.message || err); }
 });
-$('scList').addEventListener('input', e => { const li = e.target.dataset?.scgp; if (li == null) return; const sc = (story().scenes || []).find(x => x.li === Number(li)); if (sc?.gen) { sc.gen.prompt = e.target.value; persist(); } });
+$('scList').addEventListener('input', e => { if (e.target.dataset?.sckf != null || e.target.dataset?.scmtext != null) return void scFxChange(e); const li = e.target.dataset?.scgp; if (li == null) return; const sc = (story().scenes || []).find(x => x.li === Number(li)); if (sc?.gen) { sc.gen.prompt = e.target.value; persist(); } });
 $('scList').addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.matches('[data-scq]')) e.target.closest('.scrow').querySelector('[data-scnext]').click(); if (e.key === 'Enter' && e.target.matches('[data-sclurl],[data-sclcredit]')) e.target.closest('.sclinkbox').querySelector('[data-sclgo]').click(); if (e.key === 'Enter' && e.target.matches('[data-sconame]')) e.target.closest('.scoffbox').querySelector('[data-scogo]').click(); });
 $('scList').addEventListener('change', async e => {
+  if (scFxChange(e)) return;
   if (e.target.matches?.('[data-sctr]')) { const sc = (story().scenes || []).find(x => x.li === Number(e.target.dataset.sctr)); if (sc) { sc.tr = e.target.value; persist(); } return; }
   const ai = e.target.matches?.('[data-scaifile]');
   const f = (e.target.matches?.('[data-scfile]') || ai) && e.target.files[0];

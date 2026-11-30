@@ -1,12 +1,12 @@
 // رسم إطار الريل على canvas (عمودي 1080×1920 أو 4:5 أو مربع أو أفقي). نفس الدالة للمعاينة والتصدير.
-import { detailTarget, tileKey, getTileMap } from './tiles.js?v=mx3hkee3';
-import { MED_DISCLAIMER, phrases } from './reel.js?v=mx3hkee3';
-import { drawAvatars, drawStudio, mouthAt, avatarWindow } from './avatar.js?v=mx3hkee3';
-import { hostOf } from './feeds.js?v=mx3hkee3';
-import QR from '../vendor/qrcode/qrcode.mjs?v=mx3hkee3';
-import { drawBg } from './bg.js?v=mx3hkee3';
-import { cutFrame } from './cutout.js?v=mx3hkee3';
-import { drawExplainer } from './explainer.js?v=mx3hkee3';
+import { detailTarget, tileKey, getTileMap } from './tiles.js?v=mx3oi8f3';
+import { MED_DISCLAIMER, phrases } from './reel.js?v=mx3oi8f3';
+import { drawAvatars, drawStudio, mouthAt, avatarWindow } from './avatar.js?v=mx3oi8f3';
+import { hostOf } from './feeds.js?v=mx3oi8f3';
+import QR from '../vendor/qrcode/qrcode.mjs?v=mx3oi8f3';
+import { drawBg } from './bg.js?v=mx3oi8f3';
+import { cutFrame } from './cutout.js?v=mx3oi8f3';
+import { drawExplainer } from './explainer.js?v=mx3oi8f3';
 
 // مقاسات الإخراج. W/H متغيّرين (live binding) والتصدير بيقراهم وقت التصدير
 export const FORMATS = {
@@ -105,6 +105,14 @@ function hexA(hex, a) {
   return `rgba(${n >> 16},${(n >> 8) & 255},${n & 255},${a})`;
 }
 
+// 🌈 خلفية تدرّج للخبر (لو مفيش صورة/مشهد بتبان هي)
+export const GRADS = { sunset: ['#ff7e5f', '#6a1b9a'], ocean: ['#00c6ff', '#0b1f6a'], fire: ['#f12711', '#f5af19'], forest: ['#134e5e', '#71b280'], night: ['#0f2027', '#2c5364'], gold: ['#b8860b', '#1a1200'], royal: ['#141e30', '#7b2ff7'], news: ['#7f0000', '#0b1020'] };
+function gradBg(ctx, g) {
+  const a = ((Number(g.ang) || 135) * Math.PI) / 180, R2 = Math.hypot(W, H) / 2, cx = W / 2, cy = H / 2;
+  const gr = ctx.createLinearGradient(cx - Math.cos(a) * R2, cy - Math.sin(a) * R2, cx + Math.cos(a) * R2, cy + Math.sin(a) * R2);
+  gr.addColorStop(0, g.a || '#1d2b64'); gr.addColorStop(1, g.b || '#f8cdda');
+  ctx.save(); ctx.fillStyle = gr; ctx.fillRect(0, 0, W, H); ctx.restore();
+}
 function background(ctx, color) {
   const g = ctx.createLinearGradient(0, 0, 0, H);
   g.addColorStop(0, '#0b1020');
@@ -1333,7 +1341,7 @@ export function sceneAt(st, t, idx) {
 }
 // حركة «كن بيرنز»: تكبير بطيء وإزاحة، واتجاهها بيتبدّل من مشهد للتاني
 // media.presenter = فيديو ظهورك (lip-sync): من غير تعتيم ولا حركة. media.none = رجوع لخلفية الخبر العادية
-function drawScene(ctx, bg, m, p, k, dim, storyBg, storyMedia) {
+function drawScene(ctx, bg, m, p, k, dim, storyBg, storyMedia, sc = null) {
   if (m.none) { if (storyBg) drawBg(ctx, storyBg, W, H, dim, storyMedia); return; }
   if (m.presenter) {
     // ✂️ الخلفية متشالة: خلفية الخبر وراك، وإنت واقف تحت (يمين/نص/شمال) بالحجم المختار
@@ -1351,7 +1359,52 @@ function drawScene(ctx, bg, m, p, k, dim, storyBg, storyMedia) {
     return;
   }
   const dir = k % 2 ? -1 : 1;
-  drawBg(ctx, bg, W, H, dim, { ...m, fit: m.fit || 'cover', zoom: (m.zoom || 1) * (1.04 + 0.1 * p), fx: (m.fx ?? 0.5) + dir * 0.12 * (p - 0.5), fy: (m.fy ?? 0.5) - 0.06 * (p - 0.5) });
+  const kb = { ...m, fit: m.fit || 'cover', zoom: (m.zoom || 1) * (1.04 + 0.1 * p), fx: (m.fx ?? 0.5) + dir * 0.12 * (p - 0.5), fy: (m.fy ?? 0.5) - 0.06 * (p - 0.5) };
+  const mask = sc?.mask && sc.mask !== 'none' ? sc.mask : '', blend = sc?.blend && sc.blend !== 'normal' ? sc.blend : '';
+  if (!sc?.kf && !mask && !blend) return drawBg(ctx, bg, W, H, dim, kb);
+  // 🎛 تأثيرات المشهد: الحركة (Keyframes) + القناع + الدمج — المشهد بيترسم في كانفس جانبي وبعدين يتركّب فوق خلفية الخبر
+  const v = sc.kf ? kfAt(sc.kf, p) : { s: 1, x: 0, y: 0, o: 1 };
+  const oc = scOff(), o = oc.getContext('2d');
+  o.setTransform(1, 0, 0, 1, 0, 0); o.globalCompositeOperation = 'source-over'; o.globalAlpha = 1; o.clearRect(0, 0, W, H);
+  o.save(); o.translate(W / 2 + v.x * W, H / 2 + v.y * H); o.scale(v.s, v.s); o.translate(-W / 2, -H / 2);
+  drawBg(o, bg, W, H, dim, sc.kf ? { ...m, fit: m.fit || 'cover' } : kb);
+  o.restore();
+  if (mask && mask !== 'bars') { o.globalCompositeOperation = 'destination-in'; o.fillStyle = '#fff'; maskShape(o, mask, sc.maskText); o.globalCompositeOperation = 'source-over'; }
+  if ((v.s < 1 || v.o < 1 || mask || blend) && storyBg) drawBg(ctx, storyBg, W, H, dim, storyMedia);
+  ctx.save(); ctx.globalAlpha *= Math.max(0, Math.min(1, v.o)); if (blend) ctx.globalCompositeOperation = blend;
+  ctx.drawImage(oc, 0, 0); ctx.restore();
+  if (mask && !['bars', 'split', 'text'].includes(mask)) { ctx.save(); ctx.strokeStyle = 'rgba(255,255,255,.85)'; ctx.lineWidth = 6; maskShape(ctx, mask, '', true); ctx.restore(); }
+  if (mask === 'bars') { ctx.save(); ctx.fillStyle = '#000'; const bh = H * (L.vert ? 0.11 : 0.12); ctx.fillRect(0, 0, W, bh); ctx.fillRect(0, H - bh, W, bh); ctx.restore(); }
+}
+// حركة الصورة من نقطة البداية (a) لنقطة النهاية (b): s = حجم، x/y = إزاحة كنسبة من الشاشة، o = شفافية
+export const SC_MOVES = {
+  zin: { a: { s: 1 }, b: { s: 1.3 } }, zout: { a: { s: 1.3 }, b: { s: 1 } },
+  left: { a: { s: 1.2, x: 0.08 }, b: { s: 1.2, x: -0.08 } }, right: { a: { s: 1.2, x: -0.08 }, b: { s: 1.2, x: 0.08 } },
+  up: { a: { s: 1.2, y: 0.06 }, b: { s: 1.2, y: -0.06 } }, down: { a: { s: 1.2, y: -0.06 }, b: { s: 1.2, y: 0.06 } },
+  pip: { a: { s: 0.62 }, b: { s: 0.66 } }, fadein: { a: { o: 0, s: 1.05 }, b: { o: 1, s: 1 } }, pop: { a: { s: 0.4, o: 0 }, b: { s: 1, o: 1 } },
+};
+function kfAt(kf, p) {
+  const q = Math.max(0, Math.min(1, p)), e = kf.ease === 'ease' ? q * q * (3 - 2 * q) : kf.ease === 'out' ? 1 - (1 - q) ** 3 : q;
+  const A = { s: 1, x: 0, y: 0, o: 1, ...kf.a }, B = { s: 1, x: 0, y: 0, o: 1, ...kf.b }, f = k => A[k] + (B[k] - A[k]) * e;
+  return { s: Math.max(0.05, f('s')), x: f('x'), y: f('y'), o: f('o') };
+}
+let scOffC = null;
+function scOff() { if (!scOffC || scOffC.width !== W || scOffC.height !== H) { scOffC = typeof OffscreenCanvas !== 'undefined' ? new OffscreenCanvas(W, H) : Object.assign(document.createElement('canvas'), { width: W, height: H }); } return scOffC; }
+export const SC_MASKS = ['none', 'bars', 'circle', 'diamond', 'heart', 'star', 'split', 'text'];
+function maskShape(c, kind, text, stroke = false) {
+  const cx = W / 2, cy = H * (L.vert ? 0.42 : 0.5), r = Math.min(W, H) * 0.42;
+  c.beginPath();
+  if (kind === 'circle') c.arc(cx, cy, r, 0, Math.PI * 2);
+  else if (kind === 'diamond') { c.moveTo(cx, cy - r * 1.15); c.lineTo(cx + r, cy); c.lineTo(cx, cy + r * 1.15); c.lineTo(cx - r, cy); c.closePath(); }
+  else if (kind === 'heart') { const s = r * 1.05; c.moveTo(cx, cy + s * 0.9); c.bezierCurveTo(cx - s * 1.5, cy - s * 0.1, cx - s * 0.75, cy - s * 1.15, cx, cy - s * 0.45); c.bezierCurveTo(cx + s * 0.75, cy - s * 1.15, cx + s * 1.5, cy - s * 0.1, cx, cy + s * 0.9); c.closePath(); }
+  else if (kind === 'star') { for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + (i * Math.PI) / 5, rr = i % 2 ? r * 0.45 : r * 1.05; c.lineTo(cx + Math.cos(a) * rr, cy + Math.sin(a) * rr); } c.closePath(); }
+  else if (kind === 'split') c.rect(0, 0, W, H / 2);
+  else if (kind === 'text') {
+    const t = String(text || '').trim() || '؟'; let fs = Math.min(W, H) * 0.42;
+    c.font = `900 ${fs}px Cairo, sans-serif`; const w = c.measureText(t).width; if (w > W * 0.92) { fs *= (W * 0.92) / w; c.font = `900 ${fs}px Cairo, sans-serif`; }
+    c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(t, cx, cy); return;
+  }
+  if (stroke) c.stroke(); else c.fill();
 }
 
 // 📊 جرافيكس على الكلام: story.gfx = [{li, type: count|year|pct|text, value, unit, label}]
@@ -1478,6 +1531,7 @@ export function drawFrame(ctx, st, t, opts = {}) {
   const c = { ...st, story, cat, k: Math.max(0, kr), n: real.length, t, local: ent ? t - ent.start : t };
   if (opts.settled) c.local = Math.max(c.local, 3.5);
   background(ctx, lerpHex(prev.color, cat.color, fade));
+  if (story.grad?.on) gradBg(ctx, story.grad);
   const bg = st.bgs?.get(story.id);
   const sc = sceneAt(st, t, idx);
   const dimS = story.media?.dim ?? 0.5;
@@ -1489,8 +1543,8 @@ export function drawFrame(ctx, st, t, opts = {}) {
   if (sc) {
     const p = Math.min(1, Math.max(0, (t - sc.start) / Math.max(1, sc.end - sc.start)));
     const fin = opts.settled ? 1 : Math.min(1, Math.max(0, (t - sc.start) / 0.45));
-    const dPrev = () => drawScene(ctx, st.bgs.get(sc.prev.media.id), sc.prev.media, 1, sc.k - 1, dimS, bg, story.media);
-    const dCur = () => drawScene(ctx, st.bgs.get(sc.cur.media.id), sc.cur.media, p, sc.k, dimS, bg, story.media);
+    const dPrev = () => drawScene(ctx, st.bgs.get(sc.prev.media.id), sc.prev.media, 1, sc.k - 1, dimS, bg, story.media, sc.prev);
+    const dCur = () => drawScene(ctx, st.bgs.get(sc.cur.media.id), sc.cur.media, p, sc.k, dimS, bg, story.media, sc.cur);
     if (sc.prev && fin < 1) drawTrans(ctx, sc.cur.tr && sc.cur.tr !== 'auto' ? sc.cur.tr : st.reel.tr || 'fade', fin, dPrev, dCur);
     else dCur();
     ctx.globalAlpha = 1;

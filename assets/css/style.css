@@ -433,3 +433,12 @@ dialog.tldlg[open] { display: flex; }
 .kbtab { border-collapse: collapse; width: 100%; font-size: 14px; }
 .kbtab td { padding: 4px 6px; border-bottom: 1px solid rgba(255,255,255,.08); }
 .kbtab kbd { background: #2a3045; border: 1px solid #444c66; border-radius: 4px; padding: 1px 6px; font-family: inherit; font-size: 12px; }
+
+/* 🎛 تأثيرات المشهد + 🌈 تدرّج */
+.scrow details.scfx { margin: 4px 0; border: 1px dashed var(--line); border-radius: 8px; padding: 2px 8px; }
+.scrow details.scfx summary { cursor: pointer; font-size: 13px; color: #c4b5fd; }
+.scrow details.scfx .row { gap: 6px; margin: 4px 0; flex-wrap: wrap; }
+.scrow details.scfx input[type=number] { width: 62px; }
+.scrow details.scfx .kfrow b { font-size: 12px; min-width: 80px; }
+.grrow { gap: 6px; flex-wrap: wrap; align-items: center; }
+.grrow input[type=color] { width: 38px; height: 30px; padding: 0; border: none; background: none; }

@@ -1,5 +1,5 @@
 // تبويب الأرشيف: قصص تاريخية مختارة (ويكيبيديا) + أفلام وجرايد قديمة جاهزة للتصفح (Internet Archive) من غير بحث
-import { archiveBrowse } from './media.js?v=mx3hkee3';
+import { archiveBrowse } from './media.js?v=mx3oi8f3';
 
 let data = null;
 export async function loadArchive() {
