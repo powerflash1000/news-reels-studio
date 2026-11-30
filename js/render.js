@@ -1,12 +1,12 @@
 // رسم إطار الريل على canvas (عمودي 1080×1920 أو 4:5 أو مربع أو أفقي). نفس الدالة للمعاينة والتصدير.
-import { detailTarget, tileKey, getTileMap } from './tiles.js?v=mx26h0qr';
-import { MED_DISCLAIMER, phrases } from './reel.js?v=mx26h0qr';
-import { drawAvatars, drawStudio, mouthAt, avatarWindow } from './avatar.js?v=mx26h0qr';
-import { hostOf } from './feeds.js?v=mx26h0qr';
-import QR from '../vendor/qrcode/qrcode.mjs?v=mx26h0qr';
-import { drawBg } from './bg.js?v=mx26h0qr';
-import { cutFrame } from './cutout.js?v=mx26h0qr';
-import { drawExplainer } from './explainer.js?v=mx26h0qr';
+import { detailTarget, tileKey, getTileMap } from './tiles.js?v=mx3hkee3';
+import { MED_DISCLAIMER, phrases } from './reel.js?v=mx3hkee3';
+import { drawAvatars, drawStudio, mouthAt, avatarWindow } from './avatar.js?v=mx3hkee3';
+import { hostOf } from './feeds.js?v=mx3hkee3';
+import QR from '../vendor/qrcode/qrcode.mjs?v=mx3hkee3';
+import { drawBg } from './bg.js?v=mx3hkee3';
+import { cutFrame } from './cutout.js?v=mx3hkee3';
+import { drawExplainer } from './explainer.js?v=mx3hkee3';
 
 // مقاسات الإخراج. W/H متغيّرين (live binding) والتصدير بيقراهم وقت التصدير
 export const FORMATS = {
@@ -1307,7 +1307,7 @@ function thumbStyle(ctx, c, th, bg, bm) {
 // بترجع المشهد الحالي واللي قبله (للتلاشي) ووقت البداية والنهاية
 export function sceneAt(st, t, idx) {
   const story = st.reel.stories[idx];
-  const list = (story?.scenes || []).filter(x => x.media && (x.media.none || st.bgs?.has(x.media.id))).sort((a, b) => a.li - b.li);
+  const list = (story?.scenes || []).filter(x => x.media && !x.off && (x.media.none || st.bgs?.has(x.media.id))).sort((a, b) => a.li - b.li);
   if (!list.length) return null;
   const segs = st.tl.segs.filter(s => s.storyIdx === idx && !s.clip);
   if (!segs.length) return null;
@@ -1557,7 +1557,7 @@ export function drawFrame(ctx, st, t, opts = {}) {
 export function clipSegAt(st, t) { return st.tl.segs.find(s => s.clip && t >= s.start && t < s.end) || null; }
 function clipLayer(ctx, c, t) {
   const seg = clipSegAt(c, t);
-  if (!seg) return;
+  if (!seg || seg.clip.off) return; // 👁 مخفي من التايم لاين: الصوت بس
   const cl = seg.clip, v = c.bgs?.get(cl.id);
   const U = RTL ? ctx : wrapCtx(ctx, true), D = RTL ? ctx : wrapCtx(ctx, false);
   const fin = Math.min(1, (t - seg.start) / 0.25);

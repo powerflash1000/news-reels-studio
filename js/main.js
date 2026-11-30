@@ -1,32 +1,32 @@
-import { load, save, getSettings, setSettings, charsUsed, resetElevenSettings, cacheClear, takeList, takeGet, takeDel } from './storage.js?v=mx26h0qr';
-import { listReels, getReel, upsertReel, deleteReel, setStatus as setReelStatus, currentId, setCurrentId, buildBackup, applyBackup } from './library.js?v=mx26h0qr';
-import { reloadFeeds, runFeedsNow, loadConfig, loadFeeds, timeAgo, hostOf } from './feeds.js?v=mx26h0qr';
-import { ensureExFonts, loadIcons, attachIcons, repairBoard, boardTimes, storyWords, scriptTokens, boardPrompt, reviewPrompt, useCustomFont, BOARD_SCHEMA, SCRIPT_STYLE, SCRIPT_SCHEMA, SCENE_TYPES, EX_TPLS } from './explainer.js?v=mx26h0qr';
-import { GFX_SFX, gfxSfxOf, newReel, newStory, normalizeReel, isEmptyStory, parseScript, buildReelTimeline, allLines, lineKey, STATUSES, KINDS, TEMPLATES, PROOF_STATUS, newProofSource } from './reel.js?v=mx26h0qr';
-import { transcribeWords, alignWords, normWord, similarity } from './align.js?v=mx26h0qr';
-import { tagModel, isV4, gemUsage, GEM_FREE_RPD, azRegion, pvOf, TTS_PROVIDERS, TTS_NAMES, AZURE_VOICES, OPENAI_VOICES, OPENAI_TTS_MODELS, OPENAI_STYLE, azureVoicesList, estimatedTiming, speakGroupGemini, isolateVoice, adoptTake, saveWords, speakLine, speakSnippet, prepareText as ttsPrepare, peekLine, voiceFor, usingGemini, GEMINI_VOICES, GEMINI_FEMALE, GEMINI_TTS_MODELS, MODELS, fetchSubscription, lastSubscription, fetchVoices } from './tts.js?v=mx26h0qr';
-import { openWordFix } from './wordfix.js?v=mx26h0qr';
-import { detectBeats, audioCtx, mixTimeline, Recorder, decode, SAMPLE_RATE, FX_PRESETS, applyFxToBuffer, trimSilence, SegRecorder, concatBuffers, denoise } from './audio.js?v=mx26h0qr';
-import { buildSrt, wavBlob, download, zipBlob, tcShort } from './exportfiles.js?v=mx26h0qr';
-import { mouthAt, drawPhotoPreview, previewToImage } from './avatar.js?v=mx26h0qr';
-import { drawGuide, sceneAt, clipSegAt, drawCover, THUMB_STYLES, drawFrame, FORMATS, setWorld, worldLoaded, toLatinDigits, proofSources } from './render.js?v=mx26h0qr';
-import { exportSupport, exportReel } from './export.js?v=mx26h0qr';
-import { PROVIDERS, searchAll, fetchBlob, fileFromStockPage, stockSiteOf, imageViaProxy, officialPortraits } from './media.js?v=mx26h0qr';
-import { SECTIONS, runAgent, STYLES, inSource, numberInSource } from './agent.js?v=mx26h0qr';
-import { cutReady, ensureSegmenter, cornerColor } from './cutout.js?v=mx26h0qr';
-import { draftScript, listModels, CLAUDE_MODELS, AI_PROVIDERS, aiJSON, voiceNote } from './draft.js?v=mx26h0qr';
-import { localMatches, searchPlaces, searchWide, postalOf } from './geo.js?v=mx26h0qr';
-import { detailTarget, loadTileMap } from './tiles.js?v=mx26h0qr';
-import { buildPack, compose, summarize, engagement, PLATFORMS, ytTitle, chaptersText, cleanTags, TAG_COUNT } from './publish.js?v=mx26h0qr';
-import { putBlob, getBlob, delBlob } from './mediastore.js?v=mx26h0qr';
-import { loadBg, playBg, seekBg } from './bg.js?v=mx26h0qr';
-import { searchMusic, fetchTrack, musicCredit, MUSIC_SOURCES } from './music.js?v=mx26h0qr';
-import { prepare as livePrepare, createEngine, createBroadcaster } from './live.js?v=mx26h0qr';
-import { buildIndex, verifyClaim, VERDICT_TXT } from './verify.js?v=mx26h0qr';
-import { parseLink, analyzeYouTube, analyzeFile, analyzeText, channelVideos, ytAt, styleYouTube, styleFile, fileSignatures, ideaYouTube, ideaFile, ideaText, ideaAngle } from './external.js?v=mx26h0qr';
-import { readUrl, cleanPasted } from './reader.js?v=mx26h0qr';
-import { initI18n, ui } from './i18n.js?v=mx26h0qr';
-import { loadArchive, storyInfo, films as arFilmsOf, filmsFor, wordCount, onThisDay } from './archive.js?v=mx26h0qr';
+import { load, save, getSettings, setSettings, charsUsed, resetElevenSettings, cacheClear, takeList, takeGet, takeDel } from './storage.js?v=mx3hkee3';
+import { listReels, getReel, upsertReel, deleteReel, setStatus as setReelStatus, currentId, setCurrentId, buildBackup, applyBackup } from './library.js?v=mx3hkee3';
+import { reloadFeeds, runFeedsNow, loadConfig, loadFeeds, timeAgo, hostOf } from './feeds.js?v=mx3hkee3';
+import { ensureExFonts, loadIcons, attachIcons, repairBoard, boardTimes, storyWords, scriptTokens, boardPrompt, reviewPrompt, useCustomFont, BOARD_SCHEMA, SCRIPT_STYLE, SCRIPT_SCHEMA, SCENE_TYPES, EX_TPLS } from './explainer.js?v=mx3hkee3';
+import { GFX_SFX, gfxSfxOf, newReel, newStory, normalizeReel, isEmptyStory, parseScript, buildReelTimeline, allLines, lineKey, STATUSES, KINDS, TEMPLATES, PROOF_STATUS, newProofSource } from './reel.js?v=mx3hkee3';
+import { transcribeWords, alignWords, normWord, similarity } from './align.js?v=mx3hkee3';
+import { tagModel, isV4, gemUsage, GEM_FREE_RPD, azRegion, pvOf, TTS_PROVIDERS, TTS_NAMES, AZURE_VOICES, OPENAI_VOICES, OPENAI_TTS_MODELS, OPENAI_STYLE, azureVoicesList, estimatedTiming, speakGroupGemini, isolateVoice, adoptTake, saveWords, speakLine, speakSnippet, prepareText as ttsPrepare, peekLine, voiceFor, usingGemini, GEMINI_VOICES, GEMINI_FEMALE, GEMINI_TTS_MODELS, MODELS, fetchSubscription, lastSubscription, fetchVoices } from './tts.js?v=mx3hkee3';
+import { openWordFix } from './wordfix.js?v=mx3hkee3';
+import { detectBeats, audioCtx, mixTimeline, Recorder, decode, SAMPLE_RATE, FX_PRESETS, applyFxToBuffer, trimSilence, SegRecorder, concatBuffers, denoise } from './audio.js?v=mx3hkee3';
+import { buildSrt, wavBlob, download, zipBlob, tcShort } from './exportfiles.js?v=mx3hkee3';
+import { mouthAt, drawPhotoPreview, previewToImage } from './avatar.js?v=mx3hkee3';
+import { drawGuide, sceneAt, clipSegAt, drawCover, THUMB_STYLES, drawFrame, FORMATS, setWorld, worldLoaded, toLatinDigits, proofSources } from './render.js?v=mx3hkee3';
+import { exportSupport, exportReel } from './export.js?v=mx3hkee3';
+import { PROVIDERS, searchAll, fetchBlob, fileFromStockPage, stockSiteOf, imageViaProxy, officialPortraits } from './media.js?v=mx3hkee3';
+import { SECTIONS, runAgent, STYLES, inSource, numberInSource } from './agent.js?v=mx3hkee3';
+import { cutReady, ensureSegmenter, cornerColor } from './cutout.js?v=mx3hkee3';
+import { draftScript, listModels, CLAUDE_MODELS, AI_PROVIDERS, aiJSON, voiceNote } from './draft.js?v=mx3hkee3';
+import { localMatches, searchPlaces, searchWide, postalOf } from './geo.js?v=mx3hkee3';
+import { detailTarget, loadTileMap } from './tiles.js?v=mx3hkee3';
+import { buildPack, compose, summarize, engagement, PLATFORMS, ytTitle, chaptersText, cleanTags, TAG_COUNT } from './publish.js?v=mx3hkee3';
+import { putBlob, getBlob, delBlob } from './mediastore.js?v=mx3hkee3';
+import { loadBg, playBg, seekBg } from './bg.js?v=mx3hkee3';
+import { searchMusic, fetchTrack, musicCredit, MUSIC_SOURCES } from './music.js?v=mx3hkee3';
+import { prepare as livePrepare, createEngine, createBroadcaster } from './live.js?v=mx3hkee3';
+import { buildIndex, verifyClaim, VERDICT_TXT } from './verify.js?v=mx3hkee3';
+import { parseLink, analyzeYouTube, analyzeFile, analyzeText, channelVideos, ytAt, styleYouTube, styleFile, fileSignatures, ideaYouTube, ideaFile, ideaText, ideaAngle } from './external.js?v=mx3hkee3';
+import { readUrl, cleanPasted } from './reader.js?v=mx3hkee3';
+import { initI18n, ui } from './i18n.js?v=mx3hkee3';
+import { loadArchive, storyInfo, films as arFilmsOf, filmsFor, wordCount, onThisDay } from './archive.js?v=mx3hkee3';
 
 initI18n();
 
@@ -315,6 +315,7 @@ function startReel(storyOvers = [{}]) {
   manualAudio = null;
   persist();
   fillForm();
+  histReset();
   showTab('studio');
   restoreAudio();
 }
@@ -355,6 +356,7 @@ function openReel(id) {
   manualAudio = null;
   setCurrentId(reel.id);
   fillForm();
+  histReset();
   showTab('studio');
   return restoreAudio();
 }
@@ -456,6 +458,7 @@ function persist() {
   if (reel.stories.every(isEmptyStory) && !reel.title) return;
   upsertReel(reel);
   setCurrentId(reel.id);
+  histNote();
 }
 
 for (const id of ['rTitle', 'fCat', 'fKind', 'fHead', 'fSrc', 'fUrl', 'fCredit', 'fScript', 'fTpl', 'stValue', 'stUnit', 'stTrend', 'stLabel', 'mapLabel', 'quText', 'quWho', 'quRole', 'ltOn', 'ltName', 'ltRole', 'tkOn', 'tkLabel', 'tkText', 'tkSrc']) {
@@ -1543,7 +1546,7 @@ $('cvDl').addEventListener('click', async () => {
 function currentTimeline() {
   const info = buildReelTimeline(reel, audioMap, manualAudio, clipAudio);
   info.tl.fx = getSettings().fx;
-  info.tl.music = musicBuf && reel.music ? { buffer: musicBuf, gain: reel.music.vol ?? 0.15 } : null;
+  info.tl.music = musicBuf && reel.music && !reel.music.mute ? { buffer: musicBuf, gain: reel.music.vol ?? 0.15 } : null;
   // 🥁 مواضع الـ Beat على طول الحلقة (المزيكا بتتكرر من أولها)
   // 🎯 ملف صوت متسجّل/مرفوع ومتوقّت بـ Whisper: الكلمات الحقيقية بدل التقدير (وقت الملف + بداية الصوت على الخط الزمني)
   const mt = manualAudio && manualTimed?.get(manualAudio);
@@ -2090,13 +2093,28 @@ $('play').addEventListener('click', () => {
 });
 
 // ===== ⏱ التايم لاين: نظرة على الحلقة كلها (أخبار / صوت / صورة)، دوسة = تروح هناك، والمحدد يتحرك سطر قبل أو بعد =====
-var tlSeek = 0, tlPick = null, tlDurV = 1;
+var tlSeek = 0, tlPick = null, tlDurV = 1, tlCur = 0;
 const tlTime = t => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`;
-function tlHead(t) { const h = $('tlHead'); if (h) h.style.left = `${Math.min(100, Math.max(0, (t / tlDurV) * 100))}%`; }
+function tlHead(t) { tlCur = t; const h = $('tlHead'); if (h) h.style.left = `${Math.min(100, Math.max(0, (t / tlDurV) * 100))}%`; }
+// 〰 موجة الصوت جوه بلوكات الصوت والمزيكا (بتتحسب مرة لكل ملف)
+const tlWaveCache = new WeakMap();
+function tlWave(buf, w = 160, h = 22) {
+  if (!buf?.getChannelData) return '';
+  let u = tlWaveCache.get(buf); if (u) return u;
+  const c = document.createElement('canvas'); c.width = w; c.height = h;
+  const g = c.getContext('2d'), d = buf.getChannelData(0), step = Math.max(1, Math.floor(d.length / w));
+  g.fillStyle = 'rgba(255,255,255,.5)';
+  for (let x = 0; x < w; x++) {
+    let m = 0; for (let i = x * step, e = Math.min(d.length, i + step); i < e; i += 8) { const v = Math.abs(d[i]); if (v > m) m = v; }
+    const bh = Math.max(1, Math.min(1, m * 1.6) * h); g.fillRect(x, (h - bh) / 2, 1, bh);
+  }
+  u = c.toDataURL(); tlWaveCache.set(buf, u); return u;
+}
 function renderTimeline(info) {
   const bar = $('tlBar'); if (!bar) return;
   const tl = info.tl, D = tlDurV = Math.max(0.5, tl.duration), pc = v => `${(v / D) * 100}%`;
-  const blk = (s, e, color, label, key, extra = '') => `<div class="tlb${tlPick === key ? ' sel' : ''}" data-tk="${key}" style="left:${pc(s)};width:calc(${pc(Math.max(0.15, e - s))} - 1px);background:${color}" title="${esc(label)} (${tlTime(s)}–${tlTime(e)})">${extra}${esc(label)}</div>`;
+  const blk = (s, e, color, label, key, extra = '', cls = '') => `<div class="tlb${tlPick === key ? ' sel' : ''}${cls}" data-tk="${key}" style="left:${pc(s)};width:calc(${pc(Math.max(0.15, e - s))} - 1px);background:${color}" title="${esc(label)} (${tlTime(s)}–${tlTime(e)})">${extra}${esc(label)}</div>`;
+  const wave = (buf, c) => { const u = tlWave(buf); return u ? `url(${u}) center/100% 100% no-repeat ${c}` : c; };
   const rows = { st: '', au: '', vi: '' };
   for (const ent of tl.stories) {
     if (ent.idx < 0) { rows.st += blk(ent.start, ent.end, '#3b4263', ent.bumper === 'intro' ? 'مقدمة' : 'خاتمة', 'bump:' + ent.bumper); continue; }
@@ -2108,56 +2126,225 @@ function renderTimeline(info) {
     scs.forEach((o, n) => {
       const s0 = lines[Math.min(o.x.li, lines.length - 1)]?.start ?? ent.start, nx = scs[n + 1] ? lines[Math.min(scs[n + 1].x.li, lines.length - 1)]?.start : ent.end;
       const m = o.x.media, th = m.thumb && m.kind !== 'video' ? `<img src="${esc(m.thumb)}" alt="" referrerpolicy="no-referrer">` : '';
-      rows.vi += blk(n === 0 ? Math.min(s0, ent.start) : s0, nx ?? ent.end, m.none ? '#26304f' : m.presenter ? '#7c3aed' : '#0e7490', m.none ? 'خلفية' : m.presenter ? '🎥 ظهورك' : `مشهد ${n + 1}`, `scene:${ent.idx}:${o.i}`, th);
+      rows.vi += blk(n === 0 ? Math.min(s0, ent.start) : s0, nx ?? ent.end, m.none ? '#26304f' : m.presenter ? '#7c3aed' : '#0e7490', (o.x.off ? '👁‍🗨 ' : '') + (m.none ? 'خلفية' : m.presenter ? '🎥 ظهورك' : `مشهد ${n + 1}`), `scene:${ent.idx}:${o.i}`, th + '<i class="tlgrip"></i>', o.x.off ? ' off' : '');
     });
     let li = 0;
     for (const s of segs) {
-      if (s.clip) { const ci = (st.clips || []).indexOf(s.clip); rows.au += blk(s.start, s.end, '#e5484d', `📺 ${s.clip.channel || 'مقطع'}`, `clip:${ent.idx}:${ci}`); rows.vi += blk(s.start, s.end, '#b91c1c', '📺', `clip:${ent.idx}:${ci}`); }
-      else { rows.au += blk(s.start, s.end, s.speaker === 'B' ? '#a16207' : '#3e63dd', `${li + 1}`, `line:${ent.idx}:${li}`); li++; }
+      if (s.clip) {
+        const ci = (st.clips || []).indexOf(s.clip), k = `clip:${ent.idx}:${ci}`;
+        rows.au += blk(s.start, s.end, wave(s.buffer, '#e5484d'), `${s.clip.mute ? '🔇 ' : ''}📺 ${s.clip.channel || 'مقطع'}`, k, '', s.clip.mute ? ' off' : '');
+        rows.vi += blk(s.start, s.end, '#b91c1c', (s.clip.off ? '👁‍🗨 ' : '') + '📺', k, '', s.clip.off ? ' off' : '');
+      } else { rows.au += blk(s.start, s.end, wave(s.buffer, s.speaker === 'B' ? '#a16207' : '#3e63dd'), `${li + 1}`, `line:${ent.idx}:${li}`); li++; }
     }
   }
-  if (tl.music) rows.mu = blk(0, D, '#166534', '🎵 موسيقى', 'music');
-  bar.innerHTML = `<div class="tlrow tlst">${rows.st}</div><div class="tlrow">${rows.vi}</div><div class="tlrow">${rows.au}</div>${rows.mu ? `<div class="tlrow tlst">${rows.mu}</div>` : ''}<div id="tlHead"></div>`;
+  if (musicBuf && reel.music) {
+    const u = tlWave(musicBuf, 400), pct = Math.min(100, (musicBuf.duration / D) * 100);
+    rows.mu = blk(0, D, u ? `url(${u}) left/${pct}% 100% repeat-x #166534` : '#166534', (reel.music.mute ? '🔇 ' : '') + '🎵 موسيقى', 'music', '', reel.music.mute ? ' off' : '');
+  }
+  const marks = (reel.marks || []).map((m, i) => `<div class="tlmk" data-mk="${i}" style="left:${pc(m.t)}" title="🔖 ${tlTime(m.t)}${m.note ? ' — ' + esc(m.note) : ''} (دوسة = روح لها، كليك يمين = امسحها)"></div>`).join('');
+  bar.innerHTML = `<div class="tlrow tlst">${rows.st}</div><div class="tlrow">${rows.vi}</div><div class="tlrow">${rows.au}</div>${rows.mu ? `<div class="tlrow tlst">${rows.mu}</div>` : ''}${marks}<div id="tlSnapLine" hidden></div><div id="tlHead"></div>`;
   $('tlDur').textContent = `${tlTime(D)}${info.real ? '' : ' (تقديري)'} — أخبار / صورة / صوت`;
-  tlHead(tlSeek);
+  tlHead(playing ? tlCur : tlSeek);
   renderTlSel();
 }
+var tlSnapOn = (() => { try { return localStorage.getItem('nrs:tlSnap') !== '0'; } catch { return true; } })();
+var tlMsgTxt = '', tlMsgTimer = 0, tlClipb = null, tlDragged = false;
+function tlMsg(t) { tlMsgTxt = t; clearTimeout(tlMsgTimer); tlMsgTimer = setTimeout(() => { tlMsgTxt = ''; renderTlSel(); }, 5000); renderTlSel(); }
 function renderTlSel() {
   const box = $('tlSel'); if (!box) return;
-  if (!tlPick) return void (box.innerHTML = '<span class="muted">دوس على أي حتة تروح لها، أو على مشهد/مقطع عشان تحرّكه.</span>');
-  const [k, a, b] = tlPick.split(':'), si = Number(a), st = reel.stories[si];
-  const mv = `<button class="btn" data-tla="prev" type="button">◀ سطر قبل</button><button class="btn" data-tla="next" type="button">سطر بعد ▶</button>`;
-  if (k === 'scene' && st?.scenes?.[b]) box.innerHTML = `<b>🎬 مشهد</b><span class="muted">بيبدأ من السطر ${st.scenes[b].li + 1}</span>${mv}<button class="btn" data-tla="open" type="button">افتح في المونتاج</button><button class="btn ghost" data-tla="del" type="button">✕ شيله</button>`;
-  else if (k === 'clip' && st?.clips?.[b]) { const c = st.clips[b]; box.innerHTML = `<b>📺 مقطع: ${esc(c.channel || 'من غير اسم')}</b><span class="muted">${c.at >= 0 && c.at < parseScript(st.script).length ? 'قبل السطر ' + (c.at + 1) : 'في آخر الخبر'} • ${((c.out || 0) - (c.in || 0)).toFixed(1)} ث</span>${mv}<button class="btn" data-tla="open" type="button">افتح المقطع</button><button class="btn ghost" data-tla="del" type="button">✕ شيله</button>`; }
-  else if (k === 'line' && st) { const l = parseScript(st.script)[b]; box.innerHTML = `<b>🎙 سطر ${Number(b) + 1}</b><span class="muted" translate="no">${esc(stripTagsLocal(l?.text || '').slice(0, 70))}</span><button class="btn" data-tla="open" type="button">افتحه في كارت الصوت</button>`; }
-  else if (k === 'story' && st) box.innerHTML = `<b>📰 خبر ${si + 1}</b><span class="muted" translate="no">${esc(st.headline || '')}</span>`;
-  else box.innerHTML = '';
+  const H = tlH();
+  const tools = `<div class="row tltools"><button class="btn" data-tla="undo" type="button" title="تراجع (Ctrl+Z)"${H.past.length ? '' : ' disabled'}>↶</button><button class="btn" data-tla="redo" type="button" title="إعادة (Ctrl+Y)"${H.future.length ? '' : ' disabled'}>↷</button><button class="btn" data-tla="split" type="button" title="قسّم المشهد عند المؤشر (S)">✂️ قسّم</button><button class="btn" data-tla="mark" type="button" title="علامة عند المؤشر (M)">🔖 علامة</button><button class="btn${tlSnapOn ? ' on' : ''}" data-tla="snap" type="button" title="وانت بتسحب، البلوك يلزق في مكان المؤشر">🧲 مغناطيس</button><button class="btn" data-tla="keys" type="button" title="الاختصارات (?)">⌨</button>${tlMsgTxt ? `<span class="tlmsg">${esc(tlMsgTxt)}</span>` : ''}</div>`;
+  let inner = '';
+  if (!tlPick) inner = '<span class="muted">دوس على أي حتة تروح لها، أو على مشهد/مقطع عشان تحرّكه. اسحب المشهد يمين وشمال، أو اسحب طرفه عشان يطوّل أو يقصّر.</span>';
+  else {
+    const [k, a, b] = tlPick.split(':'), si = Number(a), st = reel.stories[si];
+    const mv = `<button class="btn" data-tla="prev" type="button">◀ سطر قبل</button><button class="btn" data-tla="next" type="button">سطر بعد ▶</button>`;
+    if (k === 'scene' && st?.scenes?.[b]) { const sc = st.scenes[b]; inner = `<b>🎬 مشهد</b><span class="muted">بيبدأ من السطر ${sc.li + 1}</span>${mv}<button class="btn" data-tla="split" type="button">✂️ قسّم عند المؤشر</button><button class="btn" data-tla="cutl" type="button" title="Q">⇤ شيل اللي قبل المؤشر</button><button class="btn" data-tla="cutr" type="button" title="W">⇥ شيل اللي بعد المؤشر</button><button class="btn" data-tla="hide" type="button" title="H">${sc.off ? '👁 اظهره' : '👁‍🗨 اخفيه'}</button><button class="btn" data-tla="copy" type="button" title="Ctrl+C">📋 انسخه</button><button class="btn" data-tla="open" type="button">افتح في المونتاج</button><button class="btn ghost" data-tla="del" type="button" title="Delete">✕ شيله</button>`; }
+    else if (k === 'clip' && st?.clips?.[b]) { const c = st.clips[b]; inner = `<b>📺 مقطع: ${esc(c.channel || 'من غير اسم')}</b><span class="muted">${c.at >= 0 && c.at < parseScript(st.script).length ? 'قبل السطر ' + (c.at + 1) : 'في آخر الخبر'} • ${((c.out || 0) - (c.in || 0)).toFixed(1)} ث</span>${mv}<button class="btn" data-tla="hide" type="button" title="H">${c.off ? '👁 اظهر الصورة' : '👁‍🗨 اخفي الصورة'}</button><button class="btn" data-tla="mute" type="button" title="U">${c.mute ? '🔊 رجّع الصوت' : '🔇 اكتم الصوت'}</button><button class="btn" data-tla="open" type="button">افتح المقطع</button><button class="btn ghost" data-tla="del" type="button" title="Delete">✕ شيله</button>`; }
+    else if (k === 'line' && st) { const l = parseScript(st.script)[b]; inner = `<b>🎙 سطر ${Number(b) + 1}</b><span class="muted" translate="no">${esc(stripTagsLocal(l?.text || '').slice(0, 70))}</span><button class="btn" data-tla="open" type="button">افتحه في كارت الصوت</button>`; }
+    else if (k === 'music' && reel.music) inner = `<b>🎵 موسيقى</b><button class="btn" data-tla="mute" type="button" title="U">${reel.music.mute ? '🔊 رجّع الصوت' : '🔇 اكتم الصوت'}</button>`;
+    else if (k === 'story' && st) inner = `<b>📰 خبر ${si + 1}</b><span class="muted" translate="no">${esc(st.headline || '')}</span>`;
+  }
+  box.innerHTML = tools + `<div class="row tlselin">${inner}</div>`;
 }
 function tlOpen(sel) {
   const el = document.querySelector(sel); if (!el) return;
   el.closest('.card')?.classList.remove('shut'); el.classList.remove('shut');
   el.scrollIntoView({ behavior: 'smooth', block: 'center' });
 }
-$('tlBar').addEventListener('click', e => {
-  const r = $('tlBar').getBoundingClientRect(), t = Math.max(0, Math.min(tlDurV, ((e.clientX - r.left) / r.width) * tlDurV));
-  const blk = e.target.closest('[data-tk]');
-  tlPick = blk ? blk.dataset.tk : null;
+// ===== التحكم في التايم لاين (زي برامج المونتاج): تراجع، اختصارات، سحب، قص، علامات، كتم/إخفاء، نسخ/لصق =====
+const tlLines = (info, si) => info.tl.segs.filter(s => s.storyIdx === si && !s.clip);
+const tlLineAt = (lines, t) => lines.reduce((a, s, i) => (t >= s.start - 0.01 ? i : a), 0);
+const tlClone = o => JSON.parse(JSON.stringify(o));
+function tlGo(t, { keepPlay = true } = {}) {
+  const info = currentTimeline();
+  t = Math.max(0, Math.min(info.tl.duration, t));
+  const was = !!playing && keepPlay;
   if (playing) stopPlay();
   tlSeek = t;
-  const info = currentTimeline(), ent = info.tl.stories.find(x => t >= x.start && t < x.end);
+  const ent = info.tl.stories.find(x => t >= x.start && t < x.end);
   if (ent && ent.idx >= 0 && ent.idx !== cur) { readForm(); cur = ent.idx; fillForm(); }
   redraw(t); tlHead(t);
   $('time').textContent = tlTime(t);
   renderTimeline(info);
+  if (was) $('play').click();
+}
+const tlNow = () => (playing ? tlCur : tlSeek);
+function tlAfter() { persist(); renderScenes(); renderClips(); updateInfo(); redraw(tlSeek); }
+// المشهد المتحدد، أو المشهد اللي تحت المؤشر
+function tlScene(fromPick = true) {
+  if (fromPick && tlPick?.startsWith('scene:')) { const [, a, b] = tlPick.split(':'), st = reel.stories[+a]; if (st?.scenes?.[+b]) return { si: +a, st, i: +b, sc: st.scenes[+b] }; }
+  const info = currentTimeline(), t = tlNow(), ent = info.tl.stories.find(x => x.idx >= 0 && t >= x.start && t < x.end); if (!ent) return null;
+  const st = reel.stories[ent.idx], L = tlLineAt(tlLines(info, ent.idx), t);
+  const list = (st.scenes || []).map((sc, i) => ({ sc, i })).filter(o => o.sc.media).sort((a, b) => a.sc.li - b.sc.li);
+  let o = list[0] || null; for (const x of list) if (x.sc.li <= L) o = x;
+  return o ? { si: ent.idx, st, i: o.i, sc: o.sc } : null;
+}
+function tlSplit(mode = 'split') {
+  const x = tlScene(); if (!x) return tlMsg('مفيش مشهد هنا. حط المؤشر على مشهد أو اختاره الأول.');
+  const info = currentTimeline(), t = tlNow(), ent = info.tl.stories.find(e => e.idx === x.si);
+  if (!ent || t < ent.start || t >= ent.end) return tlMsg('حط المؤشر جوه الخبر اللي فيه المشهد.');
+  const lines = tlLines(info, x.si), n = lines.length, L = tlLineAt(lines, t);
+  const list = x.st.scenes.filter(s => s.media).sort((a, b) => a.li - b.li), pos = list.indexOf(x.sc);
+  const start = pos === 0 ? 0 : x.sc.li, end = list[pos + 1]?.li ?? n;
+  if (L <= start || L >= end) return tlMsg('المؤشر لازم يكون في نص المشهد. المشاهد بتتقسم على بداية السطور، فحطه على سطر جوه المشهد غير أوله.');
+  if (mode === 'split') x.st.scenes.push({ ...tlClone(x.sc), li: L });
+  else if (mode === 'cutl') { if (pos === 0 && start === 0) x.st.scenes.push({ li: 0, media: { id: '__bg', none: true } }); x.sc.li = L; }
+  else x.st.scenes.push({ li: L, media: { id: '__bg', none: true } });
+  tlAfter(); tlMsg(mode === 'split' ? `✂️ اتقسم عند السطر ${L + 1}` : mode === 'cutl' ? `⇤ المشهد بقى يبدأ من السطر ${L + 1}` : `⇥ المشهد بقى يخلص قبل السطر ${L + 1}`);
+}
+function tlMark() {
+  const t = Math.round(tlNow() * 100) / 100, m = reel.marks || (reel.marks = []);
+  const i = m.findIndex(x => Math.abs(x.t - t) < 0.3);
+  if (i >= 0) { m.splice(i, 1); tlMsg('🔖 العلامة اتشالت'); } else { m.push({ t }); m.sort((a, b) => a.t - b.t); tlMsg(`🔖 علامة عند ${tlTime(t)}`); }
+  persist(); renderTimeline(currentTimeline());
+}
+function tlMarkJump(dir) {
+  const m = reel.marks || [], t = tlNow();
+  const x = dir > 0 ? m.find(k => k.t > t + 0.05) : [...m].reverse().find(k => k.t < t - 0.05);
+  if (x) tlGo(x.t); else tlMsg(m.length ? 'مفيش علامة في الاتجاه ده' : 'مفيش علامات. دوس M تحط واحدة.');
+}
+function tlPicked() { if (!tlPick) return null; const [k, a, b] = tlPick.split(':'), st = reel.stories[+a]; return { k, si: +a, st, b: +b, sc: k === 'scene' ? st?.scenes?.[+b] : null, c: k === 'clip' ? st?.clips?.[+b] : null }; }
+function tlToggle(what) {
+  const p = tlPicked();
+  if (p?.k === 'music' || (!p && what === 'mute' && reel.music)) { if (!reel.music) return; reel.music.mute = !reel.music.mute; tlMsg(reel.music.mute ? '🔇 المزيكا اتكتمت' : '🔊 المزيكا رجعت'); return tlAfter(); }
+  if (p?.c) { if (what === 'hide') p.c.off = !p.c.off; else p.c.mute = !p.c.mute; return tlAfter(); }
+  const x = p?.sc ? { sc: p.sc } : tlScene(false);
+  if (what === 'hide' && x?.sc) { x.sc.off = !x.sc.off; tlMsg(x.sc.off ? '👁‍🗨 المشهد اتخفى (لسه موجود، دوس H تاني يرجع)' : '👁 المشهد رجع'); return tlAfter(); }
+  tlMsg(what === 'mute' ? 'اختار مقطع أو المزيكا الأول عشان تكتمه' : 'اختار مشهد أو مقطع الأول');
+}
+function tlDel() {
+  const p = tlPicked(); if (!p) return;
+  if (p.sc) p.st.scenes.splice(p.b, 1); else if (p.c) p.st.clips.splice(p.b, 1); else return;
+  tlPick = null; tlAfter();
+}
+function tlCopy() { const x = tlScene(); if (!x) return tlMsg('اختار مشهد الأول عشان تنسخه'); tlClipb = tlClone(x.sc); tlMsg('📋 المشهد اتنسخ. حط المؤشر مكان ما تحب ودوس Ctrl+V'); }
+function tlPaste() {
+  if (!tlClipb) return tlMsg('مفيش مشهد منسوخ. اختار مشهد ودوس Ctrl+C');
+  const info = currentTimeline(), t = tlNow(), ent = info.tl.stories.find(x => x.idx >= 0 && t >= x.start && t < x.end); if (!ent) return tlMsg('حط المؤشر جوه خبر');
+  const st = reel.stories[ent.idx], L = tlLineAt(tlLines(info, ent.idx), t), list = (st.scenes ||= []);
+  const same = list.find(s => s.li === L);
+  if (same) Object.assign(same, tlClone(tlClipb), { li: L });
+  else { if (L > 0 && !list.some(s => s.media && s.li < L)) list.push({ li: 0, media: { id: '__bg', none: true } }); list.push({ ...tlClone(tlClipb), li: L }); }
+  tlAfter(); tlMsg(`📋 اتلزق عند السطر ${L + 1}`);
+}
+// ↶ ↷ تراجع وإعادة: لقطة من الحلقة بعد كل تعديل (بعد ما الكتابة تهدى نص ثانية)
+var tlHist;
+function tlH() { return tlHist ||= { past: [], future: [], last: null, timer: 0 }; }
+function histReset() { const H = tlH(); clearTimeout(H.timer); H.past = []; H.future = []; H.last = JSON.stringify(reel); renderTlSel(); }
+function histFlush() {
+  const H = tlH(); clearTimeout(H.timer);
+  const s = JSON.stringify(reel);
+  if (H.last == null) { H.last = s; return; }
+  if (s !== H.last) { H.past.push(H.last); if (H.past.length > 80) H.past.shift(); H.future = []; H.last = s; renderTlSel(); }
+}
+function histNote() { const H = tlH(); clearTimeout(H.timer); H.timer = setTimeout(histFlush, 500); }
+function histGo(dir) {
+  histFlush();
+  const H = tlH(), from = dir < 0 ? H.past : H.future, to = dir < 0 ? H.future : H.past;
+  if (!from.length) return tlMsg(dir < 0 ? 'مفيش حاجة ترجع لها' : 'مفيش حاجة تتعاد');
+  to.push(H.last); H.last = from.pop();
+  const id = reel.id; reel = normalizeReel(JSON.parse(H.last)); reel.id = id;
+  cur = Math.min(cur, reel.stories.length - 1);
+  upsertReel(reel); fillForm(); syncMusic(); tlPick = null; updateInfo(); redraw(tlSeek);
+  clearTimeout(H.timer); H.last = JSON.stringify(reel); // اللي الفورم عدّله وهو بيتملا مش تعديل جديد
+  tlMsg(dir < 0 ? '↶ رجعت خطوة' : '↷ اتعادت');
+}
+$('tlBar').addEventListener('click', e => {
+  if (tlDragged) { tlDragged = false; return; }
+  const mk = e.target.closest('[data-mk]');
+  if (mk) { const m = reel.marks?.[+mk.dataset.mk]; if (m) tlGo(m.t); return; }
+  const r = $('tlBar').getBoundingClientRect(), t = Math.max(0, Math.min(tlDurV, ((e.clientX - r.left) / r.width) * tlDurV));
+  const blk = e.target.closest('[data-tk]');
+  tlPick = blk ? blk.dataset.tk : null;
+  tlGo(t, { keepPlay: false });
 });
+$('tlBar').addEventListener('contextmenu', e => {
+  const mk = e.target.closest('[data-mk]'); if (!mk) return;
+  e.preventDefault(); reel.marks.splice(+mk.dataset.mk, 1); persist(); renderTimeline(currentTimeline());
+});
+// 🖐 السحب: المشهد يتحرك على بداية السطور، وطرفه اليمين بيطوّله/يقصّره، والمقطع بيتنقل بين السطور. المغناطيس = يلزق في مكان المؤشر
+var tlDrag = null;
+$('tlBar').addEventListener('pointerdown', e => {
+  const el = e.target.closest('.tlb[data-tk^="scene:"], .tlb[data-tk^="clip:"]'); if (!el || e.button !== 0) return;
+  const [k, a, b] = el.dataset.tk.split(':'), si = +a, st = reel.stories[si], info = currentTimeline();
+  const r = el.getBoundingClientRect(), edge = k === 'scene' && (e.clientX > r.right - 10 || e.target.classList.contains('tlgrip'));
+  tlDrag = { k, si, b: +b, st, lines: tlLines(info, si), x0: e.clientX, on: false, mode: edge ? 'end' : 'move', made: null, raf: 0 };
+  $('tlBar').setPointerCapture(e.pointerId);
+});
+$('tlBar').addEventListener('pointermove', e => {
+  const d = tlDrag; if (!d) return;
+  if (!d.on && Math.abs(e.clientX - d.x0) < 5) return;
+  d.on = true;
+  const r = $('tlBar').getBoundingClientRect();
+  let t = Math.max(0, Math.min(tlDurV, ((e.clientX - r.left) / r.width) * tlDurV));
+  const snapped = tlSnapOn && Math.abs(t - tlSeek) < tlDurV * 0.015;
+  if (snapped) t = tlSeek;
+  const L = d.lines, n = L.length; if (!n) return;
+  const posOf = i => (i < n ? L[i].start : L[n - 1].end);
+  const near = (lo, hi) => { let best = lo; for (let i = lo; i <= hi; i++) if (Math.abs(posOf(i) - t) < Math.abs(posOf(best) - t)) best = i; return best; };
+  if (d.k === 'scene') {
+    const sc = d.st.scenes[d.b]; if (!sc) return;
+    const list = d.st.scenes.filter(s => s.media && s !== d.made).sort((x, y) => x.li - y.li), pos = list.indexOf(sc);
+    const prev = list[pos - 1], next = list[pos + 1];
+    if (d.mode === 'move') sc.li = near(prev ? prev.li + 1 : 0, next ? next.li - 1 : n - 1);
+    else {
+      const E = near(sc.li + 1, n);
+      if (next && next !== d.made) { const nn = list[pos + 2]; next.li = Math.min(E, nn ? nn.li - 1 : n - 1); }
+      else if (E < n) { if (!d.made) { d.made = { li: E, media: { id: '__bg', none: true } }; d.st.scenes.push(d.made); } d.made.li = E; }
+      else if (d.made) { d.st.scenes.splice(d.st.scenes.indexOf(d.made), 1); d.made = null; }
+    }
+  } else {
+    const c = d.st.clips[d.b]; if (!c) return;
+    const k = near(0, n); c.at = k >= n ? -1 : k;
+  }
+  const g = $('tlSnapLine'); if (g) { g.hidden = !snapped; g.style.left = `${(tlSeek / tlDurV) * 100}%`; }
+  cancelAnimationFrame(d.raf); d.raf = requestAnimationFrame(() => { renderTimeline(currentTimeline()); const g2 = $('tlSnapLine'); if (g2) { g2.hidden = !snapped; g2.style.left = `${(tlSeek / tlDurV) * 100}%`; } });
+});
+function tlDragEnd() {
+  const d = tlDrag; tlDrag = null; if (!d) return;
+  cancelAnimationFrame(d.raf);
+  if (d.on) { tlDragged = true; setTimeout(() => (tlDragged = false), 300); tlPick = `${d.k}:${d.si}:${d.b}`; tlAfter(); }
+}
+$('tlBar').addEventListener('pointerup', tlDragEnd);
+$('tlBar').addEventListener('pointercancel', tlDragEnd);
 $('tlSel').addEventListener('click', e => {
-  const act = e.target.closest('[data-tla]')?.dataset.tla; if (!act || !tlPick) return;
+  const act = e.target.closest('[data-tla]')?.dataset.tla; if (!act) return;
+  if (act === 'undo') return histGo(-1);
+  if (act === 'redo') return histGo(1);
+  if (act === 'split' || act === 'cutl' || act === 'cutr') return tlSplit(act);
+  if (act === 'mark') return tlMark();
+  if (act === 'snap') { tlSnapOn = !tlSnapOn; try { localStorage.setItem('nrs:tlSnap', tlSnapOn ? '1' : '0'); } catch { /* */ } return renderTlSel(); }
+  if (act === 'keys') return $('kbDlg').showModal();
+  if (act === 'hide' || act === 'mute') return tlToggle(act);
+  if (act === 'copy') return tlCopy();
+  if (act === 'del') return tlDel();
+  if (!tlPick) return;
   const [k, a, b] = tlPick.split(':'), si = Number(a), st = reel.stories[si], n = parseScript(st?.script || '').length;
   if (k === 'scene') {
     const sc = st.scenes[b]; if (!sc) return;
     if (act === 'prev') sc.li = Math.max(0, sc.li - 1);
     if (act === 'next') sc.li = Math.min(Math.max(0, n - 1), sc.li + 1);
-    if (act === 'del') { st.scenes.splice(b, 1); tlPick = null; }
     if (act === 'open') { if (cur !== si) { readForm(); cur = si; fillForm(); } return tlOpen('#scList'); }
     persist(); renderScenes();
   } else if (k === 'clip') {
@@ -2165,11 +2352,50 @@ $('tlSel').addEventListener('click', e => {
     const at = c.at >= 0 && c.at < n ? c.at : n;
     if (act === 'prev') c.at = Math.max(0, at - 1);
     if (act === 'next') c.at = at + 1 >= n ? -1 : at + 1;
-    if (act === 'del') { st.clips.splice(b, 1); tlPick = null; }
     if (act === 'open') { if (cur !== si) { readForm(); cur = si; fillForm(); } return tlOpen(`#clList [data-cl="${b}"]`); }
     persist(); renderClips();
   } else if (k === 'line' && act === 'open') { if (cur !== si) { readForm(); cur = si; fillForm(); } return tlOpen('#auLines'); }
   updateInfo(); redraw(tlSeek);
+});
+// ⌨ اختصارات الكيبورد (بتشتغل وانت في الاستوديو ومش بتكتب في خانة)
+document.addEventListener('keydown', e => {
+  if ($('tab-studio').hidden || e.repeat && /Key[SMQWHU]/.test(e.code)) return;
+  if (e.target.closest?.('input, textarea, select, [contenteditable="true"]')) return;
+  const dlg = document.querySelector('dialog[open]'); if (dlg && dlg.id !== 'tlDlg' && dlg.id !== 'kbDlg') return;
+  if (document.fullscreenElement === $('pvStage') && e.code === 'Space') return;
+  const ctrl = e.ctrlKey || e.metaKey, c = e.code; let ok = true;
+  if (ctrl && c === 'KeyZ') histGo(e.shiftKey ? 1 : -1);
+  else if (ctrl && c === 'KeyY') histGo(1);
+  else if (ctrl && c === 'KeyC') { if (tlPick?.startsWith('scene:') || !window.getSelection()?.toString()) tlCopy(); else ok = false; }
+  else if (ctrl && c === 'KeyD') { tlCopy(); tlPaste(); }
+  else if (ctrl || e.altKey) ok = false;
+  else if (c === 'Space') $('play').click();
+  else if (e.key === 'ArrowRight') tlGo(tlNow() + (e.shiftKey ? 5 : 1));
+  else if (e.key === 'ArrowLeft') tlGo(tlNow() - (e.shiftKey ? 5 : 1));
+  else if (c === 'Period') tlGo(tlNow() + 1 / 30, { keepPlay: false });
+  else if (c === 'Comma') tlGo(tlNow() - 1 / 30, { keepPlay: false });
+  else if (e.key === 'Home') tlGo(0);
+  else if (e.key === 'End') tlGo(tlDurV);
+  else if (e.key === 'Delete' || e.key === 'Backspace') tlDel();
+  else if (c === 'KeyS') tlSplit('split');
+  else if (c === 'KeyQ') tlSplit('cutl');
+  else if (c === 'KeyW') tlSplit('cutr');
+  else if (c === 'KeyM') tlMark();
+  else if (c === 'BracketRight') tlMarkJump(1);
+  else if (c === 'BracketLeft') tlMarkJump(-1);
+  else if (c === 'KeyH') tlToggle('hide');
+  else if (c === 'KeyU') tlToggle('mute');
+  else if (e.key === 'Escape' && tlPick) { tlPick = null; renderTlSel(); renderTimeline(currentTimeline()); }
+  else if (c === 'Slash' && e.shiftKey) $('kbDlg').showModal();
+  else ok = false;
+  if (ok) e.preventDefault();
+});
+$('kbClose').addEventListener('click', () => $('kbDlg').close());
+// Ctrl+V: لو في مشهد منسوخ ومفيش صورة في الحافظة → يتلزق عند المؤشر (الصورة الملصوقة لسه بتتحط خلفية زي الأول)
+document.addEventListener('paste', e => {
+  if ($('tab-studio').hidden || !tlClipb || e.target.closest?.('input, textarea, [contenteditable="true"]')) return;
+  if ([...(e.clipboardData?.files || [])].some(x => x.type.startsWith('image/'))) return;
+  e.preventDefault(); tlPaste();
 });
 
 function stopPlay() {
@@ -6501,3 +6727,4 @@ setTimeout(takeHandoff, 400);
 
 
 
+histReset(); // نقطة البداية للتراجع

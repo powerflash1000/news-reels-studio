@@ -198,7 +198,7 @@ export function buildReelTimeline(reel, audioMap, manual = null, clipAudio = nul
   // 📺 مقاطع القنوات للتعليق: كل مقطع بيتحط قبل السطر رقم c.at (أو آخر الخبر) بصوته الأصلي
   const clipSeg = (c, si) => {
     const d = Math.max(0.5, (c.out ?? 0) - (c.in ?? 0));
-    const buf = clipAudio?.get(c.id + ':' + (c.in ?? 0) + ':' + (c.out ?? 0)) || { duration: d };
+    const buf = (!c.mute && clipAudio?.get(c.id + ':' + (c.in ?? 0) + ':' + (c.out ?? 0))) || { duration: d }; // 🔇 مكتوم من التايم لاين
     segs.push({ speaker: 'C', clip: c, text: '', storyIdx: si, start: t, end: t + d, at: t, buffer: buf, words: [] });
     t += d + GAP;
   };

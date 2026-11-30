@@ -1,12 +1,12 @@
 // وضع اللايف: شاشة بث مستمرة (طابور + دورة خلفية + شاشة انتظار) وبث لعدة منصات عن طريق وسيط محلي (tools/live-relay.mjs)
-import { normalizeReel, buildReelTimeline, allLines, lineKey } from './reel.js?v=mx26h0qr';
-import { peekLine, pvOf, TTS_PROVIDERS } from './tts.js?v=mx26h0qr';
-import { audioCtx, mixTimeline, decode, SAMPLE_RATE } from './audio.js?v=mx26h0qr';
-import { drawFrame, drawSlate, sceneAt, clipSegAt } from './render.js?v=mx26h0qr';
-import { loadBg, playBg } from './bg.js?v=mx26h0qr';
-import { getBlob } from './mediastore.js?v=mx26h0qr';
-import { getSettings } from './storage.js?v=mx26h0qr';
-import { ensureSegmenter } from './cutout.js?v=mx26h0qr';
+import { normalizeReel, buildReelTimeline, allLines, lineKey } from './reel.js?v=mx3hkee3';
+import { peekLine, pvOf, TTS_PROVIDERS } from './tts.js?v=mx3hkee3';
+import { audioCtx, mixTimeline, decode, SAMPLE_RATE } from './audio.js?v=mx3hkee3';
+import { drawFrame, drawSlate, sceneAt, clipSegAt } from './render.js?v=mx3hkee3';
+import { loadBg, playBg } from './bg.js?v=mx3hkee3';
+import { getBlob } from './mediastore.js?v=mx3hkee3';
+import { getSettings } from './storage.js?v=mx3hkee3';
+import { ensureSegmenter } from './cutout.js?v=mx3hkee3';
 
 // بيجهّز ريل للتشغيل. من غير opts: الصوت من الكاش (من غير رصيد). مع opts.audioMap/manual: من الاستوديو مباشرة (من غير حفظ)
 export async function prepare(raw, opts = {}) {
@@ -52,7 +52,7 @@ export async function prepare(raw, opts = {}) {
     }
   }
   let music = null;
-  if (reel.music?.id) {
+  if (reel.music?.id && !reel.music.mute) {
     try { const blob = await getBlob(reel.music.id); if (blob) music = { buffer: await decode(await blob.arrayBuffer()), gain: reel.music.vol ?? 0.15 }; } catch { /* من غير موسيقى */ }
   }
   const tl = info.tl;
