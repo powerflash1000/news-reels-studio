@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-03T11:31:15.648Z",
+ "updated": "2026-12-04T07:53:03.002Z",
  "sources": {
   "bls": {
    "status": "ok",
-   "ok": "2026-12-03T11:31:15.648Z",
+   "ok": "2026-12-04T07:53:03.002Z",
    "n": 3
   },
   "cftc": {
    "status": "ok",
-   "ok": "2026-12-03T11:31:15.648Z",
+   "ok": "2026-12-04T07:53:03.002Z",
    "n": 8
   },
   "fred": {
@@ -19,13 +19,13 @@
   },
   "banks": {
    "status": "partial",
-   "ok": "2026-12-03T11:31:15.648Z",
+   "ok": "2026-12-04T07:53:03.002Z",
    "n": 2,
    "error": "ecb: مفيش بيان في الـ RSS (15 خبر؛ أولهم: Boris Vujčić: Effective macroprudential policy in  / Philip R. Lane: Interview with Die Zeit / Philip R. Lane: The euro yield curve: 2026 versus )"
   },
   "markets": {
    "status": "ok",
-   "ok": "2026-12-03T11:31:15.648Z",
+   "ok": "2026-12-04T07:53:03.002Z",
    "n": 8,
    "error": "stooq 403: <meta charset=utf-8><title>Stooq</title><center style=font-f"
   }
@@ -44,7 +44,7 @@
    "source": "U.S. Bureau of Labor Statistics",
    "sourceUrl": "https://data.bls.gov/timeseries/LNS14000000",
    "src": "bls",
-   "fetched": "2026-12-03T11:31:15.648Z"
+   "fetched": "2026-12-04T07:53:03.002Z"
   },
   {
    "id": "us-nfp",
@@ -59,7 +59,7 @@
    "source": "U.S. Bureau of Labor Statistics",
    "sourceUrl": "https://data.bls.gov/timeseries/CES0000000001",
    "src": "bls",
-   "fetched": "2026-12-03T11:31:15.648Z"
+   "fetched": "2026-12-04T07:53:03.002Z"
   },
   {
    "id": "us-cpi",
@@ -74,7 +74,7 @@
    "source": "U.S. Bureau of Labor Statistics",
    "sourceUrl": "https://data.bls.gov/timeseries/CUUR0000SA0",
    "src": "bls",
-   "fetched": "2026-12-03T11:31:15.648Z"
+   "fetched": "2026-12-04T07:53:03.002Z"
   },
   {
    "id": "cot-spx",
@@ -93,7 +93,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-03T11:31:15.648Z"
+   "fetched": "2026-12-04T07:53:03.002Z"
   },
   {
    "id": "cot-btc",
@@ -112,7 +112,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-03T11:31:15.648Z"
+   "fetched": "2026-12-04T07:53:03.002Z"
   },
   {
    "id": "cot-eur",
@@ -131,7 +131,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-03T11:31:15.648Z"
+   "fetched": "2026-12-04T07:53:03.002Z"
   },
   {
    "id": "cot-jpy",
@@ -150,7 +150,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-03T11:31:15.648Z"
+   "fetched": "2026-12-04T07:53:03.002Z"
   },
   {
    "id": "cot-gbp",
@@ -169,7 +169,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-03T11:31:15.648Z"
+   "fetched": "2026-12-04T07:53:03.002Z"
   },
   {
    "id": "cot-oil",
@@ -188,7 +188,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-03T11:31:15.648Z"
+   "fetched": "2026-12-04T07:53:03.002Z"
   },
   {
    "id": "cot-silver",
@@ -207,7 +207,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-03T11:31:15.648Z"
+   "fetched": "2026-12-04T07:53:03.002Z"
   },
   {
    "id": "cot-gold",
@@ -226,7 +226,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-03T11:31:15.648Z"
+   "fetched": "2026-12-04T07:53:03.002Z"
   }
  ],
  "banks": [
@@ -310,11 +310,11 @@
    "s": "xauusd",
    "label": "الدهب (أونصة بالدولار)",
    "unit": "$",
-   "date": "2026-12-03",
-   "close": 3768.7,
-   "prev": 3679.5,
-   "chg": 2.42,
-   "wk": 6.59,
+   "date": "2026-12-04",
+   "close": 3662,
+   "prev": 3770.8999,
+   "chg": -2.89,
+   "wk": 0.62,
    "source": "Yahoo Finance",
    "sourceUrl": "https://finance.yahoo.com/quote/GC%3DF"
   },
@@ -322,11 +322,11 @@
    "s": "xagusd",
    "label": "الفضة (أونصة)",
    "unit": "$",
-   "date": "2026-12-03",
-   "close": 46.68,
-   "prev": 44.237,
-   "chg": 5.52,
-   "wk": 16.55,
+   "date": "2026-12-04",
+   "close": 43.37,
+   "prev": 45.926,
+   "chg": -5.57,
+   "wk": 0.47,
    "source": "Yahoo Finance",
    "sourceUrl": "https://finance.yahoo.com/quote/SI%3DF"
   },
@@ -334,11 +334,11 @@
    "s": "cb.f",
    "label": "برنت",
    "unit": "$",
-   "date": "2026-12-03",
-   "close": 91.26,
-   "prev": 95.33,
-   "chg": -4.27,
-   "wk": -3.54,
+   "date": "2026-12-04",
+   "close": 89.52,
+   "prev": 92.94,
+   "chg": -3.68,
+   "wk": -6.2,
    "source": "Yahoo Finance",
    "sourceUrl": "https://finance.yahoo.com/quote/BZ%3DF"
   },
@@ -346,11 +346,11 @@
    "s": "cl.f",
    "label": "خام أمريكي WTI",
    "unit": "$",
-   "date": "2026-12-03",
-   "close": 85.67,
-   "prev": 86.99,
-   "chg": -1.52,
-   "wk": 2.38,
+   "date": "2026-12-04",
+   "close": 83.7,
+   "prev": 84.36,
+   "chg": -0.78,
+   "wk": 0.75,
    "source": "Yahoo Finance",
    "sourceUrl": "https://finance.yahoo.com/quote/CL%3DF"
   },
@@ -358,11 +358,11 @@
    "s": "eurusd",
    "label": "اليورو/دولار",
    "unit": "",
-   "date": "2026-12-03",
-   "close": 1.0841,
-   "prev": 1.0858,
-   "chg": -0.16,
-   "wk": -1.17,
+   "date": "2026-12-04",
+   "close": 1.0806,
+   "prev": 1.0844,
+   "chg": -0.35,
+   "wk": -1.51,
    "source": "Yahoo Finance",
    "sourceUrl": "https://finance.yahoo.com/quote/EURUSD%3DX"
   },
@@ -370,11 +370,11 @@
    "s": "usdegp",
    "label": "الدولار/الجنيه المصري",
    "unit": "ج",
-   "date": "2026-12-03",
-   "close": 53.9,
-   "prev": 53.9171,
-   "chg": -0.03,
-   "wk": -1.48,
+   "date": "2026-12-04",
+   "close": 53.85,
+   "prev": 53.7819,
+   "chg": 0.13,
+   "wk": -1.72,
    "source": "Yahoo Finance",
    "sourceUrl": "https://finance.yahoo.com/quote/EGP%3DX"
   },
@@ -382,11 +382,11 @@
    "s": "^spx",
    "label": "مؤشر S&P 500",
    "unit": "",
-   "date": "2026-12-02",
-   "close": 7401.2598,
-   "prev": 7404.2002,
-   "chg": -0.04,
-   "wk": 2.78,
+   "date": "2026-12-03",
+   "close": 7405.98,
+   "prev": 7401.2598,
+   "chg": 0.06,
+   "wk": 3.11,
    "source": "Yahoo Finance",
    "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC"
   },
@@ -394,11 +394,11 @@
    "s": "btcusd",
    "label": "البيتكوين",
    "unit": "$",
-   "date": "2026-12-03",
-   "close": 52645.6992,
-   "prev": 58867.9922,
-   "chg": -10.57,
-   "wk": -11.25,
+   "date": "2026-12-04",
+   "close": 50351.1016,
+   "prev": 52760.8906,
+   "chg": -4.57,
+   "wk": -16.02,
    "source": "Yahoo Finance",
    "sourceUrl": "https://finance.yahoo.com/quote/BTC-USD"
   }
