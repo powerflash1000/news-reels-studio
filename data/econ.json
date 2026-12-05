@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-05T17:11:07.309Z",
+ "updated": "2026-12-05T23:14:30.060Z",
  "sources": {
   "bls": {
    "status": "ok",
-   "ok": "2026-12-05T17:11:07.309Z",
+   "ok": "2026-12-05T23:14:30.060Z",
    "n": 3
   },
   "cftc": {
    "status": "ok",
-   "ok": "2026-12-05T17:11:07.309Z",
+   "ok": "2026-12-05T23:14:30.060Z",
    "n": 8
   },
   "fred": {
@@ -19,13 +19,13 @@
   },
   "banks": {
    "status": "partial",
-   "ok": "2026-12-05T17:11:07.309Z",
+   "ok": "2026-12-05T23:14:30.060Z",
    "n": 2,
    "error": "ecb: مفيش بيان في الـ RSS (15 خبر؛ أولهم: Philip R. Lane: The next decade of the EU’s econom / Boris Vujčić: The AI opportunity for the euro area / Boris Vujčić: Effective macroprudential policy in )"
   },
   "markets": {
    "status": "ok",
-   "ok": "2026-12-05T17:11:07.309Z",
+   "ok": "2026-12-05T23:14:30.060Z",
    "n": 8,
    "error": "stooq 403: <meta charset=utf-8><title>Stooq</title><center style=font-f"
   }
@@ -44,7 +44,7 @@
    "source": "U.S. Bureau of Labor Statistics",
    "sourceUrl": "https://data.bls.gov/timeseries/LNS14000000",
    "src": "bls",
-   "fetched": "2026-12-05T17:11:07.309Z"
+   "fetched": "2026-12-05T23:14:30.060Z"
   },
   {
    "id": "us-nfp",
@@ -59,7 +59,7 @@
    "source": "U.S. Bureau of Labor Statistics",
    "sourceUrl": "https://data.bls.gov/timeseries/CES0000000001",
    "src": "bls",
-   "fetched": "2026-12-05T17:11:07.309Z"
+   "fetched": "2026-12-05T23:14:30.060Z"
   },
   {
    "id": "us-cpi",
@@ -74,7 +74,7 @@
    "source": "U.S. Bureau of Labor Statistics",
    "sourceUrl": "https://data.bls.gov/timeseries/CUUR0000SA0",
    "src": "bls",
-   "fetched": "2026-12-05T17:11:07.309Z"
+   "fetched": "2026-12-05T23:14:30.060Z"
   },
   {
    "id": "cot-spx",
@@ -93,7 +93,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-05T17:11:07.309Z"
+   "fetched": "2026-12-05T23:14:30.060Z"
   },
   {
    "id": "cot-btc",
@@ -112,7 +112,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-05T17:11:07.309Z"
+   "fetched": "2026-12-05T23:14:30.060Z"
   },
   {
    "id": "cot-eur",
@@ -131,7 +131,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-05T17:11:07.309Z"
+   "fetched": "2026-12-05T23:14:30.060Z"
   },
   {
    "id": "cot-jpy",
@@ -150,7 +150,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-05T17:11:07.309Z"
+   "fetched": "2026-12-05T23:14:30.060Z"
   },
   {
    "id": "cot-gbp",
@@ -169,7 +169,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-05T17:11:07.309Z"
+   "fetched": "2026-12-05T23:14:30.060Z"
   },
   {
    "id": "cot-oil",
@@ -188,7 +188,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-05T17:11:07.309Z"
+   "fetched": "2026-12-05T23:14:30.060Z"
   },
   {
    "id": "cot-silver",
@@ -207,7 +207,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-05T17:11:07.309Z"
+   "fetched": "2026-12-05T23:14:30.060Z"
   },
   {
    "id": "cot-gold",
@@ -226,7 +226,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-05T17:11:07.309Z"
+   "fetched": "2026-12-05T23:14:30.060Z"
   }
  ],
  "banks": [
@@ -395,10 +395,10 @@
    "label": "البيتكوين",
    "unit": "$",
    "date": "2026-12-05",
-   "close": 43059.8906,
+   "close": 42971.7891,
    "prev": 45358.2891,
-   "chg": -5.07,
-   "wk": -27.67,
+   "chg": -5.26,
+   "wk": -27.82,
    "source": "Yahoo Finance",
    "sourceUrl": "https://finance.yahoo.com/quote/BTC-USD"
   }
