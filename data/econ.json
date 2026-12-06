@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:14:30.060Z",
+ "updated": "2026-12-06T03:56:48.778Z",
  "sources": {
   "bls": {
    "status": "ok",
@@ -19,13 +19,13 @@
   },
   "banks": {
    "status": "partial",
-   "ok": "2026-12-05T23:14:30.060Z",
+   "ok": "2026-12-06T03:56:48.778Z",
    "n": 2,
    "error": "ecb: مفيش بيان في الـ RSS (15 خبر؛ أولهم: Philip R. Lane: The next decade of the EU’s econom / Boris Vujčić: The AI opportunity for the euro area / Boris Vujčić: Effective macroprudential policy in )"
   },
   "markets": {
    "status": "ok",
-   "ok": "2026-12-05T23:14:30.060Z",
+   "ok": "2026-12-06T03:56:48.778Z",
    "n": 8,
    "error": "stooq 403: <meta charset=utf-8><title>Stooq</title><center style=font-f"
   }
@@ -394,11 +394,11 @@
    "s": "btcusd",
    "label": "البيتكوين",
    "unit": "$",
-   "date": "2026-12-05",
-   "close": 42971.7891,
+   "date": "2026-12-06",
+   "close": 44159.7617,
    "prev": 45358.2891,
-   "chg": -5.26,
-   "wk": -27.82,
+   "chg": -2.64,
+   "wk": -25.83,
    "source": "Yahoo Finance",
    "sourceUrl": "https://finance.yahoo.com/quote/BTC-USD"
   }
