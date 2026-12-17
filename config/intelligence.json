@@ -1,0 +1,20 @@
+[
+  {"id":"wikileaks","name":"WikiLeaks","category":"تحقيقات","description":"ويكيليكس · أرشيف تسريبات ووثائق منشورة. راجع سياق الوثيقة وتاريخها مع مصدر مستقل.","url":"https://wikileaks.org/"},
+  {"id":"icij","name":"ICIJ","category":"تحقيقات","description":"الاتحاد الدولي للصحفيين الاستقصائيين · تحقيقات مالية عابرة للحدود.","url":"https://www.icij.org/"},
+  {"id":"occrp","name":"OCCRP","category":"تحقيقات","description":"تحقيقات عن الجريمة المنظمة والفساد وشبكات الشركات.","url":"https://www.occrp.org/"},
+  {"id":"arij","name":"أريج ARIJ","category":"تحقيقات","description":"تحقيقات استقصائية من مصر والعالم العربي.","url":"https://arij.net/"},
+  {"id":"cia","name":"CIA Reading Room","category":"وثائق","description":"غرفة قراءة الوثائق المفرج عنها لوكالة الاستخبارات الأمريكية.","url":"https://www.cia.gov/readingroom/"},
+  {"id":"nara","name":"الأرشيف الوطني الأمريكي","category":"وثائق","description":"فهرس السجلات الحكومية والصور والخرائط التاريخية.","url":"https://catalog.archives.gov/"},
+  {"id":"uk","name":"الأرشيف الوطني البريطاني","category":"وثائق","description":"دليل سجلات بريطانيا التاريخية ومجموعات الأرشيف المحلي.","url":"https://discovery.nationalarchives.gov.uk/"},
+  {"id":"un-library","name":"مكتبة الأمم المتحدة الرقمية","category":"وثائق","description":"قرارات وتقارير ومحاضر جلسات الأمم المتحدة.","url":"https://digitallibrary.un.org/"},
+  {"id":"ap","name":"Associated Press","category":"صحافة عالمية","description":"أسوشيتد برس · أخبار وتقارير مصورة من أنحاء العالم.","url":"https://apnews.com/"},
+  {"id":"dw","name":"DW عربية","category":"صحافة عالمية","description":"دويتشه فيله · تغطية ألمانيا وأوروبا بالعربي.","url":"https://www.dw.com/ar/"},
+  {"id":"africa","name":"allAfrica","category":"صحافة عالمية","description":"تغطيات من صحف ووكالات محلية في أفريقيا.","url":"https://allafrica.com/"},
+  {"id":"ungm","name":"UNGM","category":"مناقصات","description":"إعلانات مشتريات الأمم المتحدة ومواعيد تقديم العروض.","url":"https://www.ungm.org/Public/Notice"},
+  {"id":"worldbank","name":"البنك الدولي","category":"مناقصات","description":"فرص التوريد والتعاقد في المشروعات الممولة من البنك الدولي.","url":"https://projects.worldbank.org/en/projects-operations/procurement"},
+  {"id":"etimad","name":"منصة اعتماد","category":"مناقصات","description":"المنافسات والمشتريات الحكومية في السعودية.","url":"https://tenders.etimad.sa/"},
+  {"id":"ted","name":"TED Europe","category":"مناقصات","description":"إعلانات التعاقدات العامة في الاتحاد الأوروبي.","url":"https://ted.europa.eu/"},
+  {"id":"comtrade","name":"UN Comtrade","category":"تجارة دولية","description":"بيانات الاستيراد والتصدير حسب الدولة والسلعة.","url":"https://comtradeplus.un.org/"},
+  {"id":"itc","name":"Trade Map","category":"تجارة دولية","description":"مركز التجارة الدولية · مقارنة الأسواق والشركاء التجاريين.","url":"https://www.trademap.org/"},
+  {"id":"wto","name":"WTO Stats","category":"تجارة دولية","description":"إحصائيات منظمة التجارة العالمية عن السلع والخدمات.","url":"https://stats.wto.org/"}
+]

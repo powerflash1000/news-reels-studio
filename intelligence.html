@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مركز المعلومات والفرص | استوديو ريلز الأخبار</title>
+<link rel="stylesheet" href="assets/css/style.css?v=mx3oi8f3">
+<style>
+#directory{max-width:1140px;margin:auto;padding:clamp(14px,3vw,36px)}
+#directory h2{margin:0;font-size:clamp(24px,4vw,36px)}
+#filters{display:flex;gap:12px;flex-wrap:wrap;align-items:end;margin:24px 0 12px}
+#filters label{flex:1 1 160px}#filters label:first-child{flex:3 1 280px}
+#filters input,#filters select{width:100%;box-sizing:border-box}
+#cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px}
+#cards article{display:flex;flex-direction:column;margin:0;padding:18px;overflow-wrap:anywhere}
+#cards h3{margin:12px 0 0;text-align:right}#cards p{flex:1;line-height:1.8}
+#cards footer{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#directory [aria-pressed=true]{background:#ffda82;color:#302100;border-color:#ffda82}
+</style>
+</head>
+<body>
+<header class="top"><h1>استوديو ريلز الأخبار</h1><a class="btn ghost" href="index.html">رجوع للاستوديو</a></header>
+<main id="directory">
+<h2>مركز المعلومات والفرص</h2>
+<p class="muted">دوّر في دليل المصادر وافتح الموقع الأصلي عشان تراجع التفاصيل. المفضلة بتتحفظ في المتصفح ده.</p>
+<form id="filters" role="search">
+<label>بحث في الدليل<input type="search" id="query" placeholder="مثلاً ويكيليكس أو مناقصات أو UNGM" dir="auto"></label>
+<label>القسم<select id="category"><option value="">كل الأقسام</option></select></label>
+<button type="button" id="saved" class="btn" aria-pressed="false">☆ المفضلة</button>
+<button type="reset" class="btn ghost">مسح الفلاتر</button>
+</form>
+<p id="notice" role="alert" hidden></p>
+<p id="count" class="muted" role="status">بنحمّل الدليل…</p>
+<button id="retry" class="btn" hidden>جرّب تاني</button>
+<section id="cards" aria-label="المصادر"></section>
+<template id="source"><article class="card"><small class="muted"></small><h3 dir="auto"></h3><p></p><footer><a class="btn pri" target="_blank" rel="noopener noreferrer">افتح المصدر ↗</a><button type="button" class="btn"></button></footer></article></template>
+</main>
+<script type="module" src="js/intelligence.js"></script>
+</body>
+</html>
