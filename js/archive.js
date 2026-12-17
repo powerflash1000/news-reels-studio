@@ -1,6 +1,23 @@
 // تبويب الأرشيف: قصص تاريخية مختارة (ويكيبيديا) + أفلام وجرايد قديمة جاهزة للتصفح (Internet Archive) من غير بحث
 import { archiveBrowse } from './media.js?v=mx3oi8f3';
 
+// مدخل دليل المصادر بجوار أدوات البحث في الاستوديو.
+function addDirectoryLink() {
+  const anchor = document.getElementById('htLink');
+  if (!anchor || document.getElementById('intelligenceLink')) return;
+  const link = document.createElement('a');
+  link.id = 'intelligenceLink';
+  link.className = 'btn ghost';
+  link.href = 'intelligence.html';
+  link.target = 'nrs-intelligence';
+  link.textContent = document.documentElement.lang === 'en' ? '🔎 Sources & opportunities' : '🔎 مركز المعلومات والفرص';
+  anchor.after(link);
+}
+if (typeof document !== 'undefined') {
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', addDirectoryLink, {once: true});
+  else addDirectoryLink();
+}
+
 let data = null;
 export async function loadArchive() {
   if (!data) data = await (await fetch(new URL('../assets/data/archive.json', import.meta.url))).json();
