@@ -1,0 +1,1409 @@
+{
+ "generatedAt": "2026-12-17T19:43:29.081Z",
+ "health": [
+  {
+   "source": "ICIJ",
+   "count": 11,
+   "status": "ok"
+  },
+  {
+   "source": "ProPublica",
+   "count": 20,
+   "status": "ok"
+  },
+  {
+   "source": "The Black Vault",
+   "count": 25,
+   "status": "ok"
+  },
+  {
+   "source": "Federal Register",
+   "count": 25,
+   "status": "ok"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "count": 100,
+   "status": "ok"
+  }
+ ],
+ "items": [
+  {
+   "source": "ProPublica",
+   "category": "تحقيقات",
+   "title": "European Union Hits Donald Trump Jr.’s Wedding Benefactor With Sanctions",
+   "url": "https://www.propublica.org/article/kremlev-banned-european-union-sanctions",
+   "summary": "The post European Union Hits Donald Trump Jr.’s Wedding Benefactor With Sanctions appeared first on ProPublica .",
+   "published": "2026-12-17T18:50:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "ProPublica",
+   "category": "تحقيقات",
+   "title": "Prominent Scientists Urge U.N. to Confront Fossil Fuel Industry Influence on Climate Science",
+   "url": "https://www.propublica.org/article/climate-scientists-united-nations-fossil-fuels-carbon-capture",
+   "summary": "The post Prominent Scientists Urge U.N. to Confront Fossil Fuel Industry Influence on Climate Science appeared first on ProPublica .",
+   "published": "2026-12-17T18:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "Managed Print Services - Copiers and Printers",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/b7fa4bbd-ec0b-45ea-a0f0-cd4088c4fa3c",
+   "summary": "Lycee Francais Charles de Gaulle · Lycee Francais Charles de Gaulle de Londres is a multisite independent school and is looking for a supplier to provide Managed Print Services : manage, optimize, maintain and organise printing devices across locations and organise document workflows.",
+   "published": "2026-12-17T17:45:03.000Z",
+   "deadline": "2027-01-29T12:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "Nature Investment Vehicle: Outline Business Plan and Delivery Framework",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/e6353382-1083-4d68-9ab2-1a3bde1a0d60",
+   "summary": "ENTERPRISE CHESHIRE AND WARRINGTON · Nature is key infrastructure for growth, providing not just a public good in its own right but supporting vital ecosystem services, supporting the water cycle, air quality, passive cooling, and agriculture amongst others. There are significant economic costs associated with nature degradation, including more frequent flood and drought events, and significant economic benefits that can be realised as a co-benef",
+   "published": "2026-12-17T16:43:13.000Z",
+   "deadline": "2027-01-14T17:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "Taxi and MPV (1-8 seats) - Taxi and MPV (1-8 seats)",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/d5728d6b-f1d5-4086-a496-70de92b0ce2a",
+   "summary": "East Sussex County Council · Vehicle type: Saloon Passenger Assistant Required: No Proposed Taxi Route: From: BN7 1HG To: St Johns College MET, BN2 5PB Frequency: Monday , Wednesday, Thursday and Friday Daily School Time: Mon - 9am - 12.30 Wed - 11.30- 15.00 Thurs - 9am - 4.15pm Fri - 9am - 4.30pm This opportunity has been distributed on SProc.net",
+   "published": "2026-12-17T16:22:39.000Z",
+   "deadline": "2026-12-21T12:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "Taxi and MPV (1-8 seats) Passenger Assistant - Taxi and MPV (1-8 seats) Passenger Assistant",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/2b21c4f4-5cc9-4df0-98fa-c2fa52636f60",
+   "summary": "East Sussex County Council · Vehicle type: 4 Passenger Assistant Required: Y Proposed Taxi Route: From: BN21 1DB To: ESA, Hailsham, BN27 3NW Frequency: Mon-Fri Daily School Time: 09:00 - 11:30 Comments for Operator: Child locks to be kept on door until taxi arrives at school and staff present at the car This opportunity has been distributed on SProc.net",
+   "published": "2026-12-17T12:14:39.000Z",
+   "deadline": "2026-12-18T12:00:00.000Z"
+  },
+  {
+   "source": "ProPublica",
+   "category": "تحقيقات",
+   "title": "DraftKings Dismissed Our Investigation as a One-Off. It Wasn’t. Most VIPs in Our Data Showed At-Risk Betting Behavior.",
+   "url": "https://www.propublica.org/article/draftkings-fanduel-vip-data-analysis",
+   "summary": "The post DraftKings Dismissed Our Investigation as a One-Off. It Wasn’t. Most VIPs in Our Data Showed At-Risk Betting Behavior. appeared first on ProPublica .",
+   "published": "2026-12-17T11:30:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "ProPublica",
+   "category": "تحقيقات",
+   "title": "Inside Some of the Least Regulated Schools in the Country",
+   "url": "https://www.propublica.org/article/microschools-child-safety-west-virginia-arkansas",
+   "summary": "The post Inside Some of the Least Regulated Schools in the Country appeared first on ProPublica .",
+   "published": "2026-12-17T11:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "ProPublica",
+   "category": "تحقيقات",
+   "title": "The EPA Spent $273M on Lead Cleanup in Omaha. Our New Test Results Suggest There’s More Work to Be Done.",
+   "url": "https://www.propublica.org/article/omaha-nebraska-lead-testing-council-bluffs-epa",
+   "summary": "The post The EPA Spent $273M on Lead Cleanup in Omaha. Our New Test Results Suggest There’s More Work to Be Done. appeared first on ProPublica .",
+   "published": "2026-12-17T10:30:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "ProPublica",
+   "category": "تحقيقات",
+   "title": "California Depends on Volunteers to Discipline Educators. The State Provides Zero Guidelines.",
+   "url": "https://www.propublica.org/article/california-teacher-misconduct-disciplinary-guidelines",
+   "summary": "The post California Depends on Volunteers to Discipline Educators. The State Provides Zero Guidelines. appeared first on ProPublica .",
+   "published": "2026-12-17T10:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Executive Compensation Disclosure Reform",
+   "url": "https://www.federalregister.gov/documents/2026/12/17/C1-2026-23555/executive-compensation-disclosure-reform",
+   "summary": "",
+   "published": "2026-12-17T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026",
+   "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on",
+   "summary": "",
+   "published": "2026-12-17T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Safety Zone; Bodega Bay Bar Closure, Bodega Bay, CA",
+   "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25760/safety-zone-bodega-bay-bar-closure-bodega-bay-ca",
+   "summary": "The Coast Guard is establishing a temporary safety zone for Bodega Bay bar between Tomales Point and Bodega Head. The safety zone is needed to protect personnel, vessels, and the marine environment from potential hazards associated with extreme weather and tidal conditions exceeding the operational limitations of Coast Guard Search and Rescue surface assets. This zone will be opened and closed via Broadcast Notice to Mariners pending current weat",
+   "published": "2026-12-17T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Termination of the Designation of Sudan for Temporary Protected Status",
+   "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25758/termination-of-the-designation-of-sudan-for-temporary-protected-status",
+   "summary": "Through this notice, the Department of Homeland Security (DHS) announces that the Secretary of Homeland Security (Secretary) is terminating the designation of Sudan for Temporary Protected Status. The designation of Sudan was set to expire on October 19, 2026. After reviewing country conditions and consulting with appropriate U.S. Government agencies, the Secretary determined that Sudan no longer continues to meet the conditions for designation f",
+   "published": "2026-12-17T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Short Position and Short Activity Reporting",
+   "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25756/short-position-and-short-activity-reporting",
+   "summary": "The Securities and Exchange Commission (the \"Commission\") is proposing to amend a rule and to rescind a related form, under the Securities Exchange Act of 1934 (\"Exchange Act\"), requiring institutional investment managers (\"Managers\") to report gross short position and activity information to the Commission. Upon further evaluation, the Commission believes that the statutory purpose for the rule can be achieved in a manner that is less burdensome",
+   "published": "2026-12-17T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Proposed Extension Information Collection; General Inquiries to State Agency Contacts",
+   "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25741/proposed-extension-information-collection-general-inquiries-to-state-agency-contacts",
+   "summary": "The Department of Labor, as part of its continuing effort to reduce paperwork and respondent burden, conducts a pre-clearance consultation program to provide the general public and Federal agencies with an opportunity to comment on proposed and/or continuing collections of information in accordance with the Paperwork Reduction Act of 1995. This program helps to ensure that requested data can be provided in the desired format, reporting burden (ti",
+   "published": "2026-12-17T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Radio Broadcasting Services; San Diego, Texas",
+   "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25740/radio-broadcasting-services-san-diego-texas",
+   "summary": "This document requests comments on a proposal to amend the Table of FM Allotments, by substituting Channel 295A for vacant Channel 273A at San Diego, Texas. A staff engineering analysis determines that Channel 295A can be allotted to San Diego consistent with the Commission's minimum distance separation requirements without a site restriction at the community's reference coordinates 27-45-39 NL and 98-14-20 WL. Additionally, the staff engineering",
+   "published": "2026-12-17T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Concrete and Masonry Construction Standard; Extension of the Office of Management and Budget's (OMB) Approval of Information Collection (Paperwork) Requirements",
+   "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25739/concrete-and-masonry-construction-standard-extension-of-the-office-of-management-and-budgets-omb",
+   "summary": "OSHA solicits public comments concerning the proposal to extend the Office of Management and Budget's (OMB) approval of the information collection requirements specified in the Concrete and Masonry Construction Standard.",
+   "published": "2026-12-17T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Rock Burst Control Plan (Pertains to Underground Metal/Nonmetal Mines)",
+   "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25738/agency-information-collection-activities-submission-for-omb-review-comment-request-rock-burst",
+   "summary": "The Department of Labor (DOL) is submitting this Mine Safety & Health Administration (MSHA)-sponsored information collection request (ICR) to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995 (PRA). Public comments on the ICR are invited.",
+   "published": "2026-12-17T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Personal Protective Equipment for General Industry; Extension of the Office of Management and Budget's (OMB) Approval of Information Collection (Paperwork) Requirements",
+   "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25737/personal-protective-equipment-for-general-industry-extension-of-the-office-of-management-and-budgets",
+   "summary": "OSHA solicits public comments concerning the proposal to extend the Office of Management and Budget's (OMB) approval of the information collection requirements specified in the Personal Protective Equipment for General Industry.",
+   "published": "2026-12-17T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Powered Industrial Trucks Standard; Extension of the Office of Management and Budget's (OMB) Approval of Information Collection (Paperwork) Requirements",
+   "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25736/powered-industrial-trucks-standard-extension-of-the-office-of-management-and-budgets-omb-approval-of",
+   "summary": "OSHA solicits public comments concerning the proposal to extend the Office of Management and Budget's (OMB) approval of the information collection requirements specified in the Powered Industrial Trucks Standard.",
+   "published": "2026-12-17T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Certain Liquid Transfer Devices With an Integral Vial Adapter; Notice of a Commission Determination To Institute a Modification Proceeding",
+   "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25735/certain-liquid-transfer-devices-with-an-integral-vial-adapter-notice-of-a-commission-determination",
+   "summary": "Notice is hereby given that the U.S. International Trade Commission (\"Commission\") has determined to institute a modification proceeding to determine whether importation of certain products violates the limited exclusion order and cease and desist order issued in this investigation.",
+   "published": "2026-12-17T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Standard on Material Hoists, Personnel Hoists, and Elevators; Extension of the Office of Management and Budget's (OMB) Approval of Information Collection (Paperwork) Requirements",
+   "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25734/standard-on-material-hoists-personnel-hoists-and-elevators-extension-of-the-office-of-management-and",
+   "summary": "OSHA solicits public comments concerning the proposal to extend the Office of Management and Budget's (OMB) approval of the information collection requirements specified in the Standard on Material Hoists, Personnel Hoists, and Elevators;",
+   "published": "2026-12-17T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Forensic Practices in Deepfake Detection",
+   "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25733/forensic-practices-in-deepfake-detection",
+   "summary": "The National Institute of Standards and Technology (NIST) at the Department of Commerce requests information from stakeholders in order to gain a better understanding of the operational challenges that super intelligence (SI) (NOTE: See executive order 14434) driven technologies create for forensic examiners, including real-world experience with deepfakes, the limitations of current detection processes in achieving courtroom-ready analysis, and p",
+   "published": "2026-12-17T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Proposed Extension of Information Collection; Producer Price Index Survey",
+   "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25732/proposed-extension-of-information-collection-producer-price-index-survey",
+   "summary": "The Department of Labor, as part of its continuing effort to reduce paperwork and respondent burden, conducts a pre-clearance consultation program to provide the general public and Federal agencies with an opportunity to comment on proposed and/or continuing collections of information in accordance with the Paperwork Reduction Act of 1995. This program helps to ensure that requested data can be provided in the desired format, reporting burden (ti",
+   "published": "2026-12-17T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Proposed Information Collection; Veteran Opportunity Management and Advancement (VOMA)",
+   "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25731/proposed-information-collection-veteran-opportunity-management-and-advancement-voma",
+   "summary": "The Department of Labor (DOL) Veterans' Employment and Training Service (VETS), as part of its continuing effort to reduce paperwork and respondent burden, conducts a pre-clearance request for comment to provide the general public and Federal agencies with an opportunity to comment on proposed collections of information in accordance with the Paperwork Reduction Act of 1995. This request helps to ensure that: requested data can be provided in the",
+   "published": "2026-12-17T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Agency Information Collection Activities: Notice of Request for Extension of a Currently Approved Information Collection",
+   "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25730/agency-information-collection-activities-notice-of-request-for-extension-of-a-currently-approved",
+   "summary": "The FHWA has forwarded the information collection request described in this notice to the Office of Management and Budget (OMB) for approval of an extension for existing information collection. We are required to publish this notice in the Federal Register by the Paperwork Reduction Act of 1995.",
+   "published": "2026-12-17T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Transportation Management Systems Data Translation Tool; Request for Information",
+   "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25729/transportation-management-systems-data-translation-tool-request-for-information",
+   "summary": "The U.S. Department of Transportation's Office of the Assistant Secretary for Research and Technology (OST-R) seeks industry feedback on creating an open-source data translation tool. This toolset would allow different operators such as State Transportation Management Centers (TMC) and State Transportation Data Systems and authorized third parties to share near real time transportation data without relying on restrictive, proprietary software. Th",
+   "published": "2026-12-17T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Welded Stainless Line and Pressure Pipe From the Republic of Türkiye: Preliminary Affirmative Countervailing Duty Determination and Alignment of Final Determination With Final Antidumping Duty Determination",
+   "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25728/welded-stainless-line-and-pressure-pipe-from-the-republic-of-trkiye-preliminary-affirmative",
+   "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that countervailable subsidies are being provided to producers and exporters welded stainless line and pressure pipe (welded stainless pipe) from the Republic of T[uuml]rkiye (T[uuml]rkiye). The period of investigation is January 1, 2025, through December 31, 2025. Interested parties are invited to comment on this preliminary determination.",
+   "published": "2026-12-17T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Welded Stainless Line and Pressure Pipe From India: Preliminary Affirmative Countervailing Duty Determination and Alignment of Final Determination With Final Antidumping Duty Determination",
+   "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25727/welded-stainless-line-and-pressure-pipe-from-india-preliminary-affirmative-countervailing-duty",
+   "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that countervailable subsidies are being provided to producers and exporters of welded stainless line and pressure pipe (welded stainless pipe) from India. The period of investigation is January 1, 2025, through December 31, 2025. Interested parties are invited to comment on this preliminary determination.",
+   "published": "2026-12-17T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Mobile Access Equipment and Subassemblies Thereof From the People's Republic of China: Preliminary Results and Rescission, in Part, of the Countervailing Duty Administrative Review; 2024",
+   "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25726/mobile-access-equipment-and-subassemblies-thereof-from-the-peoples-republic-of-china-preliminary",
+   "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that countervailable subsidies were provided to Zhejiang Dingli Machinery Co., Ltd. (Dingli) and Hunan Sinoboom Intelligent Equipment Co., Ltd. (Sinoboom), producers and exporters of mobile access equipment and subassemblies thereof (MAE) from the People's Republic of China (China). The period of review (POR) is January 1, 2024, through December 31, 2024. In addition, Commerce is",
+   "published": "2026-12-17T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Medical Devices; Exemptions From Premarket Notification: Class I Devices",
+   "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25725/medical-devices-exemptions-from-premarket-notification-class-i-devices",
+   "summary": "The Food and Drug Administration (FDA) is publishing a notice setting forth its determination that certain class I devices no longer require premarket notification, subject to certain limitations. FDA is publishing this notice in accordance with procedures established by the 21st Century Cures Act. The class I devices identified in this notice are now exempt from premarket notification requirements, subject to certain limitations. These exemption",
+   "published": "2026-12-17T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Notice of Proposed Subaward Under a Council-Selected Restoration Component Award",
+   "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25724/notice-of-proposed-subaward-under-a-council-selected-restoration-component-award",
+   "summary": "The Gulf Coast Ecosystem Restoration Council (Council) publishes notice of a proposed modification of the subaward from the Texas Commission on Environmental Quality to The Nature Conservancy, a nonprofit organization, for the purpose of land acquisition in accordance with the Council's Texas Land Acquisition Program for Coastal Conservation Award set forth in the Council's 2021 Funded Priorities List.",
+   "published": "2026-12-17T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Designation of Three Areas as High Intensity Drug Trafficking Areas",
+   "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25723/designation-of-three-areas-as-high-intensity-drug-trafficking-areas",
+   "summary": "The Director of the Office of National Drug Control Policy designated three additional areas as HIDTAs.",
+   "published": "2026-12-17T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Regulation D: Reserve Requirements of Depository Institutions",
+   "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25722/regulation-d-reserve-requirements-of-depository-institutions",
+   "summary": "The Board of Governors of the Federal Reserve System (\"Board\") has adopted final amendments to its Regulation D to revise the rate of interest paid on balances (\"IORB\") maintained at Federal Reserve Banks by or on behalf of eligible institutions. The final amendments specify that IORB is 4.15 percent, a 0.25 percentage point increase from its prior level. The amendment is intended to enhance the role of IORB in maintaining the federal funds rate ",
+   "published": "2026-12-17T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "VCSO & Specialist SME Contracts Framework",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/4181775c-b335-47f7-b6b4-5f32b0155f13",
+   "summary": "NHS Essex Integrated Care Board · NHS Essex Integrated Care Board (herein referred to as the Authority) seeks suitably qualified Providers for the establishment of this Framework Agreement for the provision of Voluntary Sector and Specialist SME Contracts in Essex (previously referred to as the Pseudo Dynamic Purchasing System PDPS). The overarching contract period of this Framework Agreement is from the 01/04/2024 - 31/03/2028 (a total of 4-year",
+   "published": "2026-12-16T19:25:57.000Z",
+   "deadline": "2027-01-15T17:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "VCSO & Specialist SME Contracts Framework",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/6945ce2a-9ad5-4b69-9bf0-ea5555201df9",
+   "summary": "NHS Essex Integrated Care Board · NHS Essex Integrated Care Board (herein referred to as the Authority) seeks suitably qualified Providers for the establishment of this Framework Agreement for the provision of Voluntary Sector and Specialist SME Contracts in Essex (previously referred to as the Pseudo Dynamic Purchasing System PDPS). The overarching contract period of this Framework Agreement is from the 01/04/2024 - 31/03/2028 (a total of 4-year",
+   "published": "2026-12-16T19:25:34.000Z",
+   "deadline": "2027-01-15T17:00:00.000Z"
+  },
+  {
+   "source": "The Black Vault",
+   "category": "وثائق",
+   "title": "Bush Presidential Library Releases UAP Records as Outstanding FOIA Requests Face Delays of Up to 12 More Years",
+   "url": "https://www.theblackvault.com/documentarchive/bush-presidential-library-releases-uap-records-as-outstanding-foia-requests-face-delays-of-up-to-12-more-years/?utm_source=rss&",
+   "summary": "The George W. Bush Presidential Library has released a collection of records related to unidentified anomalous phenomena (UAP), including White House correspondence, reports involving unidentified objects and aircraft, congressional inquiries into UFOs, records referencing Roswell and Area 51, and materials generated by the National Security Council (NSC). The collection, designated 2026-0174-P: Records on Unidentified Anomalous [...] The post Bu",
+   "published": "2026-12-16T18:41:37.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "GB-Middlesbrough: International Enquiry and Conversion Management",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/3f7f5212-e503-4c2c-997f-f97b6ec9dce2",
+   "summary": "Teesside University · Teesside University is seeking an external supplier to undertake enquiry and conversion management services to support the University's growth ambitions through successful international student recruitment and retention. Additional information: The contracting authority considers that this contract may be suitable for economic operators that are small or medium enterprises (SMEs). However, any selection of tenderers will be ",
+   "published": "2026-12-16T16:50:02.000Z",
+   "deadline": "2027-01-22T17:00:00.000Z"
+  },
+  {
+   "source": "ICIJ",
+   "category": "تحقيقات",
+   "title": "Cuts hollowed out agencies fighting a record wave of scams, watchdog finds",
+   "url": "https://www.icij.org/news/2026/12/cuts-hollowed-out-agencies-fighting-a-record-wave-of-scams-watchdog-finds/",
+   "summary": "The Government Accountability Office, Congress's nonpartisan watchdog, says agencies that fight fraud have lost staff and expertise as reported fraud losses passed $19 billion.",
+   "published": "2026-12-16T15:52:16.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "CA18842 - LET Education Trust tender for catering services",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/1cacc039-e68d-48cb-a250-fe044870d829",
+   "summary": "LET EDUCATION TRUST · LET Education Trust is a growing family of primary and secondary schools across Lancashire. The Trust are seeking a catering contractor to provide catering services to four of their schools, two primary and two secondary. The contract will be awarded for a period of 3 years commencing 1st September 2027 with an option to extend for a further one plus one years, which will be measured on the achievement of agreed Key Performa",
+   "published": "2026-12-16T14:57:14.000Z",
+   "deadline": "2027-02-08T10:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "5157/EFM/RH - Fire Alarm Maintenance Service",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/684f64ce-652f-428f-9b70-2390d7641481",
+   "summary": "UNIVERSITY OF SHEFFIELD · 5157/EFM/RH - Fire Alarm Maintenance Service The University of Sheffield is looking to contract with a supplier for the Provision of Fire Alarm Maintenance across the University of Sheffield campus and wider Advanced Mechanical Research Centre (AMRC) sites. The chosen Contractor will manage all works undertaken to the Fire Alarm Systems, working in accordance with the current edition of British Standard BS 5839-1:2025, i",
+   "published": "2026-12-16T14:04:29.000Z",
+   "deadline": "2027-01-15T12:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "GB-London: London Museum- Board Member Recruitment Partner",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/9440c0f9-a9f1-43da-ae6c-1f814a9ef1ca",
+   "summary": "London Musem · London Museum, acting on behalf of the Greater London Authority, seeks to appoint an executive search and recruitment partner to identify and recruit new Board Governors, including candidates with the potential to become Chair of the Board from July 2027. Additional information: The contracting authority considers that this contract may be suitable for economic operators that are small or medium enterprises (SMEs). However, any sel",
+   "published": "2026-12-16T12:30:05.000Z",
+   "deadline": "2027-01-15T12:00:00.000Z"
+  },
+  {
+   "source": "ProPublica",
+   "category": "تحقيقات",
+   "title": "Defense Contractor Told FBI He Illegally Bankrolled Top Senate Democrat’s Campaign",
+   "url": "https://www.propublica.org/article/brian-schatz-campaign-contributions-martin-kao-navatek",
+   "summary": "The post Defense Contractor Told FBI He Illegally Bankrolled Top Senate Democrat’s Campaign appeared first on ProPublica .",
+   "published": "2026-12-16T11:30:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "ProPublica",
+   "category": "تحقيقات",
+   "title": "State Watchdog Agency Investigates Oklahoma Corporation Commission, Which Regulates Industries Including Oil And Gas",
+   "url": "https://www.propublica.org/article/oklahoma-corporation-commission-oil-gas-oversight-investigation",
+   "summary": "The post State Watchdog Agency Investigates Oklahoma Corporation Commission, Which Regulates Industries Including Oil And Gas appeared first on ProPublica .",
+   "published": "2026-12-16T11:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "ProPublica",
+   "category": "تحقيقات",
+   "title": "Election Deniers Scramble to Keep Hold Over Georgia’s Election Board Before Democrats Take Office",
+   "url": "https://www.propublica.org/article/georgia-election-board-ein-new-bylaws",
+   "summary": "The post Election Deniers Scramble to Keep Hold Over Georgia’s Election Board Before Democrats Take Office appeared first on ProPublica .",
+   "published": "2026-12-16T10:30:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "Quality Assurance and Testing for IT Systems 2 extension notice",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/8c87b941-6fd0-42b2-82bf-85663d995501",
+   "summary": "GOVERNMENT COMMERCIAL AGENCY · Crown Commercial Service (CCS) set up a dynamic purchasing system for an initial period of 48 months. The time limit for expressions of interest was extended to 1 July 2025 and this date has now been extended to 23 February 2029. CCS is inviting bidders to request to participate for the Quality Assurance and Testing for IT Systems 2 DPS. This DPS will provide central government and wider public sector departments th",
+   "published": "2026-12-16T10:15:10.000Z",
+   "deadline": "2029-02-23T17:00:00.000Z"
+  },
+  {
+   "source": "ProPublica",
+   "category": "تحقيقات",
+   "title": "The Mitch McConnell Era Is Over. He Leaves a Weakened Senate as His Legacy.",
+   "url": "https://www.propublica.org/article/mitch-mcconnell-senate-legacy-retired",
+   "summary": "The post The Mitch McConnell Era Is Over. He Leaves a Weakened Senate as His Legacy. appeared first on ProPublica .",
+   "published": "2026-12-16T10:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "Procurement of Office furniture",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/16f21f14-03c4-4704-8315-1b87ca44d69d",
+   "summary": "Chemonics International, Inc. · Partnership Fund for a Resilient Ukraine Phase 2 (PFRU-2) is a multi-year, multi-donor-funded programme managed by the UK's Foreign, Commonwealth and Development Office. As part of its project activities, PFRU-2 is seeking an organization to supply the Office furniture. Please note the following important tender provisions: the deadline for submitting proposals is December 30, 2026, at 15:00 Kyiv time; all question",
+   "published": "2026-12-16T05:13:35.000Z",
+   "deadline": "2026-12-30T15:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "Procurement of Inflatable Pneumatic Frame Tent Sets with Additional Equipment",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/b5d6201c-09b0-47ae-bf21-c2e04423e879",
+   "summary": "Chemonics International, Inc. · Partnership Fund for a Resilient Ukraine Phase 2 (PFRU-2) is a multi-year, multi-donor-funded programme managed by the UK's Foreign, Commonwealth and Development Office. As part of its project activities, PFRU-2 is seeking an organization to supply the Inflatable Pneumatic Frame Tent Sets with Additional Equipment. Please note the following important tender provisions: • the deadline for submitting proposals is Dec",
+   "published": "2026-12-16T02:29:50.000Z",
+   "deadline": "2026-12-30T10:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "Muswell Hill Playing Fields - Urgent initial security works and long term robust installations",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/8a5a1742-c14e-404d-bdff-6638e8462719",
+   "summary": "London Borough of Haringey · The council is inviting suitably experienced and qualified Contractors/Suppliers to tender for the provision of a more robust security solution at the Coppetts Road entrance to Muswell Hill Playing Fields, in accordance with the ITT documents. Additional information: https://londonconstructionprogramme.co.uk/services/dynamic-purchasing-systems/",
+   "published": "2026-12-15T21:49:09.000Z",
+   "deadline": "2027-01-22T13:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "CA18836 - The Northern Film and TV Studios - Construction of a New Soundstage Facility",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/78fedb0f-7757-46e6-87f5-72de66e6a32a",
+   "summary": "The Northern School of Art · A Competitive Flexible Procedure comprising of a two-stage restricted tender process. The Northern Studios Hartlepool Limited, in partnership with Hartlepool Borough Council and The Northern School of Art, is seeking to appoint a suitably qualified and experienced contractor to deliver the construction of a new, purpose-built film and television production facility at The Northern Studios in Hartlepool. To access this",
+   "published": "2026-12-15T18:27:15.000Z",
+   "deadline": "2027-01-22T12:00:00.000Z"
+  },
+  {
+   "source": "ICIJ",
+   "category": "تحقيقات",
+   "title": "EU states are shirking requirements to bolster access to beneficial ownership registries",
+   "url": "https://www.icij.org/news/2026/12/eu-states-are-shirking-requirements-to-bolster-access-to-beneficial-ownership-registries/",
+   "summary": "The legal deadline for countries to give journalists and NGOs access to the data passed in July. Months later, most member states still haven’t complied.",
+   "published": "2026-12-15T17:58:43.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "CA18829 - Catering tender for Hamwic Education Trust",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/d5e4b1ab-4335-449d-a2eb-7d7ed76d7f09",
+   "summary": "Hamwic Education Trust · Hamwic Education Trust (HET) operates a network of primary and secondary schools and an alternative provision setting, all of which require a catering partner who can balance high nutritional standards, operational excellence, and genuine social impact. Across the Trust, there is a clear emphasis on freshly prepared meals using locally sourced ingredients, menu variety suited to different age groups, and full compliance w",
+   "published": "2026-12-15T16:03:06.000Z",
+   "deadline": "2027-01-22T12:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "TD2400 - Provision of Commercial Advisory Services",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/5add9347-c980-453d-9acb-572695f08f73",
+   "summary": "Derby City Council · Derby City Council (the Council) is undertaking this procurement to establish a contract for the provision of commercial advisory services with respect to matters relating to property, regeneration and economic growth. The procurement process adopted by the Council is based on the 'Open' tendering procedure as detailed in the Procurement Act 2023 (the \"Act\") and the Procurement Regulations 2024 (the \"Regulations\".) The initia",
+   "published": "2026-12-15T14:30:38.000Z",
+   "deadline": "2027-01-25T12:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "Transport Vehicle lease",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/1aa7541c-2afa-4025-b06b-ed488d1d8d24",
+   "summary": "Leeds Teaching Hospitals NHS Trust · Leeds Teaching Hospitals NHS Trust (LTHT) is seeking to appoint suitably qualified and experienced supplier(s) for the provision of vehicle leasing services to support the Trust's operational transport requirements. The procurement is divided into two Lots, and suppliers may submit tenders for one or both Lots. The contract will be for an initial period of 60 months (5 years), with the option to extend for a f",
+   "published": "2026-12-15T14:01:18.000Z",
+   "deadline": "2027-01-15T12:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "Taxi and MPV (1-8 seats) - Taxi and MPV (1-8 seats)",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/8c1d1d55-5d0a-4410-b71a-5d332f2afe7a",
+   "summary": "East Sussex County Council · Vehicle type: Saloon Passenger Assistant Required: No Proposed Taxi Route: From: BN26 5LY To: White House Academy - BN27 2FB Frequency: Monday to Friday Daily School Time: 08:30-15:15 This opportunity has been distributed on SProc.net",
+   "published": "2026-12-15T12:50:41.000Z",
+   "deadline": "2026-12-18T13:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "SUPPLY CHAIN NOTICE - WC1857736 - MSY500 - Watsons Mole Refurbishment and Extension of Slipway, Dhekelia, CYPRUS",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/45e5726d-59b5-4420-b26e-a403d8af3942",
+   "summary": "Ministry of Defence · WC1857736 - MSY500 - Watsons Mole Refurbishment and Extension of Slipway - Break out defective concrete slipway to prepare the sub-base to key in new concrete blocks. - At the end of new slipway construct new concrete beam. - Provide sand/cement bags at the toe of ramp beam to provide protection from scouring. - New slip way to be approximately 16m x 17m and is to comprise of interlocking concrete blocks. - Remove steel stru",
+   "published": "2026-12-15T12:21:24.000Z",
+   "deadline": "2026-12-23T23:59:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "FCA Fitness Centre",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/0e35473e-622d-4444-9213-8db8e2e16fc4",
+   "summary": "FCA · The Financial Conduct Authority (FCA) is seeking a suitably qualified supplier to manage and operate its on-site Fitness Centre in Stratford, London. Services will include day-to-day gym management, fitness and wellbeing programmes, equipment maintenance and replacement, and associated member support services. All tender responses must be submitted electronically via the Financial Conduct Authority's (FCA) Atamis eProcurement portal. Suppli",
+   "published": "2026-12-15T11:49:45.000Z",
+   "deadline": "2027-01-22T12:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "FCA Fitness Centre",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/dc825b65-4b4d-4488-9b47-47ed11dd6aa9",
+   "summary": "FCA · The Financial Conduct Authority (FCA) is seeking a suitably qualified supplier to manage and operate its on-site Fitness Centre in Stratford, London. Services will include day-to-day gym management, fitness and wellbeing programmes, equipment maintenance and replacement, and associated member support services.",
+   "published": "2026-12-15T11:45:19.000Z",
+   "deadline": "2027-01-22T12:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "GB-Loughborough: Brooksby Equine Arena Riding Surface Replacement",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/5cb40f20-85b7-4218-a763-c2a8aeea5690",
+   "summary": "Loughborough College · The College seeks a specialist contractor to replace the indoor equestrian arena riding surface and reuse suitable existing material in the outdoor arena at Brooksby College.",
+   "published": "2026-12-15T11:20:02.000Z",
+   "deadline": "2027-01-26T12:00:00.000Z"
+  },
+  {
+   "source": "ProPublica",
+   "category": "تحقيقات",
+   "title": "Dr. Joseph Mercola Retracts His Articles Criticizing Vitamin K Shots Following ProPublica’s New Questions",
+   "url": "https://www.propublica.org/article/joseph-mercola-vitamin-k-shot-retractions",
+   "summary": "The post Dr. Joseph Mercola Retracts His Articles Criticizing Vitamin K Shots Following ProPublica’s New Questions appeared first on ProPublica .",
+   "published": "2026-12-15T10:30:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "TD2370 - Flexible Framework for the Provision of Community Short Breaks",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/8880eeeb-af31-40f8-9887-a06bc5166ef0",
+   "summary": "DERBY CITY COUNCIL · Derby City Council is seeking to commission a flexible framework of Suppliers for the delivery of Community Short Breaks for Children and Young People with disabilities, aged 5 to 17 years, living in Derby City. To provide Community Short Breaks in community settings, for Children and Young People with disabilities aged 5 to 17 years, providing them with enjoyable experiences away from their primary carers, thereby contributi",
+   "published": "2026-12-15T10:16:25.000Z",
+   "deadline": "2027-02-01T10:00:00.000Z"
+  },
+  {
+   "source": "ProPublica",
+   "category": "تحقيقات",
+   "title": "This Telecom Giant Charges Some Alaska Schools $80,000 or More Per Student for Internet",
+   "url": "https://www.propublica.org/article/alaska-schools-internet-gci",
+   "summary": "The post This Telecom Giant Charges Some Alaska Schools $80,000 or More Per Student for Internet appeared first on ProPublica .",
+   "published": "2026-12-15T10:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "Taxi and MPV (1-8 seats) Passenger Assistant - Taxi and MPV (1-8 seats) Passenger Assistant",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/e124beb0-d89d-46f0-834d-8ccff7f461ef",
+   "summary": "East Sussex County Council · Vehicle type: Saloon Passenger Assistant Required: Yes Proposed Taxi Route: From: TN38 8BQ To: BN26 6TX Tuesday, BN8 6HQ Thursday EOTAS Hale Farm 18.5 miles EOTAS Jijies Rest Alpaca Farm 20.9 miles Frequency: Tuesday and Thursday only Daily School Time: 09:00 to 11:45 both days Comments for Operator: ASD, SpLD This opportunity has been distributed on SProc.net",
+   "published": "2026-12-15T09:36:40.000Z",
+   "deadline": "2026-12-18T13:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "Procurement of Pumping Equipment",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/c11d0dd9-5c86-47a7-b5d7-626bdc7fb080",
+   "summary": "Chemonics International, Inc. · Partnership Fund for a Resilient Ukraine Phase 2 (PFRU-2) is a multi-year, multi-donor-funded programme managed by the UK's Foreign, Commonwealth and Development Office. As part of its project activities, PFRU-2 is seeking an organization to supply the Pumping Equipment. Please note the following important tender provisions: the deadline for submitting proposals is December 21, 2026, at 15:00 Kyiv time; all questio",
+   "published": "2026-12-15T06:02:32.000Z",
+   "deadline": "2026-12-21T15:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "CA18692 - Co-op Academies Trust - Cleaning tender for 4 schools",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/c8e9d830-cb5f-4768-b27f-e3daa30a9561",
+   "summary": "The Co-operative Academy of Manchester · Cleaning tender for Co-op Academies; Beckfield (Bradford) Princeville (Bradford) Priesthorpe (Leeds) Southfield 6th Form (Bradford) To access this competition: Registered: Login to https://suppliers.multiquote.com and view the opportunity CA18692. Not registered: Visit https://suppliers.multiquote.com then register and quote CA18692 as the reason for registration. Any queries please contact MultiQuote on 0",
+   "published": "2026-12-14T17:12:09.000Z",
+   "deadline": "2027-01-25T12:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "Energy System Readiness for Targeted Electric Mobility Pilots in Cambodia",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/1b14c0a6-4322-4070-94fc-e585ed08e9d9",
+   "summary": "PALLADIUM INTERNATIONAL LIMITED · The UK Government's Partnering for Accelerated Climate Transitions (UK PACT) programme is inviting proposals from qualified suppliers for the services detailed in the RfQ. Cambodia is advancing its clean energy and electric vehicle (EV) agenda, yet the electricity system implications of transport electrification remain largely unassessed. Two transport segments present significant opportunities due to their predi",
+   "published": "2026-12-14T16:38:04.000Z",
+   "deadline": "2027-01-11T17:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "Parental Advocacy",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/e1b0cb34-3ebf-4204-8136-a722a644f477",
+   "summary": "Oldham Council · Independent Parental Advocacy Service for Parents with Children in Care, On the Edge of Care, or Subject to Public Law Outline (PLO) Processes The overall purpose of the Parental Advocacy Service is to provide independent, strengths-based advocacy and practical support to parents whose children are at risk of entering care, are subject to pre-proceedings, or are already looked after. The service will support parents to understand",
+   "published": "2026-12-14T15:27:35.000Z",
+   "deadline": "2027-01-13T12:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "Beattie Rise and Turnpike Play Areas",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/11fa5c81-19b4-4d66-86be-e24ab13ef975",
+   "summary": "Hedge End Town Council · Hedge End Town Council will be updating the existing play areas at Beattie Rise and Turnpike Way. The two new play areas are within 2 miles of each other. The existing facilities serve different catchment areas and require different approaches; Beattie Rise is aimed at children on route to the local primary schools and from the nearby housing estate. Turnpike Way is extremely popular and is sited between a primary and sec",
+   "published": "2026-12-14T15:17:00.000Z",
+   "deadline": "2027-04-05T11:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "Supply of Medical Supplies and Equipment",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/db64edb7-2274-48cf-b0cd-ae67da4ff84f",
+   "summary": "UNITE PROCUREMENT UK LIMITED · Unite Procurement UK Limited (part of Unite Holding SE), on behalf of the Ministry of Defence, is seeking suppliers to join the Unite Procurement Platform to support the supply of Medical Supplies and Equipment The procurement covers: Unite Procurement UK Limited, on behalf of the Ministry of Defence, is seeking suppliers to provide medical supplies and equipment through the Unite Procurement Platform. The requireme",
+   "published": "2026-12-14T14:17:46.000Z",
+   "deadline": "2027-01-04T16:00:00.000Z"
+  },
+  {
+   "source": "ProPublica",
+   "category": "تحقيقات",
+   "title": "How a California Climate Program Benefited Wisconsin Dairies With a History of Water Pollution",
+   "url": "https://www.propublica.org/article/wisconsin-dairy-farms-water-pollution-california-methane",
+   "summary": "The post How a California Climate Program Benefited Wisconsin Dairies With a History of Water Pollution appeared first on ProPublica .",
+   "published": "2026-12-14T12:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "CA18547 - Shooters Hill Sixth Form College - Tender for Football Academy",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/23f847d2-df27-449a-af1b-89bffb94183b",
+   "summary": "Shooters Hill Sixth Form College · Shooters Hill Sixth Form College are looking for a single supplier to run and manage their Football Academy. This is a 3 year contract starting 1 September 2027 with the option of 2 x 12 month contract extensions. The services are currently outsourced. To access this competition: Registered: Login to https://suppliers.multiquote.com and view the opportunity CA18547. Not registered: Visit https://suppliers.multiq",
+   "published": "2026-12-14T11:03:17.000Z",
+   "deadline": "2027-01-22T17:00:00.000Z"
+  },
+  {
+   "source": "ProPublica",
+   "category": "تحقيقات",
+   "title": "“My Sin Was Saying No”: The Women Who Made It Out of Doug Wilson’s Biblical Patriarchy",
+   "url": "https://www.propublica.org/article/doug-wilson-crec-church-abuse",
+   "summary": "The post “My Sin Was Saying No”: The Women Who Made It Out of Doug Wilson’s Biblical Patriarchy appeared first on ProPublica .",
+   "published": "2026-12-14T11:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "ProPublica",
+   "category": "تحقيقات",
+   "title": "Florida Highway Patrol Turned Its Focus to Immigration Enforcement. The Consequences Have Been Stark.",
+   "url": "https://www.propublica.org/article/florida-highway-patrol-immigration-palm-beach-county",
+   "summary": "The post Florida Highway Patrol Turned Its Focus to Immigration Enforcement. The Consequences Have Been Stark. appeared first on ProPublica .",
+   "published": "2026-12-14T10:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "The Black Vault",
+   "category": "وثائق",
+   "title": "Newly Released Audio Revisits the Air Force’s Historic 1952 UFO Press Conference",
+   "url": "https://www.theblackvault.com/documentarchive/newly-released-audio-revisits-the-air-forces-historic-1952-ufo-press-conference/?utm_source=rss&",
+   "summary": "On July 29, 1952, the U.S. Air Force held a press conference at the Pentagon following a series of widely publicized unidentified flying object (UFO) sightings over Washington, D.C., and the surrounding area. The incidents, which occurred primarily over two consecutive weekends in July, involved unusual radar returns, visual observations by commercial and military pilots, [...] The post Newly Released Audio Revisits the Air Force’s Historic 1952 ",
+   "published": "2026-12-12T15:05:54.000Z",
+   "deadline": null
+  },
+  {
+   "source": "ProPublica",
+   "category": "تحقيقات",
+   "title": "She Listened to Misinformation About Vitamin K Shots. Then Her Son’s Brain Started Bleeding.",
+   "url": "https://www.propublica.org/article/vitamin-k-shots-maha-misinformation-influencers",
+   "summary": "The post She Listened to Misinformation About Vitamin K Shots. Then Her Son’s Brain Started Bleeding. appeared first on ProPublica .",
+   "published": "2026-12-12T11:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "ProPublica",
+   "category": "تحقيقات",
+   "title": "She Just Graduated High School. After Her Mother Was Deported, She Took Custody of Her Younger Sisters.",
+   "url": "https://www.propublica.org/article/immigration-third-country-deportation-family-story",
+   "summary": "The post She Just Graduated High School. After Her Mother Was Deported, She Took Custody of Her Younger Sisters. appeared first on ProPublica .",
+   "published": "2026-12-12T10:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "Healthy Homes Dorset 2027",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/7165839f-4657-4ec6-b9f1-ec486e4aa257",
+   "summary": "Dorset Council · Dorset Council is undertaking a competitive procurement to appoint a suitably qualified and experienced provider to deliver the Healthy Homes Dorset 2027 service, replacing the existing contractual arrangements. The service aims to improve housing conditions, reduce fuel poverty and tackle cold-related health inequalities across Dorset, Bournemouth, Christchurch and Poole. The appointed provider will be responsible for delivering",
+   "published": "2026-12-11T17:14:42.000Z",
+   "deadline": "2027-01-14T14:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "DSP1 1457 - Tree Fell",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/1ade4d72-9534-444f-a634-16548478659b",
+   "summary": "London Borough of Haringey · DSP1 1457 - Tree Fell Additional information: https://londonconstructionprogramme.co.uk/services/dynamic-purchasing-systems/",
+   "published": "2026-12-11T13:49:46.000Z",
+   "deadline": "2027-01-04T13:47:17.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "DSP1 1459 - PiCUS Tests Haringey Council",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/c7a6ae69-598b-490e-9a47-d5cf023c26ab",
+   "summary": "London Borough of Haringey · DSP1 1459 - PiCUS Tests Haringey Council Additional information: https://londonconstructionprogramme.co.uk/services/dynamic-purchasing-systems/",
+   "published": "2026-12-11T13:36:59.000Z",
+   "deadline": "2027-01-03T13:33:55.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "DSP1 1450 - Duckett and Green Gate Common Tree Works",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/a97fbdef-00f4-4115-92c9-254d73c86b31",
+   "summary": "London Borough of Haringey · DSP1 1450 - Duckett and Green Gate Common Tree Works\\r Additional information: https://londonconstructionprogramme.co.uk/services/dynamic-purchasing-systems/",
+   "published": "2026-12-11T11:36:12.000Z",
+   "deadline": "2027-01-14T11:10:53.000Z"
+  },
+  {
+   "source": "ProPublica",
+   "category": "تحقيقات",
+   "title": "They Were Freed From ICE Detention. Then They Faced a Choice: Fight to Stay, or Leave?",
+   "url": "https://www.propublica.org/article/they-were-freed-from-ice-detention-then-they-faced-a-choice-fight-to-stay-or-leave",
+   "summary": "The post They Were Freed From ICE Detention. Then They Faced a Choice: Fight to Stay, or Leave? appeared first on ProPublica .",
+   "published": "2026-12-11T11:05:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "ProPublica",
+   "category": "تحقيقات",
+   "title": "The Lost Senior Year: Students Describe the Wreckage of Trump’s Mass Deportation Campaign",
+   "url": "https://projects.propublica.org/lost-senior-year-immigration-trump/",
+   "summary": "The post The Lost Senior Year: Students Describe the Wreckage of Trump’s Mass Deportation Campaign appeared first on ProPublica .",
+   "published": "2026-12-11T11:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "Seasonal Beds and Planting Contract",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/6d67c2b7-eeca-42cb-b8f4-47792a9e923c",
+   "summary": "Seaford Town Council · Seaford Town Council (\"The Council\") invites tenders for the provision of horticulture and planting services across various sites within the Town Council's land portfolio. The Council is seeking a knowledgeable, proactive, and creative Contractor to enhance the appearance of Seaford through high-quality planting and horticultural care. The sites covered by this contract play an important role in the character and attractive",
+   "published": "2026-12-11T10:20:45.000Z",
+   "deadline": "2027-01-15T23:59:00.000Z"
+  },
+  {
+   "source": "ICIJ",
+   "category": "تحقيقات",
+   "title": "International watchdog warns of major gap in US fight against money laundering",
+   "url": "https://www.icij.org/investigations/fincen-files/international-watchdog-warns-of-major-gap-in-u-s-fight-against-money-laundering/",
+   "summary": "The Financial Action Task Force knocked Trump admin exemptions to the Corporate Transparency Act — changes now being challenged in court.",
+   "published": "2026-12-10T19:27:43.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "West London College student computers",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/ecfa7456-4669-48b5-b75e-c283f42ca8cd",
+   "summary": "West London College · Suppliers may propose either new or manufacturer-refurbished/remanufactured equipment. Where refurbished equipment is offered, it must: Be fully tested and certified by the manufacturer or accredited refurbishment partner. Be supplied with a minimum 1-year warranty. Be in good cosmetic condition with no functional defects, Class A. Meet or exceed the minimum technical specification outlined in this document. Clearly identify",
+   "published": "2026-12-10T17:45:08.000Z",
+   "deadline": "2026-12-18T12:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "WLC Hammersmith & Fulham Campus entrance lobby",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/bc7bad12-f512-4b2a-b7c6-a092de9bc359",
+   "summary": "West London College · This project provides new flooring and redecoration to the Level 3 Entrance Lobby at WLC Hammersmith. The outline scope of the project is as follows: Replace existing carpet tiles with new entrance mat, carpet tiles and vinyl flooring Install new independent feature lighting circuit Redecoration Some of the works can be carried out during normal working hours with careful segregation of work areas. It is anticipated that hig",
+   "published": "2026-12-10T17:45:06.000Z",
+   "deadline": "2027-01-08T12:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "WLC Strive AV's ViewSonic Entry solution",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/60e53a1e-5656-4be2-8702-ddacdb1d87c7",
+   "summary": "West London College · The College is seeking to replace the existing audio-visual (AV) resources across 27 classrooms and requires the deinstallation of existing AV equipment, the supply, installation, configuration and commissioning of replacement classroom AV systems, across three sites. The College currently operate a significant estate of ViewSonic interactive displays, including both wall-mounted and mobile installations, with a large number",
+   "published": "2026-12-10T17:45:04.000Z",
+   "deadline": "2026-12-18T12:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "Castle Dene Play Area Refurbishment Project",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/f844047c-74ba-4a0b-85d9-f0f8492aa54c",
+   "summary": "Northumberland County Council · 1.1 Prudhoe Town Council seeks design and build proposals from experienced play area installers to provide a fit-for-purpose play area, including a range of play equipment and a surfacing scheme appropriate to Castle Dene and its users. 1.2 The proposed user age range is toddlers to mid-teens. Tenderers must demonstrate how their designs meet the needs of children across this range. 1.3 It is anticipated that const",
+   "published": "2026-12-10T17:16:18.000Z",
+   "deadline": "2027-01-14T12:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "Signage Design, Provision & Installation Contractor (HTP)",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/742a758d-dbc8-423f-956f-4ab9b1db8f84",
+   "summary": "The Shrewsbury and Telford Hospital NHS Trust · Provision of signage to a new ward Additional information: To express interest and participate in the tender, please register and apply via Atamis e-sourcing portal https://health-family.force.com/s/Welcome. Should Tenderers have any queries, or having problems using the portal, they should contact Helpdesk at: Phone: 0800 9956035 E-mail: support-health@atamis.co.uk",
+   "published": "2026-12-10T16:31:39.000Z",
+   "deadline": "2026-12-18T12:00:00.000Z"
+  },
+  {
+   "source": "ProPublica",
+   "category": "تحقيقات",
+   "title": "A Federal Ban May Shut Down the “Wild West” of Colorado’s Lucrative Hemp Industry",
+   "url": "https://www.propublica.org/article/colorado-marijuana-hemp-worker-safety-federal-ban",
+   "summary": "The post A Federal Ban May Shut Down the “Wild West” of Colorado’s Lucrative Hemp Industry appeared first on ProPublica .",
+   "published": "2026-12-10T16:30:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "Hard FM - Regency Hall",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/ae14f81d-2267-4dfd-9da6-ad00f151ff41",
+   "summary": "Clearsprings Group (Ready Homes) · Regency Hall is a 99 bedroom self-contained property in Cheltenham. The building comprises: •Ground Floor.. One Security Office, One Welfare Office, Plant Room, Laundry Room, Comms Room, Services Room. •99 ensuite bedrooms spread across 4 floors; •Each floor includes 3 kitchen units spaces for food preparation equipped with cooking appliances; •Floor 5 - Self-contained warden's flat connected by one staircase , ",
+   "published": "2026-12-10T14:10:06.000Z",
+   "deadline": "2027-01-15T00:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "Accommodation Cleaning - Regency Hall",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/391faed5-4417-4d64-a3c7-c1a21c3d5fab",
+   "summary": "Clearsprings Group (Ready Homes) · Regency Hall is a 99 bedroom self-contained property in Cheltenham. The building comprises: •Ground Floor.. One Security Office, One Welfare Office, Plant Room, Laundry Room, Comms Room, Services Room. •99 ensuite bedrooms spread across 4 floors; •Each floor includes 3 kitchen units spaces for food preparation equipped with cooking appliances; •Floor 5 - Self-contained warden's flat connected by one staircase , ",
+   "published": "2026-12-10T14:10:02.000Z",
+   "deadline": "2027-01-15T00:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "Grounds Maintenance Contract 2027-2030",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/772cf0ac-ed28-499c-a9c0-938d833f9db0",
+   "summary": "Brockworth Parish Council · Brockworth Parish Council invites tenders for the grounds maintenance of a range of sites in Brockworth, Gloucestershire, for a three-year period commencing on 1 April 2027 and ending on 31 March 2030. The works principally comprise grass cutting, hedge cutting and the associated maintenance of parks, playing fields, football pitches, play areas, the cemetery, highway verges, embankments, amenity land and other green s",
+   "published": "2026-12-10T13:20:54.000Z",
+   "deadline": "2027-01-28T09:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "CA18812 - Customer Relationship Management Platform (CRM)",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/f18b1587-68e6-48b6-9c24-113073c5e97c",
+   "summary": "Bedford College · This further competition is being carried out to appoint a suitably experienced supplier to design, implement and support a Customer Relationship Management Platform (CRM) for The Bedford College Group. The solution must provide a secure, governed and scalable foundation for improved relationship management and engagement of external customers, our prospective learners, current learners, employers, stakeholders and partners. The",
+   "published": "2026-12-10T12:18:13.000Z",
+   "deadline": "2027-01-11T12:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "Licenses to Trade at Cae Glas Park",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/c81220ce-3c6f-4e19-a612-f37ebc0466b9",
+   "summary": "Oswestry Town Council · Oswestry Town Council invites competitive tenders from suitably experienced businesses and individuals interested in obtaining a licence to trade within Cae Glas Park, Oswestry, Shropshire. Two trading opportunities are available for a three-year period, from 1 April 2027 to 31 March 2030: Lot 1: Ice Cream - Sale of ice cream and associated cold refreshments from an approved trading vehicle or cart. Lot 2: Light Refreshmen",
+   "published": "2026-12-10T11:33:53.000Z",
+   "deadline": "2027-01-08T12:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "CA18810 - Tender 76/2026 - Provision of Certified Security Personnel at Kilbroney, Castlewellan and Delamont Caravan Parks, 2027 to 2030",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/2eb89395-4061-4179-90a8-6e9635184742",
+   "summary": "Newry, Mourne and Down District Council (NMD) · The Council-managed caravan parks at Kilbroney Park, Castlewellan Forest Park and Delamont Country Park are key components of the district's tourism offering. It is essential that these facilities reflect the highest standards of quality, safety and visitor experience, representing both the Council and the wider district positively. Central to achieving this is the provision of suitably trained, exp",
+   "published": "2026-12-10T10:57:16.000Z",
+   "deadline": "2027-01-13T12:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "NEET Model Design and Build: a model of young people not in education, employment or training, to project NEET rates and test the impact of policies, including effects at different geographies.",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/1bd97557-910c-4d2c-ac0e-d6a970960597",
+   "summary": "YOUTH FUTURES FOUNDATION LIMITED · Youth Futures Foundation, the national What Works Centre for youth employment, is seeking an experienced partner to design and build a model of the number of young people aged 16-24 in England who are not in education, employment or training (NEET). The model will be used mainly to compare policy scenarios; its baseline is a projection based on stated assumptions. It will project the number and proportion of you",
+   "published": "2026-12-10T08:28:00.000Z",
+   "deadline": "2027-01-18T12:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "Reprocurement - ServiceNow Licenses",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/8f269bb8-42ce-42f2-be2a-d5359e917cde",
+   "summary": "Food Standards Agency · provision of ServiceNow reseller services, comprising ServiceNow software subscription licences and associated licence management services Additional information: To express interest and participate in the tender, please register and apply via Atamis e-sourcing portal https://health-family.force.com/s/Welcome. Should Tenderers have any queries, or having problems using the portal, they should contact Helpdesk at: Phone: 08",
+   "published": "2026-12-09T19:43:06.000Z",
+   "deadline": "2026-12-21T15:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "Survey Data Processing",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/1e88c012-cb34-4bad-8f1c-bb3b49c4d10b",
+   "summary": "Ferrovial BAM Rail Systems · FBRS JV is seeking a survey data processing software solution to support the establishment and management of Survey Control Networks (SCN), processing of survey data, and production of Topographic and Engineering Survey Baseline (TESB) and as-built deliverables. The software should support the import, management, analysis, and processing of HS2-provided drawings and survey datasets, enabling the efficient production o",
+   "published": "2026-12-09T15:40:02.000Z",
+   "deadline": "2026-12-23T17:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "Specialised Military Containers",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/438a378b-71b0-4dc7-869f-8306aa085229",
+   "summary": "UNITE PROCUREMENT UK LIMITED · Unite Procurement UK Limited (part of Unite Holding SE), on behalf of the Ministry of Defence, is seeking suppliers to join the Unite Procurement Platform to support the Specialised Military Containers The procurement covers; • Supply of specialised military containers, including standard and bespoke configurations for the storage, transport and deployment of equipment and materiel. • Modification and fit-out servic",
+   "published": "2026-12-09T15:13:26.000Z",
+   "deadline": "2027-01-11T16:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "P87- Project Fusion: Assessment Platforms",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/8b81adf1-6112-401f-b571-dd778b0854b7",
+   "summary": "NCFE · NCFE is a leading educational charity and awarding organisation, providing vocational and technical qualifications and assessment services across the UK. We are undertaking Project Fusion, a major business and technology transformation programme to support the delivery of our future awarding and assessment services, particularly in response to ongoing qualification reform. As part of this programme, we are seeking potential suppliers of sp",
+   "published": "2026-12-09T12:46:23.000Z",
+   "deadline": "2027-01-08T12:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "Procurement of flatbed Trucks with Loader Cranes (10 t)",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/17a3e080-d69c-47ca-84e9-79195ab044c6",
+   "summary": "Chemonics International, Inc. · Chemonics Group UK Limited which is implementing the Partnership Fund for a Resilient Ukraine Phase 2 (PFRU-2) Project as part of international technical assistance (hereinafter referred to as Chemonics) invites you to submit a Tender for Procurement of Flatbed Trucks with Loader Cranes (10 t)",
+   "published": "2026-12-09T06:46:08.000Z",
+   "deadline": "2026-12-24T15:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "Nature Towns and Cities conference 2027",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/d40d65bb-3523-4267-9b01-f4e28b846e6b",
+   "summary": "THE NATIONAL TRUST FOR PLACES OF HISTORIC INTEREST OR NATURAL BEAUTY · Nature Towns and Cities is a growing, UK wide coalition, united by a shared mission to create greener, healthier and more resilient urban places and for millions more people to have access to nature close to home, no matter where they live. We wish to create an inspiring, participatory gathering that energises and strengthens the growing movement for nature-rich towns and citi",
+   "published": "2026-12-08T15:48:03.000Z",
+   "deadline": "2027-01-15T18:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "KBS Maritime Diving Framework",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/a44225b4-5370-4433-84c2-f567c861c3a6",
+   "summary": "KBS Maritime Ltd · KBS Maritime are looking for tender submissions from bidders for a newly created Framework Lot. Lot 5a Diving Install, Repair and Maintain (IRM) - Self Delivered This includes but is not limited to: Installation Works Repair and Maintenance Works Testing, Verification & Reporting General Requirements",
+   "published": "2026-12-08T15:30:35.000Z",
+   "deadline": "2027-01-15T15:00:00.000Z"
+  },
+  {
+   "source": "The Black Vault",
+   "category": "وثائق",
+   "title": "NNSA Releases 148 Pages on SharePoint Breach, Withholds Key Investigative Findings",
+   "url": "https://www.theblackvault.com/documentarchive/nnsa-releases-148-pages-on-sharepoint-breach-withholds-key-investigative-findings/?utm_source=rss&",
+   "summary": "The National Nuclear Security Administration (NNSA) has released 148 pages of records to The Black Vault detailing its response to the July 2025 exploitation of Microsoft SharePoint vulnerabilities, an incident that affected the U.S. Department of Energy (DOE), including the agency responsible for overseeing the nation’s nuclear weapons stockpile. The records, received on December 7, [...] The post NNSA Releases 148 Pages on SharePoint Breach, Wi",
+   "published": "2026-12-08T13:19:37.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "Manchester International Airport Phase 2 - Precast Concrete Riser Units",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/adc17140-5ca7-4d45-99e3-0cfc563422cb",
+   "summary": "Kier Transportation - CP7 NWC · The planned introduction of longer train services to the Airport in response to future demand growth will mean that double stacking arrangements of trains as currently used will no longer be viable. Through the project's Delivery Steering Group, Northern and TransPennine Express have carried out analysis which has identified that additional platform capacity is needed at the airport in order to realise the full ben",
+   "published": "2026-12-08T08:40:02.000Z",
+   "deadline": "2026-12-21T17:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "Resourcing partner for subcontract bids - CRS/PARTNER/2026-01",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/b8f02bd8-504c-4cbd-ae3d-e71d1f4b56d4",
+   "summary": "CRS Resource Ltd · CRS Resource Ltd is seeking contractors and SMEs bidding for subcontract and minor works packages on UK and Irish infrastructure projects, who would benefit from a named resourcing partner in their bid. We provide the supervisors, engineers, project and commercial staff, and skilled operatives your bid needs. That lets you show the capacity to deliver without carrying the headcount before you win. What we offer bid partners: Na",
+   "published": "2026-12-08T08:30:04.000Z",
+   "deadline": "2027-03-31T14:05:00.000Z"
+  },
+  {
+   "source": "ICIJ",
+   "category": "تحقيقات",
+   "title": "ICIJ successfully defends source confidentiality in court battle over investigation into Pornhub",
+   "url": "https://www.icij.org/news/2026/12/icij-successfully-defends-source-confidentiality-in-court-battle-over-investigation-into-pornhub/",
+   "summary": "Pornhub's parent company, Aylo, sought a court order that would have muzzled ICIJ's reporting and forced it to reveal the source of confidential records.",
+   "published": "2026-12-08T00:03:29.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "CA18790 - The Challenge Academy Trust - Building Cleaning Services",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/40600295-f065-456b-bbec-9414a8dbc0a7",
+   "summary": "The Challenge Academy Trust · The Challenge Academy Trust requires one supplier to fulfil their Building Cleaning Services requirement across thirteen sites. To access this competition: Registered: Login to https://suppliers.multiquote.com and view the opportunity CA18790. Not registered: Visit https://suppliers.multiquote.com then register and quote CA18790 as the reason for registration. Any queries please contact MultiQuote on 020 3920 8054.",
+   "published": "2026-12-07T14:54:16.000Z",
+   "deadline": "2027-01-15T10:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "GB-Sheffield: Autism Support Services",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/6f52b1ed-6ba4-4cf8-8231-94948a35e208",
+   "summary": "The University of Sheffield · NOTE: This notice was updated on 07 December 2026 for the following reason: For more information about this opportunity, please visit the North Eastern Universities Purchasing Consortium portal at: https://neupc.delta-esourcing.com/tenders/GB-Sheffield:-Autism-Support-Services/Q97T9YDU2J To respond to this opportunity, please click here: https://neupc.delta-esourcing.com/respond/Q97T9YDU2J If you experience any techn",
+   "published": "2026-12-07T14:30:06.000Z",
+   "deadline": "2027-01-18T13:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "GB-Sheffield: 5175.PS.LWM - Public Affairs and Media Agency services",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/76367d22-2428-41ed-a0a9-52f675c99136",
+   "summary": "The University of Sheffield · NOTE: This notice was updated on 07 December 2026 for the following reason: For more information about this opportunity, please visit the Delta eSourcing portal at: https://neupc.delta-esourcing.com/tenders/UK-GB-Sheffield:-5175.PS.LWM---Public-Affairs-and-Media-Agency-services/TES24B2WUU To respond to this opportunity, please click here: https://neupc.delta-esourcing.com/respond/TES24B2WUU(The University of Sheffiel",
+   "published": "2026-12-07T13:50:03.000Z",
+   "deadline": "2027-01-18T13:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "CA18788 - Consultancy Support for Development of an \"Integrated Professional Behaviours",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/4b576038-3e82-43c7-8a1e-1ccd928f4e19",
+   "summary": "BMet College · BMet College, is seeking consultancy support to help design an Integrated Professional Behaviours Framework for digital and technology curriculum for its Digital and Technological Technical Excellence College (DigiTEC). The framework will embed key professional behaviours and employer-valued capabilities across curriculum modules, with a particular focus on preparing learners to contribute to digital transformation in the workplace",
+   "published": "2026-12-07T13:42:09.000Z",
+   "deadline": "2026-12-18T16:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "GB-Middlesbrough: PR, Comms, Media and Public Affairs",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/98f10fc8-603a-4e79-a08b-1a9c7fd2fdb7",
+   "summary": "Teesside University · NOTE: This notice was updated on 07 December 2026 for the following reason: ACCESS CODE - 4HWKM5325C(Teesside University is seeking to appoint an experienced strategic communications agency to provide integrated public relations, reputation management, executive profile raising, media training and crisis communications support. The successful agency will act as a strategic partner to the University's Communications Directora",
+   "published": "2026-12-07T12:20:06.000Z",
+   "deadline": "2027-01-08T17:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "GB-Middlesbrough: Curriculum Management System",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/1e581237-7229-4806-a8f9-6cb9316e3dc9",
+   "summary": "Teesside University · NOTE: This notice was updated on 07 December 2026 for the following reason: ACCESS CODE - A6944YXN62(Teesside University requires a CMS cloud-based system to manage its academic courses. A system must support the design, development, modification, management, quality assurance, governance and delivery of taught courses and modules. The system must be configurable and structured to provide guidance to staff, direction of proc",
+   "published": "2026-12-07T12:20:02.000Z",
+   "deadline": "2027-01-22T17:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "Supply Chain Notice for Health Survey for England 2027 subcontract: salivary cotinine analysis",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/f6926b32-bd83-43e8-a2ae-1f4cd95deed1",
+   "summary": "NHS ENGLAND · Supply Chain Opportunity: The National Centre for Social Research is inviting interested parties to submit a proposal for the provision of Laboratory Services to conduct salivary cotinine analysis to support the 2027 Health Survey for England (HSE 2027). This notice is published on behalf of The National Centre for Social Research and relates to a subcontracting opportunity arising from its contract with NHS England for Health Surve",
+   "published": "2026-12-07T07:12:44.000Z",
+   "deadline": "2027-01-15T17:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "CA18780 - RFQ2026/53 - RETENDER - Supply and Installation of steel post and wire Fencing PEACEPLUS PEAT+",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/35073b98-1bc9-497d-9396-81dcb9daa105",
+   "summary": "Newry, Mourne and Down District Council (NMD) · Competent suppliers are hereby invited to tender to for the supply and installation of fencing for the PEAT+ project. As part of PEAT+, Newry Mourne and Down District Council will be delivering conservation grazing on Killeavy estate, located within Slieve Gullion SAC. A robust and long-term fencing solution is required to implement successful conservation outcomes. To access this competition: Regis",
+   "published": "2026-12-04T15:03:14.000Z",
+   "deadline": "2026-12-22T12:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "TD2449 - Concessions Contract for the Operation of Derby City Council Alvaston Park Facilities",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/a88e2d07-2c23-4b0a-b3c5-e020347451dc",
+   "summary": "Derby City Council · Derby City Council (the Council) is undertaking this procurement to establish a Concessions Contract for the Operation of Derby City Council Alvaston Park Community Building, Sport Courts and Café (the Facilities). The scope of the Contract will include the management of: • The building (which includes the café, changing rooms, community room, public external toilets, including Changing Places facility and office) • PlayZone ",
+   "published": "2026-12-04T14:57:12.000Z",
+   "deadline": "2027-01-11T12:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "GB-Middlesbrough: Curriculum Management System",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/632a0d86-b169-4413-b1ca-69d04a5d0ac5",
+   "summary": "Teesside University · NOTE: This notice was updated on 04 December 2026 for the following reason: closing date changed from 15/1/26 to 22/1/26(Teesside University requires a CMS cloud-based system to manage its academic courses. A system must support the design, development, modification, management, quality assurance, governance and delivery of taught courses and modules. The system must be configurable and structured to provide guidance to staf",
+   "published": "2026-12-04T12:00:14.000Z",
+   "deadline": "2027-01-15T17:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "Specialist Engineering Surveying Personnel",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/85f490a7-dd51-4644-af82-e783d4fe2d4c",
+   "summary": "Ferrovial BAM Rail Systems · FBJV is seeking an agency / survey companies to provide engineering surveyors and topographical surveyors to support a major UK high-speed rail infrastructure project. Required roles include: Senior Engineering Control Surveyor Engineering Control Surveyor Senior Topographical Surveyor Topographical Surveyor Senior Engineering Surveyor Engineering Surveyor Assistant Surveyors This opportunity involves the provision of",
+   "published": "2026-12-04T11:31:23.000Z",
+   "deadline": "2026-12-18T18:49:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "Specialist Engineering Surveying Equipment",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/da267db4-d324-48b9-a7a7-989c7564998a",
+   "summary": "Ferrovial BAM Rail Systems · FBJV is seeking survey equipment companies to provide high specification engineering surveying equipment and software to support a major UK high-speed rail infrastructure project. Required equipment includes: GNSS equipment Total Stations Mobile Mapping Solutions Rail Surveying Systems Surveying Monumentation equipment CDE solutions for Surveying Surveying Software for the computation of survey control networks Survey",
+   "published": "2026-12-04T11:31:12.000Z",
+   "deadline": "2026-12-18T18:49:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "CA18777 - Alderbrook School Tender for Catering Services",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/008286a0-7a12-4f7f-a5fb-eddab871a05f",
+   "summary": "Alderbrook School · Alderbrook School & Sixth Form is a coeducational School with currently circa 1700 students on role, aged 11 to 18 years. In February 2027, Alderbrook School & Sixth Form will join with seven other schools to form the Echelon Education Trust. This new Multi-Academy trust will bring together eight schools under a shared vision and commitment to educational excellence, collaboration and opportunity. It is envisaged that the cont",
+   "published": "2026-12-04T09:54:20.000Z",
+   "deadline": "2027-01-04T10:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "CA18775 - Planned & Reactive Maintenance Contract of Mechanical Plant & Services for Activate Learning Oxfordshire Sites",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/9430ff9e-35d7-4332-8139-a1d2c63bca7d",
+   "summary": "Activate Learning · Two-stage Competitive Flexible Procedure tender for Planned & Reactive Maintenance of Mechanical Plant & Services across Activate Learning's Oxfordshire sites (City of Oxford, The Leys, and Banbury Colleges). To access this competition: Registered: Login to https://suppliers.multiquote.com and view the opportunity CA18775. Not registered: Visit https://suppliers.multiquote.com then register and quote CA18775 as the reason for ",
+   "published": "2026-12-03T16:48:23.000Z",
+   "deadline": "2027-01-08T17:00:00.000Z"
+  },
+  {
+   "source": "ICIJ",
+   "category": "تحقيقات",
+   "title": "Bahamas bank chair helped Kuwaiti official hide $31.5M in bribes, UK civil court finds",
+   "url": "https://www.icij.org/news/2026/12/bahamas-bank-chair-helped-kuwaiti-official-hide-31-5m-in-bribes-uk-civil-court-finds/",
+   "summary": "A previously unreported judgment includes a critical assessment of Deltec Bank Chair Jean Chalopin, a French entrepreneur who was called as a witness in the civil suit.",
+   "published": "2026-12-02T16:36:53.000Z",
+   "deadline": null
+  },
+  {
+   "source": "The Black Vault",
+   "category": "وثائق",
+   "title": "CIA Misled Investigators, Withheld Records and Shaped Public Opinion, Congressional JFK Report Finds",
+   "url": "https://www.theblackvault.com/documentarchive/cia-misled-investigators-withheld-records-and-shaped-public-opinion-congressional-jfk-report-finds/?utm_source=rss&",
+   "summary": "The House Committee on Oversight and Government Reform’s Task Force on the Declassification of Federal Secrets released a staff report today examining the federal government’s handling of records related to the 1963 assassination of President John F. Kennedy, concluding that the statutory mandate for full disclosure remains unfulfilled despite the release of thousands of previously [...] The post CIA Misled Investigators, Withheld Records and Sha",
+   "published": "2026-11-30T18:15:57.000Z",
+   "deadline": null
+  },
+  {
+   "source": "ICIJ",
+   "category": "تحقيقات",
+   "title": "North Koreans infiltrated Canadian workforce in weapons financing scheme, CBC documentary finds",
+   "url": "https://www.icij.org/news/2026/11/north-koreans-infiltrated-canadian-workforce-as-part-of-weapons-financing-scheme-cbc-documentary-finds/",
+   "summary": "In a new investigative documentary, ICIJ media partner CBC News explores the long reach of a fraud plaguing employers throughout the world.",
+   "published": "2026-11-30T17:36:53.000Z",
+   "deadline": null
+  },
+  {
+   "source": "The Black Vault",
+   "category": "وثائق",
+   "title": "Inside the Wright-Patterson Drone Mystery: Radio Disruptions, Synchronized Maneuvers and Conflicting Accounts",
+   "url": "https://www.theblackvault.com/documentarchive/inside-the-wrightpatterson-drone-mystery-radio-disruptions-synchronized-maneuvers-and-conflicting-accounts/?utm_source=rss&",
+   "summary": "Newly released records detail synchronized drone formations, reported radio interference affecting military personnel, and FBI involvement in investigations that failed to identify the operators. Nearly two years after unauthorized drone activity prompted the closure of the airfield at Wright-Patterson Air Force Base (WPAFB) in Ohio, newly released investigative records reveal additional details about the December [...] The post Inside the Wright",
+   "published": "2026-11-26T14:20:10.000Z",
+   "deadline": null
+  },
+  {
+   "source": "ICIJ",
+   "category": "تحقيقات",
+   "title": "New study shows proposed UN tax convention could see countries recover nearly $400B in taxes",
+   "url": "https://www.icij.org/news/2026/11/new-study-shows-proposed-un-tax-convention-could-see-countries-recover-nearly-400-billion-in-taxes/",
+   "summary": "Research by advocacy group Tax Justice Network found that the regions that stand to gain the most in taxes lost to profit shifting, like the EU and the UK, are those most opposed.",
+   "published": "2026-11-25T19:40:24.000Z",
+   "deadline": null
+  },
+  {
+   "source": "ICIJ",
+   "category": "تحقيقات",
+   "title": "Statement: ICIJ battles to protect source behind Pornhub documents story",
+   "url": "https://www.icij.org/inside-icij/2026/11/statement-icij-battles-to-protect-source-behind-pornhub-documents-story/",
+   "summary": "After Aylo, Pornhub's parent company, sought to restrain us from publishing a story based on court records, ICIJ prevailed. Now a federal judge has ordered us to explain why we shouldn't be forced to reveal our source.",
+   "published": "2026-11-25T17:01:01.000Z",
+   "deadline": null
+  },
+  {
+   "source": "ICIJ",
+   "category": "تحقيقات",
+   "title": "Medical device makers have gotten worse at disclosing when their products harm people, new study finds. The FDA let them.",
+   "url": "https://www.icij.org/investigations/implant-files/medical-device-makers-have-gotten-worse-at-disclosing-when-their-products-harm-people-new-study-finds-the-fda-let-them/",
+   "summary": "The agency allowed some companies to send in “incomplete, inaccurate, and delayed” information, resulting in an undercount of at least 12,000 adverse events, researchers said.",
+   "published": "2026-11-20T19:27:08.000Z",
+   "deadline": null
+  },
+  {
+   "source": "ICIJ",
+   "category": "تحقيقات",
+   "title": "Anatomy of a Chinese loanbook",
+   "url": "https://www.icij.org/investigations/china-capital/anatomy-of-a-chinese-loanbook/",
+   "summary": "What ICIJ learned when we analyzed hundreds of Industrial and Commercial Bank of China’s loan commitments.",
+   "published": "2026-11-19T21:10:12.000Z",
+   "deadline": null
+  },
+  {
+   "source": "The Black Vault",
+   "category": "وثائق",
+   "title": "FAA Releases Records on Major Northeast Air Traffic Control Outage, But Key Technical Details Remain Missing",
+   "url": "https://www.theblackvault.com/documentarchive/faa-releases-records-on-major-northeast-air-traffic-control-outage-but-key-technical-details-remain-missing/?utm_source=rss&",
+   "summary": "The Federal Aviation Administration (FAA) has released records documenting the September 21, 2026, air traffic control outage that disrupted operations at major airports across the northeastern United States, including Philadelphia, Newark, and New York-area airports. The records, obtained by The Black Vault through the Freedom of Information Act (FOIA), include operational logs from Philadelphia Terminal [...] The post FAA Releases Records on Ma",
+   "published": "2026-11-19T12:39:18.000Z",
+   "deadline": null
+  },
+  {
+   "source": "The Black Vault",
+   "category": "وثائق",
+   "title": "FBI Files on Jeffrey Epstein",
+   "url": "https://www.theblackvault.com/documentarchive/fbi-files-on-jeffrey-epstein/?utm_source=rss&",
+   "summary": "Background Jeffrey Edward Epstein (January 20, 1953 – August 10, 2019) was an American financier and convicted sex offender. Epstein began his career in finance at the investment bank Bear Stearns before forming his own firm, J. Epstein &#38; Co. Until his conviction for sex crimes in 2008, Epstein was a multimillionaire who was connected [...] The post FBI Files on Jeffrey Epstein first appeared on The Black Vault .",
+   "published": "2026-11-13T04:00:50.000Z",
+   "deadline": null
+  },
+  {
+   "source": "The Black Vault",
+   "category": "وثائق",
+   "title": "FAA Records Reveal Military Prepared to Engage Drone During San Diego Airport Shutdown; ATC Audio References Possible Shootdown",
+   "url": "https://www.theblackvault.com/documentarchive/faa-records-reveal-military-prepared-to-engage-drone-during-san-diego-airport-shutdown-atc-audio-references-possible-shootdown/?utm_source=rss&",
+   "summary": "A September 4, 2026, disruption at San Diego International Airport that delayed hundreds of flights is now documented in newly released Federal Aviation Administration (FAA) records, including air traffic control recordings and two Mandatory Occurrence Reports describing sightings of suspected drones near the airport’s runway. The records, obtained by The Black Vault through the Freedom [...] The post FAA Records Reveal Military Prepared to Engag",
+   "published": "2026-11-03T14:00:46.000Z",
+   "deadline": null
+  },
+  {
+   "source": "The Black Vault",
+   "category": "وثائق",
+   "title": "FBI Files: Civil Rights Era",
+   "url": "https://www.theblackvault.com/documentarchive/fbi-files-civil-rights/?utm_source=rss&",
+   "summary": "Background Movements for civil rights were a worldwide series of political movements for equality before the law that peaked in the 1960s. In many situations it took the form of campaigns of civil resistance aimed at achieving change through nonviolent forms of resistance. In some situations it was accompanied, or followed, by civil unrest and [...] The post FBI Files: Civil Rights Era first appeared on The Black Vault .",
+   "published": "2026-10-16T10:50:19.000Z",
+   "deadline": null
+  },
+  {
+   "source": "The Black Vault",
+   "category": "وثائق",
+   "title": "Stargate Collection: Analysis and Assessment of Gateway Process, 9 June 1983",
+   "url": "https://www.theblackvault.com/documentarchive/stargate-collection-analysis-and-assessment-of-gateway-process-9-june-1983/?utm_source=rss&",
+   "summary": "Background The following document was obtained by The Black Vault through the Freedom of Information Act (FOIA), and was part of the &#8220;Stargate Collection&#8221; release. It is a 1983 assessment of what LTC Wayne McDonnell thought about what was called the &#8220;Gateway Process.&#8221; This dealt with hypnosis, holograms, and out-of-body experiences, just to name a [...] The post Stargate Collection: Analysis and Assessment of Gateway Proce",
+   "published": "2026-10-16T10:00:18.000Z",
+   "deadline": null
+  },
+  {
+   "source": "The Black Vault",
+   "category": "وثائق",
+   "title": "FBI Files: World Leaders &#038; International Politicians",
+   "url": "https://www.theblackvault.com/documentarchive/fbi-files-world-leaders-politicians/?utm_source=rss&",
+   "summary": "Here are FBI Files of world leaders and politicians from around the globe. Declassified World Leaders FBI Files Adulyadej, Bhumibol &#8211; [8 Pages, 1.6MB] &#8211; Bhumibol Adulyadej (5 December 1927 – 13 October 2016), conferred with the title King Bhumibol the Great in 1987, was the ninth monarch of Thailand from the Chakri dynasty as Rama IX. [...] The post FBI Files: World Leaders & International Politicians first appeared on The Black Vault",
+   "published": "2026-10-16T06:00:26.000Z",
+   "deadline": null
+  },
+  {
+   "source": "The Black Vault",
+   "category": "وثائق",
+   "title": "FAA Training Records Detail Toxicology and Autopsy Procedures Following Fatal Aviation Accidents",
+   "url": "https://www.theblackvault.com/documentarchive/faa-training-records-detail-toxicology-and-autopsy-procedures-following-fatal-aviation-accidents/?utm_source=rss&",
+   "summary": "The Federal Aviation Administration (FAA) released 20 pages of training materials concerning the collection, processing, and analysis of biological evidence following fatal aviation accidents. The records were released on October 12, 2023, in response to Freedom of Information Act request, which sought presentation slides and a syllabus for the training course Mass Fatalities for Medicolegal [...] The post FAA Training Records Detail Toxicology a",
+   "published": "2026-10-14T21:26:06.000Z",
+   "deadline": null
+  },
+  {
+   "source": "The Black Vault",
+   "category": "وثائق",
+   "title": "Larry W. Bryant and the CIA: UFO Investigations, FOIA Disputes, and Government Correspondence",
+   "url": "https://www.theblackvault.com/documentarchive/larry-w-bryant-and-the-cia-ufo-investigations-foia-disputes-and-government-correspondence/?utm_source=rss&",
+   "summary": "Larry W. Bryant was a UFO researcher, writer, and government transparency advocate who pursued federal records through the Freedom of Information Act (FOIA). His work included efforts to obtain documents concerning unidentified flying objects, intelligence activities, and government accountability. Bryant also contributed to UFO Magazine, where he examined government records and controversies involving UFO research. [...] The post Larry W. Bryant",
+   "published": "2026-10-14T12:20:59.000Z",
+   "deadline": null
+  },
+  {
+   "source": "The Black Vault",
+   "category": "وثائق",
+   "title": "NSA FOIA Records Detail Pentagon’s 1992 Search for Answers on Missing Cold War Aircrews",
+   "url": "https://www.theblackvault.com/documentarchive/nsa-foia-records-detail-pentagons-1992-search-for-answers-on-missing-cold-war-aircrews/?utm_source=rss&",
+   "summary": "Records released by the National Security Agency to The Black Vault in September 2025, and now being published online by The Black Vault, provide additional details about a 1992 Pentagon effort to examine Cold War reconnaissance losses and determine whether missing American personnel may have fallen into the hands of the Soviet Union, China or [...] The post NSA FOIA Records Detail Pentagon’s 1992 Search for Answers on Missing Cold War Aircrews f",
+   "published": "2026-10-09T21:25:39.000Z",
+   "deadline": null
+  },
+  {
+   "source": "The Black Vault",
+   "category": "وثائق",
+   "title": "CIA Release Reveals Internal Bin Laden Raid Talking Points, Q&#038;A and Declassification Records",
+   "url": "https://www.theblackvault.com/documentarchive/cia-release-reveals-internal-bin-laden-raid-talking-points-qa-and-declassification-records/?utm_source=rss&",
+   "summary": "A newly obtained Central Intelligence Agency release provides a detailed look at the material prepared inside the U.S. government for the public rollout following the May 2011 raid that killed Osama bin Laden, including internal talking points, an extensive question-and-answer package, public-affairs guidance and records documenting the expedited declassification of intelligence imagery. The 35-page responsive [...] The post CIA Release Reveals I",
+   "published": "2026-10-07T12:57:02.000Z",
+   "deadline": null
+  },
+  {
+   "source": "The Black Vault",
+   "category": "وثائق",
+   "title": "The 1980 Reagan–Carter “Debategate” Scandal",
+   "url": "https://www.theblackvault.com/documentarchive/the-1980-reagan-carter-debategate-scandal/?utm_source=rss&",
+   "summary": "The 1980 presidential campaign between Democratic President Jimmy Carter and Republican challenger Ronald Reagan became the subject of a political controversy after it was revealed that Reagan’s campaign had obtained confidential materials prepared for Carter ahead of their nationally televised debate on October 28, 1980. The materials included briefing and strategy documents intended to help [...] The post The 1980 Reagan–Carter “Debategate” Sca",
+   "published": "2026-10-07T12:16:50.000Z",
+   "deadline": null
+  },
+  {
+   "source": "The Black Vault",
+   "category": "وثائق",
+   "title": "New CIA Release Reveals More About Counterterrorism Problems Before 9/11",
+   "url": "https://www.theblackvault.com/documentarchive/new-cia-release-reveals-more-about-counterterrorism-problems-before-9-11/?utm_source=rss&",
+   "summary": "A new CIA release obtained by The Black Vault has restored significant portions of an August 2001 Inspector General review of the agency’s Counterterrorist Center, adding details that had remained classified when the report was publicly released more than 15 years ago. The document, titled Inspection Report of the DCI Counterterrorist Center, Directorate of Operations, [...] The post New CIA Release Reveals More About Counterterrorism Problems Be",
+   "published": "2026-10-06T14:52:01.000Z",
+   "deadline": null
+  },
+  {
+   "source": "The Black Vault",
+   "category": "وثائق",
+   "title": "Navy Releases Hundreds of Pages on Cold War-Era “Advanced Naval Vehicles,” Including Nuclear-Powered Aircraft and High-Speed Warship Concepts",
+   "url": "https://www.theblackvault.com/documentarchive/navy-releases-hundreds-of-pages-on-cold-war-era-advanced-naval-vehicles-including-nuclear-powered-aircraft-and-high-speed-warship-concepts/?utm_source=rss&",
+   "summary": "A newly completed Freedom of Information Act release from the U.S. Navy provides hundreds of pages of detailed technical, cost and mission analysis from a late-1970s effort to determine what the next generation of naval vehicles might look like, which includes nuclear-powered aircraft designed to remain on station for days, 80-knot surface-effect ships, enormous lighter-than-air [...] The post Navy Releases Hundreds of Pages on Cold War-Era “Adva",
+   "published": "2026-09-30T13:37:01.000Z",
+   "deadline": null
+  },
+  {
+   "source": "The Black Vault",
+   "category": "وثائق",
+   "title": "FBI Files on Cryptography &#8211; FBI File #80-HQ-612",
+   "url": "https://www.theblackvault.com/documentarchive/fbi-files-cryptography-fbi-file-80-hq-612/?utm_source=rss&",
+   "summary": "Background Before the modern era, cryptography was concerned solely with message confidentiality (i.e., encryption)—conversion of messages from a comprehensible form into an incomprehensible one and back again at the other end, rendering it unreadable by interceptors or eavesdroppers without secret knowledge (namely the key needed for decryption of that message). Encryption attempted to ensure secrecy [...] The post FBI Files on Cryptography – FB",
+   "published": "2026-09-28T13:50:01.000Z",
+   "deadline": null
+  },
+  {
+   "source": "The Black Vault",
+   "category": "وثائق",
+   "title": "Behind AARO’s Private UAP Workshop: New Records Detail Participants, Foreign Outreach and Future Plans",
+   "url": "https://www.theblackvault.com/documentarchive/behind-aaros-private-uap-workshop-new-records-detail-participants-foreign-outreach-and-future-plans/?utm_source=rss&",
+   "summary": "A newly released collection of records from the Pentagon’s All-domain Anomaly Resolution Office provides a substantially more detailed look at the government-sponsored UAP research workshop held outside Washington, D.C., in August 2025, including a working agenda identifying speakers and panelists, previously unreleased correspondence concerning foreign participation, and evidence that AARO was already discussing a follow-on [...] The post Behind",
+   "published": "2026-09-25T12:48:49.000Z",
+   "deadline": null
+  },
+  {
+   "source": "The Black Vault",
+   "category": "وثائق",
+   "title": "Navy Releases Massive Cache of Scott Bray UAP Emails After Four Years; More Than 300 Pages Withheld in Full",
+   "url": "https://www.theblackvault.com/documentarchive/navy-releases-massive-cache-of-scott-bray-uap-emails-after-four-years-more-than-300-pages-withheld-in-full/?utm_source=rss&",
+   "summary": "The Department of the Navy has released more than 1,300 pages of emails and related records involving former Deputy Director of Naval Intelligence Scott W. Bray, opening a broad window into government communications surrounding unidentified aerial phenomena during a pivotal period in the Pentagon’s modern UAP effort. The records were obtained by The Black Vault [...] The post Navy Releases Massive Cache of Scott Bray UAP Emails After Four Years; ",
+   "published": "2026-09-24T17:53:52.000Z",
+   "deadline": null
+  },
+  {
+   "source": "The Black Vault",
+   "category": "وثائق",
+   "title": "Inside Jeffrey Epstein’s CIA Privacy Act Requests for Records About Himself",
+   "url": "https://www.theblackvault.com/documentarchive/inside-jeffrey-epsteins-cia-privacy-act-requests-for-records-about-himself/?utm_source=rss&",
+   "summary": "Newly released Central Intelligence Agency records provide the most complete look yet at two separate attempts by Jeffrey Epstein, which were more than a decade apart, to determine what information the CIA maintained about him. The records were obtained by The Black Vault after case numbers for Epstein’s Privacy Act requests surfaced within the broader [...] The post Inside Jeffrey Epstein’s CIA Privacy Act Requests for Records About Himself firs",
+   "published": "2026-09-24T15:19:40.000Z",
+   "deadline": null
+  },
+  {
+   "source": "The Black Vault",
+   "category": "وثائق",
+   "title": "NSA Located a Classified QAnon-Related Record — All Three Pages Were Withheld",
+   "url": "https://www.theblackvault.com/documentarchive/nsa-located-a-classified-q-related-record-three-pages-were-withheld/?utm_source=rss&",
+   "summary": "A Freedom of Information Act request seeking National Security Agency records mentioning or cross-referencing QAnon has produced a limited set of material: an internal employee discussion in which QAnon was invoked casually as a joke, records associated with an earlier FOIA request filed by The Black Vault, and, more significantly, confirmation that the NSA located [...] The post NSA Located a Classified QAnon-Related Record — All Three Pages Wer",
+   "published": "2026-09-23T12:55:57.000Z",
+   "deadline": null
+  },
+  {
+   "source": "The Black Vault",
+   "category": "وثائق",
+   "title": "NSA Releases 1966 Secret Study on “Coupon Collecting and Cryptology” After Nine-Year FOIA Wait",
+   "url": "https://www.theblackvault.com/documentarchive/nsa-releases-1966-secret-study-on-coupon-collecting-and-cryptology-after-nine-year-foia-wait/?utm_source=rss&",
+   "summary": "A mathematical study published inside the National Security Agency six decades ago has been released through the Freedom of Information Act, more than nine years after The Black Vault requested it. The paper, “Coupon Collecting and Cryptology,” was written by Marie Capozza and published in the Fall 1966 edition of the NSA Technical Journal. Although [...] The post NSA Releases 1966 Secret Study on “Coupon Collecting and Cryptology” After Nine-Yea",
+   "published": "2026-09-22T17:08:53.000Z",
+   "deadline": null
+  },
+  {
+   "source": "The Black Vault",
+   "category": "وثائق",
+   "title": "NSA Releases Cold War-Era Style “Technology Forecasts” on Brain-Network Interfaces, Terahertz Systems, Energy Harvesting and More",
+   "url": "https://www.theblackvault.com/documentarchive/nsa-releases-cold-war-era-style-technology-forecasts-on-brain-network-interfaces-terahertz-systems-energy-harvesting-and-more/?utm_source=rss&",
+   "summary": "&#160; A collection of eight National Security Agency technology forecasting studies, spanning topics from privacy and anonymity to brain-network interfaces, advanced antennas and terahertz electronics, has been released through the Freedom of Information Act after a request that dated back to May 25, 2011. The original FOIA request sought ten documents described as “Point Forecasts [...] The post NSA Releases Cold War-Era Style “Technology Forec",
+   "published": "2026-09-22T05:00:43.000Z",
+   "deadline": null
+  },
+  {
+   "source": "ICIJ",
+   "category": "تحقيقات",
+   "title": "Donate to ICIJ",
+   "url": "https://www.icij.org/donate/",
+   "summary": "Support our journalism.",
+   "published": null,
+   "deadline": null
+  }
+ ]
+}
