@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T19:43:29.081Z",
+ "generatedAt": "2026-12-17T23:36:45.807Z",
  "health": [
   {
    "source": "ICIJ",
@@ -28,6 +28,15 @@
   }
  ],
  "items": [
+  {
+   "source": "ProPublica",
+   "category": "تحقيقات",
+   "title": "Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme",
+   "url": "https://www.propublica.org/article/realpage-yieldstar-rent-landlord-price-fixing-settlement",
+   "summary": "The post Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme appeared first on ProPublica .",
+   "published": "2026-12-17T23:00:00.000Z",
+   "deadline": null
+  },
   {
    "source": "ProPublica",
    "category": "تحقيقات",
