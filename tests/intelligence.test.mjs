@@ -16,7 +16,7 @@ test('search, category, favorites and reset',async()=>{
   for(const [,id] of read('intelligence.html').matchAll(/\bid="([^"]+)"/g)) elements.set(id,node());
   get('source').content={firstElementChild:{cloneNode(){const parts={};return {querySelector:k=>parts[k]??=node()};}}};
   const storage=new Map();
-  runInNewContext(read('js/intelligence.js'),{document:{getElementById:get},localStorage:{getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v)},fetch:async()=>({ok:true,json:async()=>sources}),Option:class {},URL,queueMicrotask});
+  runInNewContext(read('js/intelligence.js'),{document:{getElementById:get},localStorage:{getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v)},fetch:async path=>({ok:true,json:async()=>path==='config/sources.json'?{}:sources}),Option:class {},URL,queueMicrotask});
   await new Promise(resolve=>setImmediate(resolve));
   const results=()=>get('cards').children;
   assert.equal(results().length,sources.length);
@@ -26,5 +26,5 @@ test('search, category, favorites and reset',async()=>{
   assert.deepEqual(JSON.parse([...storage.values()][0]),['wikileaks']);
   get('query').value='';get('saved').onclick();assert.equal(results().length,1);
   get('category').value='مناقصات';get('category').onchange();assert.equal(results().length,0);
-  get('category').value='';get('filters').onreset();await Promise.resolve();assert.equal(results().length,sources.length);
+  get('filters').onreset({preventDefault(){}});assert.equal(get('category').value,'');assert.equal(results().length,sources.length);
 });
