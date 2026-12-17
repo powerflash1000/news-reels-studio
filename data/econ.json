@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-17T07:15:24.144Z",
+ "updated": "2026-12-17T14:23:19.521Z",
  "sources": {
   "bls": {
    "status": "ok",
-   "ok": "2026-12-17T07:15:24.144Z",
+   "ok": "2026-12-17T14:23:19.521Z",
    "n": 3
   },
   "cftc": {
    "status": "ok",
-   "ok": "2026-12-17T07:15:24.144Z",
+   "ok": "2026-12-17T14:23:19.521Z",
    "n": 8
   },
   "fred": {
@@ -18,16 +18,15 @@
    "status": "nokey"
   },
   "banks": {
-   "status": "partial",
-   "ok": "2026-12-17T07:15:24.144Z",
-   "n": 2,
-   "error": "ecb: مفيش بيان في الـ RSS (15 خبر؛ أولهم: ECB selects design for new euro banknotes / ECB adopts opinions on appointment of its future P / Frank Elderson: Interview with Milano Finanza)"
+   "status": "ok",
+   "ok": "2026-12-17T14:23:19.521Z",
+   "n": 3
   },
   "markets": {
    "status": "ok",
-   "ok": "2026-12-17T07:15:24.144Z",
+   "ok": "2026-12-17T14:23:19.521Z",
    "n": 8,
-   "error": "stooq 403: <meta charset=utf-8><title>Stooq</title><center style=font-f"
+   "error": "stooq: fetch failed"
   }
  },
  "items": [
@@ -44,7 +43,7 @@
    "source": "U.S. Bureau of Labor Statistics",
    "sourceUrl": "https://data.bls.gov/timeseries/LNS14000000",
    "src": "bls",
-   "fetched": "2026-12-17T07:15:24.144Z"
+   "fetched": "2026-12-17T14:23:19.521Z"
   },
   {
    "id": "us-nfp",
@@ -59,7 +58,7 @@
    "source": "U.S. Bureau of Labor Statistics",
    "sourceUrl": "https://data.bls.gov/timeseries/CES0000000001",
    "src": "bls",
-   "fetched": "2026-12-17T07:15:24.144Z"
+   "fetched": "2026-12-17T14:23:19.521Z"
   },
   {
    "id": "us-cpi",
@@ -74,7 +73,7 @@
    "source": "U.S. Bureau of Labor Statistics",
    "sourceUrl": "https://data.bls.gov/timeseries/CUUR0000SA0",
    "src": "bls",
-   "fetched": "2026-12-17T07:15:24.144Z"
+   "fetched": "2026-12-17T14:23:19.521Z"
   },
   {
    "id": "cot-spx",
@@ -93,7 +92,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-17T07:15:24.144Z"
+   "fetched": "2026-12-17T14:23:19.521Z"
   },
   {
    "id": "cot-btc",
@@ -112,7 +111,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-17T07:15:24.144Z"
+   "fetched": "2026-12-17T14:23:19.521Z"
   },
   {
    "id": "cot-eur",
@@ -131,7 +130,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-17T07:15:24.144Z"
+   "fetched": "2026-12-17T14:23:19.521Z"
   },
   {
    "id": "cot-jpy",
@@ -150,7 +149,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-17T07:15:24.144Z"
+   "fetched": "2026-12-17T14:23:19.521Z"
   },
   {
    "id": "cot-gbp",
@@ -169,7 +168,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-17T07:15:24.144Z"
+   "fetched": "2026-12-17T14:23:19.521Z"
   },
   {
    "id": "cot-oil",
@@ -188,7 +187,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-17T07:15:24.144Z"
+   "fetched": "2026-12-17T14:23:19.521Z"
   },
   {
    "id": "cot-silver",
@@ -207,7 +206,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-17T07:15:24.144Z"
+   "fetched": "2026-12-17T14:23:19.521Z"
   },
   {
    "id": "cot-gold",
@@ -226,7 +225,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-17T07:15:24.144Z"
+   "fetched": "2026-12-17T14:23:19.521Z"
   }
  ],
  "banks": [
@@ -260,23 +259,48 @@
    }
   },
   {
+   "id": "ecb",
+   "name": "البنك المركزي الأوروبي",
+   "en": "European Central Bank",
+   "latest": {
+    "title": "Monetary policy decisions",
+    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+    "date": "2026-12-17",
+    "text": "The Governing Council today decided to raise the three key ECB interest rates by 25 basis points. The energy shock that started in March has proved more persistent over recent months. This is expected to generate stronger inflationary pressures, especially in the near term. While the impact on underlying inflation and wages has been limited so far, the full effects of the shock are still unfolding. Supported by the global AI buildout and government spending on infrastructure and defence, the economy has continued to grow, albeit at a slower pace. Today’s decision will help to contain the pass-through from higher energy prices to broader inflation, by contributing to tighter financing conditions and keeping longer-term inflation expectations well anchored. The Governing Council is committed to setting monetary policy to ensure that inflation stabilises at its 2% target in the medium term.\nThe new Eurosystem staff projections see headline inflation averaging 3.1% in 2026 and 2027, 2.3% in 2028 and 2.0% in 2029. For inflation excluding energy and food, staff expect 2.4% in 2026, 2.8% in 2027, 2.4% in 2028 and 2.3% in 2029. The inflation path has been revised up compared with the September projections, mainly reflecting persistently higher energy prices, which also gradually feed into higher core inflation. Staff project the economy to grow by 1.1% in 2026 and by 1.4% in 2027, 2028 and 2029 respectively.\nThe outlook remains highly uncertain, and today’s decision incorporates a comprehensive assessment of risks surrounding the paths of inflation and growth. The risks to the growth outlook are still to the downside, particularly in the near term. While the risks to the inflation outlook are still to the upside, they have become more balanced.\nThe Governing Council remains well positioned to navigate the current elevated uncertainty. It will follow a data-dependent and meeting-by-meeting approach to determining the appropriate monetary policy stance. In particular, the Governing Council’s interest rate decisions will be based on its assessment of the inflation outlook and the risks surrounding it, in light of the incoming economic and financial data, as well as the dynamics of underlying inflation and the strength of monetary policy transmission. The Governing Council is not pre-committing to a particular rate path.\nThe Governing Council decided to raise the three key ECB interest rates by 25 basis points. Accordingly, the interest rates on the deposit facility, the main refinancing operations and the marginal lending facility will be increased to 2.75%, 2.90% and 3.15% respectively, with effect from 23 December 2026.\nThe APP and PEPP portfolios are declining at a measured and predictable pace, as the Eurosystem no longer reinvests the principal payments from maturing securities.\nThe Governing Council stands ready to adjust all of its instruments within its mandate to ensure that inflation stabilises at its 2% target in the medium term and to preserve the smooth functioning of monetary policy transmission. Moreover, the Transmission Protection Instrument is available to counter unwarranted, disorderly market dynamics that pose a serious threat to the transmission of monetary policy across all euro area countries, thus allowing the Governing Council to more effectively deliver on its price stability mandate.\nThe President of the ECB will comment on the considerations underlying these decisions at a press conference starting at 14:45 CET today.\nDisclaimer Please note that related topic tags are currently available for selected content only.\nReproduction is permitted provided that the source is acknowledged."
+   },
+   "prev": null,
+   "diff": null
+  },
+  {
    "id": "boe",
    "name": "بنك إنجلترا",
    "en": "Bank of England",
    "latest": {
+    "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+    "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+    "date": "2026-12-17",
+    "text": "At its meeting ending on 16 December 2026, the Monetary Policy Committee (MPC) voted by a majority of 5-4 to maintain Bank Rate at 4%. Four members voted to increase Bank Rate by 0.25 percentage points, to 4.25%.\nGlobal energy prices have fallen since the previous meeting but remain higher than pre-conflict. UK CPI inflation was 3.6% in November, and services price inflation was 3.7%, both unchanged from the previous month. CPI inflation is expected to rise to around 4% by the middle of next year, as high energy prices will feed into utility bills. This is a lower peak than expected in November.\nSince November, indicators of underlying inflation have continued to be elevated, but there has remained limited evidence of knock-on effects from the energy shock. Inflationary pressure in the pipeline will continue to build the longer energy prices remain elevated. And recent resilience in activity could make knock-on effects more likely, although it remains unclear how much this resilience reflects stronger supply as well as demand. The Committee is focused on how likely above-target inflation and developments in activity are to feed through to persistent inflationary pressures. The evolution of underlying pay, pricing behaviour, and slack will be particularly important.\nHaving increased Bank Rate in November, the Committee judges that the evidence since then does not justify a back-to-back increase at this meeting, although a further increase as soon as February is possible. The Committee will adjust Bank Rate as necessary to ensure CPI inflation returns to the 2% target in the medium term.\n1: Before turning to its immediate policy decision, the Monetary Policy Committee (MPC) discussed recent developments in global and UK economic and financial conditions, and how these could affect the medium-term outlook and the MPC’s strategy.\n2: Global energy prices had fallen since the November Monetary Policy Report and the November MPC meeting. This had reflected a perceived reduction in the risk of a near-term re-escalation in the Middle East conflict and a continuing recovery of energy flows from the Middle East. The spot prices of Brent crude and UK wholesale gas had fallen by 23% and 18% respectively since the 15-day averages on which the November Report had been conditioned. Their futures curves had also fallen and continued to slope downwards, but had remained elevated compared to pre-conflict. The 2027 futures curves for Brent crude and UK wholesale gas had fallen, on average, by 13% and 16% respectively since the 15-day averages on which the November Report had been conditioned.\n3: Crack spreads – the difference between the prices of refined petroleum products and Brent crude oil – had fallen sharply since the November Report, reflecting increased refined product flows out of the Middle East, unusually high levels of refinery output elsewhere in the world, seasonal factors, and stock releases which may not be sustainable. Crack spreads had returned to around pre-conflict levels for gasoline but remained higher for diesel and jet fuel.\n4: Increases in oil, gas and refined oil product prices since the start of the conflict were already having a direct impact on consumer price inflation in major economies. In contrast, the indirect impact of the energy shock, on consumer goods prices through firms’ supply chains, had been limited so far in the euro area and the United States, as in the United Kingdom. These indirect effects were nevertheless expected to build over the next few months. Overall, the dynamics of headline and core inflation in response to the energy shock had looked similar across these economies.\n5: The Committee continued to monitor other sources of price pressure in the global economy, which could present additional upside risks to UK inflation via import prices. Since the November Report, there had been little further news on the effects of an exceptionally severe El Ni&ntilde;o event or the impact of strong demand for Artificial Intelligence (AI)-related technology goods on global prices. Chinese export price inflation had remained high. Some indicators of underlying inflation across advanced economies looked to be elevated and rising. The sterling effective exchange rate index had depreciated by around 2% since the November Report, notably against the US dollar.\n6: Growth in the UK’s main trading partners had remained resilient over 2026, despite the energy shock. This was judged by Bank staff to have reflected a combination of factors, including support for global demand from strong AI-related investment in the US and exports in Asia, and increased public spending on defence and infrastructure in the euro area. Activity indicators in these regions since the November Report had been in line with, or a little above, expectations.\n7: UK short-term overnight index swap (OIS) rates had fallen since the November Report. OIS rates had initially risen in November. This reflected some co-movement with US short rates, which had responded to US data releases and communications from the Federal Reserve. OIS rates had also responded to some UK-specific news and, albeit to a lesser degree than for much of the post-February period, changes in energy prices. Those increases had subsequently more than reversed amidst a flow of UK economic data that had, on balance, been softer than expected.\n8: In the December Market Participants Survey, which had closed on 4 December, median expectations had been for Bank Rate to be raised by 25 basis points at this meeting, with a sizeable minority expecting no change. A large majority of respondents expected an increase at one of the December or February meetings, but their view on the exact timing of that increase was less strongly held. The median profile implied a peak of 4.5%, up from 4.25% in November. Beyond the peak, the median profile continued to show a gradual pace of reductions in Bank Rate.\n9: Aggregate credit growth in the United Kingdom had remained resilient despite rising borrowing costs. The rise in borrowing costs was consistent with the November Report, and reflected full and fast pass-through from increases in Bank Rate and short-term OIS rates to key financing rates for UK households and businesses. This meant that, since February, benchmark quoted mortgage rates had increased by 1.2-1.3 percentage points, and investment grade corporate bond yields by around 1 percentage point.\n10: Twelve-month CPI inflation had been 3.6% in November, triggering the exchange of open letters between the Governor and the Chancellor of the Exchequer that was being published alongside these minutes. This was 0.3 percentage points lower than expected in the November Monetary Policy Report, about half of which reflected lower energy prices. Nearly 1 percentage point of the 1.6 percentage point deviation of CPI inflation from target in November had been accounted for by the direct contribution of energy prices. Services inflation had been 3.7% in November, unchanged for the second month in a row, but up from 3.4% in August. Measures of underlying CPI inflation had remained above target-consistent rates.\n11: Taking together evidence from a range of wage indicators, Bank staff judged that underlying pay growth had been around 3&frac12;%, somewhat above the target-consistent estimate presented in the February 2026 Report. Annual growth in private sector regular Average Weekly Earnings (AWE) in the three months to October had been 3.0%, broadly in line with expectations at the time of the November Report, and unchanged from September, but below survey-based and timelier HMRC indicators. The ONS had reported an issue in the construction of AWE data, which had likely led to average earnings being somewhat underestimated throughout 2026. The MPC always looked at a range of wage indicators, and this news had not materially changed its assessment of the current earnings picture.\n12: The near-term outlook for inflation remained very sensitive to short-term movements in energy prices. Given the easing in energy prices since the November Report, the direct contribution of energy prices to inflation was now expected to be weaker by around &frac12; percentage point. Within these direct effects, petrol and diesel costs had fallen in response to the easing in energy prices, but household energy costs were still set to increase materially. Ofgem had announced that its headline energy price cap for January to March would be increased by around 26% to &pound;2,166, which was nevertheless broadly in line with expectations at the time of the November Report.\n13: So far there had been limited indirect impacts of higher energy prices on other UK consumer goods and services prices through firms’ supply chains, notwithstanding tentative signs that higher fuel costs had been passed through in specific areas such as transport fares.\n14: Although indirect effects were not yet apparent, they were expected to broaden and build ove"
+   },
+   "prev": {
     "title": "Bank rate increased to 4% - November 2026 Monetary Policy Summary and Minutes",
     "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
     "date": "2026-11-05",
     "text": "At its meeting ending on 4 November 2026, the Monetary Policy Committee (MPC) voted by a majority of 8–1 to increase Bank Rate by 0.25 percentage points, to 4%. One member voted to increase Bank Rate by 0.5 percentage points, to 4.25%.\nThe conflict in the Middle East is now in its ninth month. Global energy prices have continued to rise from an already elevated level. UK CPI inflation increased to 3.5% in September. It is now expected to rise to around 5% by the middle of next year. It is then projected to fall as the impact of rising energy prices on 12-month inflation rates fades, and still restrictive monetary policy bears down on inflation.\nWhile the direct effects of higher energy prices are clear, and will continue to feed into firm and household energy bills, there remains limited evidence of knock-on effects on other prices and wages. However, the degree of inflationary pressure in the pipeline is now sufficient to warrant an increase in Bank Rate. Activity data in recent months have generally been stronger than expected, adding to the case for modestly tighter monetary policy.\nMonetary policy is not on a pre-set path. The Committee will continue to assess the evidence at each meeting, in particular how likely high energy prices are to feed through to other prices and the economy more broadly, by monitoring the evolution of underlying pay, pricing behaviour, and slack. The Committee will adjust Bank Rate as necessary to ensure CPI inflation returns to the 2% target in the medium term.\n1: Before turning to its immediate policy decision, the Monetary Policy Committee (MPC) discussed key economic developments and its judgements around them, as well as its views on monetary policy strategy. The latest data and analysis underpinning these topics were set out in the accompanying November 2026 Monetary Policy Report .\n2: The impact of protracted conflicts overseas on global energy prices remained the main source of uncertainty for the UK inflation outlook. The path for inflation was being shaped by the scale and duration of the energy and other global supply shocks, their knock-on impact on medium-term inflation through potential indirect and second-round effects, and the outlook for domestic activity and spare capacity. Monetary policy could not influence global energy prices, but was being set to ensure that the economic adjustment to them occurred in a way that achieved the 2% inflation target sustainably. The Committee would particularly need to guard against second-round effects that created inflation persistence, while considering any trade-off with weakness in economic activity.\n3: Energy prices had remained sensitive to geopolitical news, and there had been significant further rises in spot and futures prices. The front-month Brent crude oil futures contract and the UK front-month natural gas futures contract averaged $108 per barrel and 216 pence per therm, respectively, over the 15 UK working days ending 27 October. These were 38% and 81% higher than at the time of the July Monetary Policy Report, and 5% and 27% above the respective 2026 Q4 futures-price assumptions in the July Report adverse scenario. Although a credible and sustained de-escalation of the conflict in the Middle East could lead prices to fall, continued periodic conflict, wider regional escalation or further damage to refining capacity could lead to persistently higher prices than embodied in current futures curves. There had also been a drawdown in energy supply buffers during 2026 which could amplify price pressures.\n4: In the September UK CPI inflation outturn of 3.5%, direct energy effects had contributed around 1 percentage point, most of which was driven by fuels. These direct energy contributions were projected to build further in the next few quarters but then fall back, reflecting base effects and conditioning assumptions for wholesale energy prices based on futures curves that were downward sloping. There had been little sign so far of indirect effects from higher energy prices on other consumer goods prices, and in particular food inflation had remained lower than expected earlier in the year. Members discussed whether this was a sign of either diminished, or simply delayed, indirect effects. Although many firms were already facing higher prices for oil and refined products, some had not yet seen large rises in gas or electricity prices owing to hedging or longer-term fixed-price contracts. Agency intelligence suggested that many firms were also absorbing higher costs partly through lower profit margins.\n5: The outlook for indirect effects on inflation would depend on the duration of the energy shock, and the extent to which firms could bear down on other costs or rebuild their margins in a stronger demand environment. The Committee judged that, for the most part, firms’ buffers would only prove temporary and that these cost pressures could eventually pass through into higher consumer prices if the energy shock persisted. There was, however, a risk that firms’ resilience to the energy shock would not last, instead resulting in weaker demand and then limiting firms’ pricing power.\n6: The latest near-term inflation projection by Bank staff, which was based on energy prices averaged over the 15 UK working days to 27 October, was for headline CPI inflation to reach around 4&frac12;% in 2027 Q1, around 1&frac14; percentage points higher than at the time of the July Report, and around 5% in 2027 Q2.\n7: Members noted that there was still limited evidence to date of second-round effects in wage and price-setting, although such effects typically only emerged with a longer lag and few indicators could yet be expected to reflect the impact of recent increases in energy prices. Forward-looking indicators of wage and price expectations from the DMP survey and Agents’ intelligence had moved little since September, though households and firms’ attentiveness was judged to be high, and there was a risk that outturns for wage settlements would turn out higher than firms’ current expectations if they were faced by outturns for headline inflation in the new year that were stronger than they had previously anticipated. Since second-round effects were likely to be state-dependent and the outlook for headline inflation had risen materially, the Committee judged that the risk of material second-round effects emerging had risen further since September and could remain a risk for some time.\n8: The Committee continued to monitor wider global cost pressures, such as those triggered by adverse weather events and demand for AI components, although the potential impact of these risks on UK inflation was likely to be much smaller than for the energy shock and was not judged to have increased significantly since September. Despite the energy shock and these non-energy cost pressures, global activity growth had proved more resilient than expected, although it was expected to fall back next year.\n9: The Committee had been briefed on the Budget on 28 October. The projections and scenarios in the November Report were conditioned on announced Government policy. The new policy measures in the Budget were expected to have a downward impact of &frac14; percentage points on CPI inflation by 2027 Q2 and a small impact on activity. In absolute terms, the stance of fiscal policy remained likely to detract from growth over the medium term.\n10: The Committee discussed the recent path of domestic activity and its implications for inflationary pressures. Since September, there had been further evidence of the resilience of activity despite higher energy prices. Momentum had been provided by the impact of global growth on UK exports, and some positive impact from the deployment of artificial intelligence. The impact of artificial intelligence on the UK economy was uncertain but was likely to affect both demand and supply. There was also some evidence that consumer demand had held up so far despite the impact of higher energy prices on real incomes, although the most recent consumer confidence reading suggested that this might not be maintained.\n11: There was uncertainty around the extent to which the recent strength in GDP growth might persist, but on balance members judged that it was likely to fall back somewhat in the coming quarters. The outlook for growth would be sensitive to the behaviour of households and firms in the face of rises in energy costs and tighter financial conditions.\n12: The increase in growth had been associated with signs of a stabilisation of the margin of slack in the economy, although members continued to differ in their views on how wide that margin was in absolute terms. It was likely that some slack would persist given the headwinds facing demand from households and firms. It would also be important to judge whether the factors boosting productivity growth over the past two years would lead to an ongoing boost to potential growth in the economy and, more broad"
    },
-   "prev": {
-    "title": "Bank rate maintained at 3.75% - September 2026 Monetary Policy Summary and Minutes",
-    "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/september-2026",
-    "date": "2026-09-17",
-    "text": "At its meeting ending on 16 September 2026, the Monetary Policy Committee (MPC) voted by a majority of 6–3 to maintain Bank Rate at 3.75%. Three members voted to increase Bank Rate by 0.25 percentage points, to 4%.\nProtracted conflict in the Middle East has contributed to further increases in crude and refined energy prices since the previous meeting, which remain more volatile and higher than pre-conflict. UK CPI inflation increased to 3.1% in August and is likely to rise further over coming quarters. Monetary policy is being set to ensure inflation comes down to 2% sustainably as the economy adjusts to the energy shock. The policy stance required to achieve this will depend on the scale and duration of the shock and how it propagates through the economy.\nThere has been little evidence so far of material second-round effects in price and wage-setting. However, the risk of such effects, against which policy needs to lean, is greater the longer higher energy prices persist or are more volatile. Activity has been slightly stronger than expected, although soft labour market conditions, and the higher interest rates faced by households and businesses since the conflict began, will act to reduce inflation over time. Overall, the Committee judges that the risks to the inflation outlook are tilted to the upside, and more so than at the time of the July Monetary Policy Report, although there remains scope for the outlook to change materially as events in the Middle East unfold.\nThe Committee judges that it is appropriate to maintain Bank Rate at this meeting. The Committee stands ready to act as necessary to ensure that CPI inflation remains on track to meet the 2% target in the medium term.\nAt this meeting, the MPC also voted unanimously to reduce the stock of UK government bond purchases held for monetary policy purposes, and financed by the issuance of central bank reserves, to zero. This will be conducted through a multi-year plan, such that the remaining stock is unwound at an annual average pace of &pound;46 billion by the end of 2034, through annual sales of &pound;20 billion alongside maturing gilts.\n1: Before turning to its immediate policy decisions, the Monetary Policy Committee (MPC) discussed recent developments in global and UK economic and financial conditions, and how these could affect the medium-term outlook and the MPC’s Bank Rate decision. The Committee also discussed its plan for quantitative tightening.\n2: Global energy prices had risen significantly since the July Monetary Policy Report and had continued to be volatile, reflecting events in the Middle East and in Ukraine and Russia. The spot prices of Brent crude and UK wholesale gas had risen by 36% and 78% respectively since the period leading up to the July Report. At close of business on 14 September, the Brent oil price had reached $106 per barrel and the UK wholesale gas price had reached 207 pence per therm. Futures curves continued to slope downwards for both oil and gas, although if there were to be a resolution to the conflict it was likely that any normalisation of energy supply would be slow and gradual.\n3: Pressures on refineries in several countries meant that crack spreads – the difference between the prices of refined petroleum products and Brent crude oil – had remained well above their pre-conflict levels. The prices of gasoline, diesel and jet fuel had all increased since the July Report to a broadly similar extent as for Brent crude.\n4: Increases in oil, gas and refined product prices since the start of the conflict were already having a direct impact on consumer price inflation in major economies. However, as was the case for the United Kingdom, there was not yet judged to have been a significant impact of the energy shock on other consumer goods prices in the euro area or the United States through firms’ supply chains. These effects were expected to build over the next few quarters.\n5: The Committee continued to be attentive to other sources of price pressure in the global economy, which could present additional upside risks to UK inflation via import prices. The S&P index for global agricultural and livestock prices had already risen by around 5% since the July Report, and could be pushed higher if harvests were affected adversely by an unusually severe El Ni&ntilde;o event. And the continued significant demand for artificial intelligence (AI)-related technology goods and primary products was driving price pressures for affected sectors.\n6: UK financial conditions had tightened further since the July Report, driven by increases in short-term overnight index swap (OIS) rates. There had been similar moves in these rates in the United States and in the euro area. As had been the case since February, this co-movement reflected the global nature of the energy supply shock and its implications for inflation.\n7: There had continued to be full and fast pass-through from increases in short-term OIS rates to key lending rates faced by UK households and businesses. These rates had remained materially higher than prior to the conflict. For example, the quoted rate on two-year fixed-rate mortgages was around 95 basis points higher than prior to the conflict.\n8: Nearly all respondents to the September Market Participants Survey (MaPS), which had closed on 4 September, had expected Bank Rate to remain unchanged at this MPC meeting. Beyond that, median expectations had implied a prolonged period of unchanged Bank Rate. By contrast, the UK short-term interest rate curve was upward sloping and had risen further since the MaPS response window had closed, peaking at around 4.9% by end-2027. Market intelligence gathered in recent days indicated that the perceived probability of near-term increases in Bank Rate had risen. Beyond the near term, elevated risk premia were thought to remain a material contributor to the upward slope in the market curve. That was consistent with increased volatility across energy and interest rate markets since the onset of the conflict.\n9: Twelve-month CPI inflation had been 3.1% in August, triggering the exchange of open letters between the Governor and the Chancellor of the Exchequer that was being published alongside these minutes. Around 0.7 percentage points of the 1.1 percentage point overshoot relative to the 2% target was driven by the direct effects of energy prices, mostly motor fuels. Services inflation had been 3.4% in August, unchanged from July, but down from 4.5% in March. Measures of underlying CPI inflation had remained above target-consistent rates.\n10: Annual growth in private sector regular Average Weekly Earnings in the three months to July had been 2.9%, a little above expectations at the time of the July Report but down from 3.3% at the start of the year. That measure had continued to be pushed down by temporary compositional effects. Other indicators, including pay settlements and timelier HMRC indicators were higher, collectively suggesting that underlying private sector wage growth was around 3&frac12;%, slightly above the target-consistent estimate presented in the February 2026 Report.\n11: Although underlying disinflation had continued over the course of the year, the near-term outlook for inflation remained very sensitive to short-term movements in energy prices. Based on energy prices as at close of business on 14 September, the direct contribution of energy prices to inflation was expected to increase over coming quarters, reflecting recent further increases in wholesale oil, gas and electricity costs. Ofgem’s headline energy price cap for October to December would be increased to &pound;1,723, somewhat higher than expected at the time of the July Report, and the cap was now expected to rise substantially further in 2027 Q1, all else equal.\n12: The indirect impact of higher energy prices through firms’ supply chains onto CPI inflation was judged to have been small to date, and less than expected at the start of the conflict. This was particularly evident in weaker-than-expected food price inflation. For example, the Bank’s Agents had reported that annual food inflation was now expected to be around 4% at the end of 2026, compared with previous expectations of 6-7% in April. However, there were judged to be upside risks to food inflation going into 2027, owing to energy developments and also because of the impact of drought conditions in Europe and the potential impact of El Ni&ntilde;o. Overall, it was possible that indirect effects from energy on CPI inflation had just been delayed rather than diminished. Those effects were expected to increase over the coming months, but the degree and timing would depend on the extent to which firms could pass through energy costs in the current demand environment.\n13: Based on energy prices as at close of business on 14 September, CPI inflation was expected to increase to around 3&frac34;% in 2026 Q4, compared with 3.2% at the time of the July Report, and to reach s"
-   },
    "diff": {
     "added": [
+     "At its meeting ending on 16 December 2026, the Monetary Policy Committee (MPC) voted by a majority of 5-4 to maintain Bank Rate at 4%.",
+     "Four members voted to increase Bank Rate by 0.25 percentage points, to 4.25%.",
+     "Global energy prices have fallen since the previous meeting but remain higher than pre-conflict.",
+     "UK CPI inflation was 3.6% in November, and services price inflation was 3.7%, both unchanged from the previous month.",
+     "CPI inflation is expected to rise to around 4% by the middle of next year, as high energy prices will feed into utility bills.",
+     "This is a lower peak than expected in November.",
+     "Since November, indicators of underlying inflation have continued to be elevated, but there has remained limited evidence of knock-on effects from the energy shock.",
+     "Inflationary pressure in the pipeline will continue to build the longer energy prices remain elevated.",
+     "And recent resilience in activity could make knock-on effects more likely, although it remains unclear how much this resilience reflects stronger supply as well as demand.",
+     "The Committee is focused on how likely above-target inflation and developments in activity are to feed through to persistent inflationary pressures."
+    ],
+    "removed": [
      "At its meeting ending on 4 November 2026, the Monetary Policy Committee (MPC) voted by a majority of 8–1 to increase Bank Rate by 0.25 percentage points, to 4%.",
      "One member voted to increase Bank Rate by 0.5 percentage points, to 4.25%.",
      "The conflict in the Middle East is now in its ninth month.",
@@ -287,18 +311,6 @@
      "While the direct effects of higher energy prices are clear, and will continue to feed into firm and household energy bills, there remains limited evidence of knock-on effects on other prices and wages.",
      "However, the degree of inflationary pressure in the pipeline is now sufficient to warrant an increase in Bank Rate.",
      "Activity data in recent months have generally been stronger than expected, adding to the case for modestly tighter monetary policy."
-    ],
-    "removed": [
-     "At its meeting ending on 16 September 2026, the Monetary Policy Committee (MPC) voted by a majority of 6–3 to maintain Bank Rate at 3.75%.",
-     "Three members voted to increase Bank Rate by 0.25 percentage points, to 4%.",
-     "Protracted conflict in the Middle East has contributed to further increases in crude and refined energy prices since the previous meeting, which remain more volatile and higher than pre-conflict.",
-     "UK CPI inflation increased to 3.1% in August and is likely to rise further over coming quarters.",
-     "Monetary policy is being set to ensure inflation comes down to 2% sustainably as the economy adjusts to the energy shock.",
-     "The policy stance required to achieve this will depend on the scale and duration of the shock and how it propagates through the economy.",
-     "There has been little evidence so far of material second-round effects in price and wage-setting.",
-     "However, the risk of such effects, against which policy needs to lean, is greater the longer higher energy prices persist or are more volatile.",
-     "Activity has been slightly stronger than expected, although soft labour market conditions, and the higher interest rates faced by households and businesses since the conflict began, will act to reduce inflation over time.",
-     "Overall, the Committee judges that the risks to the inflation outlook are tilted to the upside, and more so than at the time of the July Monetary Policy Report, although there remains scope for the outlook to change materially as events in the Middle East unfold."
     ]
    }
   }
@@ -309,10 +321,10 @@
    "label": "الدهب (أونصة بالدولار)",
    "unit": "$",
    "date": "2026-12-17",
-   "close": 3702.3,
+   "close": 3687.3,
    "prev": 3638.8,
-   "chg": 1.75,
-   "wk": -1.16,
+   "chg": 1.33,
+   "wk": -1.56,
    "source": "Yahoo Finance",
    "sourceUrl": "https://finance.yahoo.com/quote/GC%3DF"
   },
@@ -321,10 +333,10 @@
    "label": "الفضة (أونصة)",
    "unit": "$",
    "date": "2026-12-17",
-   "close": 43.385,
+   "close": 43.475,
    "prev": 41.381,
-   "chg": 4.84,
-   "wk": -1.18,
+   "chg": 5.06,
+   "wk": -0.97,
    "source": "Yahoo Finance",
    "sourceUrl": "https://finance.yahoo.com/quote/SI%3DF"
   },
@@ -333,10 +345,10 @@
    "label": "برنت",
    "unit": "$",
    "date": "2026-12-17",
-   "close": 86.21,
+   "close": 87.03,
    "prev": 86.18,
-   "chg": 0.03,
-   "wk": -4.4,
+   "chg": 0.99,
+   "wk": -3.49,
    "source": "Yahoo Finance",
    "sourceUrl": "https://finance.yahoo.com/quote/BZ%3DF"
   },
@@ -345,10 +357,10 @@
    "label": "خام أمريكي WTI",
    "unit": "$",
    "date": "2026-12-17",
-   "close": 79.81,
+   "close": 80.53,
    "prev": 78.34,
-   "chg": 1.88,
-   "wk": -2.56,
+   "chg": 2.8,
+   "wk": -1.68,
    "source": "Yahoo Finance",
    "sourceUrl": "https://finance.yahoo.com/quote/CL%3DF"
   },
@@ -357,10 +369,10 @@
    "label": "اليورو/دولار",
    "unit": "",
    "date": "2026-12-17",
-   "close": 1.0679,
+   "close": 1.0696,
    "prev": 1.076,
-   "chg": -0.75,
-   "wk": -1.95,
+   "chg": -0.59,
+   "wk": -1.8,
    "source": "Yahoo Finance",
    "sourceUrl": "https://finance.yahoo.com/quote/EURUSD%3DX"
   },
@@ -369,10 +381,10 @@
    "label": "الدولار/الجنيه المصري",
    "unit": "ج",
    "date": "2026-12-17",
-   "close": 54.15,
+   "close": 54.04,
    "prev": 54.2066,
-   "chg": -0.1,
-   "wk": 0.31,
+   "chg": -0.31,
+   "wk": 0.1,
    "source": "Yahoo Finance",
    "sourceUrl": "https://finance.yahoo.com/quote/EGP%3DX"
   },
@@ -393,10 +405,10 @@
    "label": "البيتكوين",
    "unit": "$",
    "date": "2026-12-17",
-   "close": 45081.6094,
-   "prev": 44234.3945,
-   "chg": 1.92,
-   "wk": -3.94,
+   "close": 45207.4688,
+   "prev": 43988.5391,
+   "chg": 2.77,
+   "wk": -5.03,
    "source": "Yahoo Finance",
    "sourceUrl": "https://finance.yahoo.com/quote/BTC-USD"
   }
