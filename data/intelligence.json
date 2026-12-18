@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T17:41:44.121Z",
+ "generatedAt": "2026-12-18T21:56:11.691Z",
  "health": [
   {
    "source": "ICIJ",
@@ -28,6 +28,15 @@
   }
  ],
  "items": [
+  {
+   "source": "ProPublica",
+   "category": "تحقيقات",
+   "title": "Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs",
+   "url": "https://www.propublica.org/article/massachusetts-gaming-commission-reform-proposal-sports-betting",
+   "summary": "The post Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs appeared first on ProPublica .",
+   "published": "2026-12-18T20:50:00.000Z",
+   "deadline": null
+  },
   {
    "source": "Contracts Finder UK",
    "category": "مناقصات",
@@ -1440,24 +1449,6 @@
    "summary": "Teesside University · NOTE: This notice was updated on 04 December 2026 for the following reason: closing date changed from 15/1/26 to 22/1/26(Teesside University requires a CMS cloud-based system to manage its academic courses. A system must support the design, development, modification, management, quality assurance, governance and delivery of taught courses and modules. The system must be configurable and structured to provide guidance to staf",
    "published": "2026-12-04T12:00:14.000Z",
    "deadline": "2027-01-15T17:00:00.000Z"
-  },
-  {
-   "source": "Contracts Finder UK",
-   "category": "مناقصات",
-   "title": "Specialist Engineering Surveying Personnel",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/85f490a7-dd51-4644-af82-e783d4fe2d4c",
-   "summary": "Ferrovial BAM Rail Systems · FBJV is seeking an agency / survey companies to provide engineering surveyors and topographical surveyors to support a major UK high-speed rail infrastructure project. Required roles include: Senior Engineering Control Surveyor Engineering Control Surveyor Senior Topographical Surveyor Topographical Surveyor Senior Engineering Surveyor Engineering Surveyor Assistant Surveyors This opportunity involves the provision of",
-   "published": "2026-12-04T11:31:23.000Z",
-   "deadline": "2026-12-18T18:49:00.000Z"
-  },
-  {
-   "source": "Contracts Finder UK",
-   "category": "مناقصات",
-   "title": "Specialist Engineering Surveying Equipment",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/da267db4-d324-48b9-a7a7-989c7564998a",
-   "summary": "Ferrovial BAM Rail Systems · FBJV is seeking survey equipment companies to provide high specification engineering surveying equipment and software to support a major UK high-speed rail infrastructure project. Required equipment includes: GNSS equipment Total Stations Mobile Mapping Solutions Rail Surveying Systems Surveying Monumentation equipment CDE solutions for Surveying Surveying Software for the computation of survey control networks Survey",
-   "published": "2026-12-04T11:31:12.000Z",
-   "deadline": "2026-12-18T18:49:00.000Z"
   },
   {
    "source": "Contracts Finder UK",
