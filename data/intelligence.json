@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T20:14:57.907Z",
+ "generatedAt": "2026-12-19T23:02:51.788Z",
  "health": [
   {
    "source": "ICIJ",
@@ -23,8 +23,8 @@
   },
   {
    "source": "Contracts Finder UK",
-   "count": 100,
-   "status": "ok"
+   "count": 0,
+   "status": "error"
   }
  ],
  "items": [

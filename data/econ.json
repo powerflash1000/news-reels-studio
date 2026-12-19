@@ -1,15 +1,17 @@
 {
- "updated": "2026-12-19T20:15:32.731Z",
+ "updated": "2026-12-19T23:03:15.978Z",
  "sources": {
   "bls": {
    "status": "ok",
-   "ok": "2026-12-19T17:00:32.679Z",
+   "ok": "2026-12-19T23:03:15.978Z",
    "n": 3
   },
   "cftc": {
-   "status": "ok",
+   "status": "error",
    "ok": "2026-12-19T17:00:32.679Z",
-   "n": 8
+   "n": 8,
+   "error": "CFTC HTTP 503",
+   "at": "2026-12-19T23:03:15.978Z"
   },
   "fred": {
    "status": "nokey"
@@ -43,7 +45,7 @@
    "source": "U.S. Bureau of Labor Statistics",
    "sourceUrl": "https://data.bls.gov/timeseries/LNS14000000",
    "src": "bls",
-   "fetched": "2026-12-19T17:00:32.679Z"
+   "fetched": "2026-12-19T23:03:15.978Z"
   },
   {
    "id": "us-nfp",
@@ -58,7 +60,7 @@
    "source": "U.S. Bureau of Labor Statistics",
    "sourceUrl": "https://data.bls.gov/timeseries/CES0000000001",
    "src": "bls",
-   "fetched": "2026-12-19T17:00:32.679Z"
+   "fetched": "2026-12-19T23:03:15.978Z"
   },
   {
    "id": "us-cpi",
@@ -73,7 +75,7 @@
    "source": "U.S. Bureau of Labor Statistics",
    "sourceUrl": "https://data.bls.gov/timeseries/CUUR0000SA0",
    "src": "bls",
-   "fetched": "2026-12-19T17:00:32.679Z"
+   "fetched": "2026-12-19T23:03:15.978Z"
   },
   {
    "id": "cot-spx",
