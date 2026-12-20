@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:03:15.978Z",
+ "updated": "2026-12-20T01:54:47.676Z",
  "sources": {
   "bls": {
    "status": "ok",
@@ -7,11 +7,9 @@
    "n": 3
   },
   "cftc": {
-   "status": "error",
-   "ok": "2026-12-19T17:00:32.679Z",
-   "n": 8,
-   "error": "CFTC HTTP 503",
-   "at": "2026-12-19T23:03:15.978Z"
+   "status": "ok",
+   "ok": "2026-12-20T01:54:47.676Z",
+   "n": 8
   },
   "fred": {
    "status": "nokey"
@@ -21,12 +19,12 @@
   },
   "banks": {
    "status": "ok",
-   "ok": "2026-12-19T20:15:32.731Z",
+   "ok": "2026-12-20T01:54:47.676Z",
    "n": 3
   },
   "markets": {
    "status": "ok",
-   "ok": "2026-12-19T20:15:32.731Z",
+   "ok": "2026-12-20T01:54:47.676Z",
    "n": 8,
    "error": "stooq 403: <meta charset=utf-8><title>Stooq</title><center style=font-f"
   }
@@ -94,7 +92,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-19T17:00:32.679Z"
+   "fetched": "2026-12-20T01:54:47.676Z"
   },
   {
    "id": "cot-btc",
@@ -113,7 +111,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-19T17:00:32.679Z"
+   "fetched": "2026-12-20T01:54:47.676Z"
   },
   {
    "id": "cot-eur",
@@ -132,7 +130,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-19T17:00:32.679Z"
+   "fetched": "2026-12-20T01:54:47.676Z"
   },
   {
    "id": "cot-jpy",
@@ -151,7 +149,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-19T17:00:32.679Z"
+   "fetched": "2026-12-20T01:54:47.676Z"
   },
   {
    "id": "cot-gbp",
@@ -170,7 +168,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-19T17:00:32.679Z"
+   "fetched": "2026-12-20T01:54:47.676Z"
   },
   {
    "id": "cot-oil",
@@ -189,7 +187,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-19T17:00:32.679Z"
+   "fetched": "2026-12-20T01:54:47.676Z"
   },
   {
    "id": "cot-silver",
@@ -208,7 +206,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-19T17:00:32.679Z"
+   "fetched": "2026-12-20T01:54:47.676Z"
   },
   {
    "id": "cot-gold",
@@ -227,7 +225,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-19T17:00:32.679Z"
+   "fetched": "2026-12-20T01:54:47.676Z"
   }
  ],
  "banks": [
@@ -406,11 +404,11 @@
    "s": "btcusd",
    "label": "البيتكوين",
    "unit": "$",
-   "date": "2026-12-19",
-   "close": 46853.6211,
+   "date": "2026-12-20",
+   "close": 47016.9883,
    "prev": 45702.8281,
-   "chg": 2.52,
-   "wk": 2.53,
+   "chg": 2.88,
+   "wk": 2.89,
    "source": "Yahoo Finance",
    "sourceUrl": "https://finance.yahoo.com/quote/BTC-USD"
   }
