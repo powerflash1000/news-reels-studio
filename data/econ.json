@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:30:52.005Z",
+ "updated": "2026-12-20T19:19:11.708Z",
  "sources": {
   "bls": {
    "status": "ok",
@@ -19,12 +19,12 @@
   },
   "banks": {
    "status": "ok",
-   "ok": "2026-12-20T14:30:52.005Z",
+   "ok": "2026-12-20T19:19:11.708Z",
    "n": 3
   },
   "markets": {
    "status": "ok",
-   "ok": "2026-12-20T14:30:52.005Z",
+   "ok": "2026-12-20T19:19:11.708Z",
    "n": 8,
    "error": "stooq 403: <meta charset=utf-8><title>Stooq</title><center style=font-f"
   }
@@ -380,11 +380,11 @@
    "s": "usdegp",
    "label": "الدولار/الجنيه المصري",
    "unit": "ج",
-   "date": "2026-12-19",
-   "close": 54.09,
+   "date": "2026-12-20",
+   "close": 54.03,
    "prev": 54.1263,
-   "chg": -0.07,
-   "wk": 2.51,
+   "chg": -0.18,
+   "wk": 2.39,
    "source": "Yahoo Finance",
    "sourceUrl": "https://finance.yahoo.com/quote/EGP%3DX"
   },
@@ -405,10 +405,10 @@
    "label": "البيتكوين",
    "unit": "$",
    "date": "2026-12-20",
-   "close": 46275.1211,
+   "close": 46822.2305,
    "prev": 47046.8398,
-   "chg": -1.64,
-   "wk": 4.61,
+   "chg": -0.48,
+   "wk": 5.85,
    "source": "Yahoo Finance",
    "sourceUrl": "https://finance.yahoo.com/quote/BTC-USD"
   }
