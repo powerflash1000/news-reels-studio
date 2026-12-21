@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T05:32:46.392Z",
+ "generatedAt": "2026-12-21T15:07:45.840Z",
  "health": [
   {
    "source": "ICIJ",
@@ -23,11 +23,29 @@
   },
   {
    "source": "Contracts Finder UK",
-   "count": 100,
-   "status": "ok"
+   "count": 0,
+   "status": "error"
   }
  ],
  "items": [
+  {
+   "source": "ProPublica",
+   "category": "تحقيقات",
+   "title": "We Compiled the Private School Regulations of Every State",
+   "url": "https://www.propublica.org/article/private-school-state-regulations-database",
+   "summary": "The post We Compiled the Private School Regulations of Every State appeared first on ProPublica .",
+   "published": "2026-12-21T11:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "ProPublica",
+   "category": "تحقيقات",
+   "title": "How a Politically Connected Alaska Company Shaped a Law Boosting Telecom Subsidies by 65%",
+   "url": "https://www.propublica.org/article/alaska-telecom-gci-lawmakers-schools",
+   "summary": "The post How a Politically Connected Alaska Company Shaped a Law Boosting Telecom Subsidies by 65% appeared first on ProPublica .",
+   "published": "2026-12-21T10:00:00.000Z",
+   "deadline": null
+  },
   {
    "source": "Federal Register",
    "category": "وثائق",
@@ -274,15 +292,6 @@
   {
    "source": "Contracts Finder UK",
    "category": "مناقصات",
-   "title": "Taxi and MPV (1-8 seats) - Taxi and MPV (1-8 seats)",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/c455e1a9-775e-40dc-a189-57252e16f185",
-   "summary": "East Sussex County Council · Vehicle type: 6 seater Passenger Assistant Required: No Proposed Taxi Route: From: TN39 5DJ and TN38 0FS To: St Johns College, Brighton, BN2 0AF Frequency: Monday to Friday Daily School Time: Monday to Friday 9.30-15:30 Comments for Operator: No PA This opportunity has been distributed on SProc.net",
-   "published": "2026-12-18T16:42:41.000Z",
-   "deadline": "2026-12-21T12:00:00.000Z"
-  },
-  {
-   "source": "Contracts Finder UK",
-   "category": "مناقصات",
    "title": "Emptying of Town Council owned litter and dog waste bins",
    "url": "https://www.contractsfinder.service.gov.uk/Notice/ac1e4cbb-5f61-4673-901c-f339ae3b69ce",
    "summary": "Seaford Town Council · Seaford has a population of around 27,000 and a further 67,000 people reside within the Lewes District. Seaford is well known for its position on the South Downs with tranquil coastal paths and views. Seaford is a favoured alternative for visitors seeking an uncomplicated seaside and coastal countryside destination. Seaford Town Council (the Council/'STC') is responsible for the provision and management of public litter and",
@@ -292,29 +301,11 @@
   {
    "source": "Contracts Finder UK",
    "category": "مناقصات",
-   "title": "Taxi and MPV (1-8 seats) - Taxi and MPV (1-8 seats)",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/a5f2bde3-bad0-4910-9639-8b8508bea20a",
-   "summary": "East Sussex County Council · Vehicle type: 6 Seater Passenger Assistant Required: No Proposed Taxi Route: From: Rye To: ESA Hastings, the ridge Frequency: Monday to Thursday 0900-1500 and Friday 0900-1300 Comments for Operator: Route required for 5 students, subject to changing locations in Rye and on route to school site. This opportunity has been distributed on SProc.net",
-   "published": "2026-12-18T15:14:39.000Z",
-   "deadline": "2026-12-21T10:00:00.000Z"
-  },
-  {
-   "source": "Contracts Finder UK",
-   "category": "مناقصات",
    "title": "Taxi and MPV (1-8 seats) Passenger Assistant - Taxi and MPV (1-8 seats) Passenger Assistant",
    "url": "https://www.contractsfinder.service.gov.uk/Notice/e5f20b6c-a7dd-476a-b424-607afb9503fb",
    "summary": "East Sussex County Council · Vehicle type: WAV Vehicle required Passenger Assistant Required: Yes, Epilepsy trained PA Proposed Taxi Route: From: BN27 1LY To: Summerdown School, The Southfield Centre, BN22 9PZ Frequency: Monday, Tuesday, Thursday and Friday Daily School Time: 09:00 - 15:00 Comments for Operator: Travels in wheelchair. WAV required. Epilepsy trained PA. This opportunity has been distributed on SProc.net",
    "published": "2026-12-18T15:06:38.000Z",
    "deadline": "2027-01-04T10:00:00.000Z"
-  },
-  {
-   "source": "Contracts Finder UK",
-   "category": "مناقصات",
-   "title": "Taxi and MPV (1-8 seats) - Taxi and MPV (1-8 seats)",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/50a983cc-25cd-4e2d-ab29-f814567bf07c",
-   "summary": "East Sussex County Council · Vehicle type: 6 Seater Passenger Assistant Required: No Proposed Taxi Route: From: TN33 0HR TN37 7LW TN37 7FS TN32 5PF TN33 0HR To: ESA Hastings, the ridge Frequency: Monday to Thursday 0900-1500 and Friday 0900-1300 Daily School Time: 0900-1500 This opportunity has been distributed on SProc.net",
-   "published": "2026-12-18T14:58:35.000Z",
-   "deadline": "2026-12-21T10:00:00.000Z"
   },
   {
    "source": "Contracts Finder UK",
@@ -711,15 +702,6 @@
    "summary": "ENTERPRISE CHESHIRE AND WARRINGTON · Nature is key infrastructure for growth, providing not just a public good in its own right but supporting vital ecosystem services, supporting the water cycle, air quality, passive cooling, and agriculture amongst others. There are significant economic costs associated with nature degradation, including more frequent flood and drought events, and significant economic benefits that can be realised as a co-benef",
    "published": "2026-12-17T16:43:13.000Z",
    "deadline": "2027-01-14T17:00:00.000Z"
-  },
-  {
-   "source": "Contracts Finder UK",
-   "category": "مناقصات",
-   "title": "Taxi and MPV (1-8 seats) - Taxi and MPV (1-8 seats)",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/d5728d6b-f1d5-4086-a496-70de92b0ce2a",
-   "summary": "East Sussex County Council · Vehicle type: Saloon Passenger Assistant Required: No Proposed Taxi Route: From: BN7 1HG To: St Johns College MET, BN2 5PB Frequency: Monday , Wednesday, Thursday and Friday Daily School Time: Mon - 9am - 12.30 Wed - 11.30- 15.00 Thurs - 9am - 4.15pm Fri - 9am - 4.30pm This opportunity has been distributed on SProc.net",
-   "published": "2026-12-17T16:22:39.000Z",
-   "deadline": "2026-12-21T12:00:00.000Z"
   },
   {
    "source": "ProPublica",
@@ -1237,15 +1219,6 @@
   {
    "source": "Contracts Finder UK",
    "category": "مناقصات",
-   "title": "Procurement of Pumping Equipment",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/c11d0dd9-5c86-47a7-b5d7-626bdc7fb080",
-   "summary": "Chemonics International, Inc. · Partnership Fund for a Resilient Ukraine Phase 2 (PFRU-2) is a multi-year, multi-donor-funded programme managed by the UK's Foreign, Commonwealth and Development Office. As part of its project activities, PFRU-2 is seeking an organization to supply the Pumping Equipment. Please note the following important tender provisions: the deadline for submitting proposals is December 21, 2026, at 15:00 Kyiv time; all questio",
-   "published": "2026-12-15T06:02:32.000Z",
-   "deadline": "2026-12-21T15:00:00.000Z"
-  },
-  {
-   "source": "Contracts Finder UK",
-   "category": "مناقصات",
    "title": "CA18692 - Co-op Academies Trust - Cleaning tender for 4 schools",
    "url": "https://www.contractsfinder.service.gov.uk/Notice/c8e9d830-cb5f-4768-b27f-e3daa30a9561",
    "summary": "The Co-operative Academy of Manchester · Cleaning tender for Co-op Academies; Beckfield (Bradford) Princeville (Bradford) Priesthorpe (Leeds) Southfield 6th Form (Bradford) To access this competition: Registered: Login to https://suppliers.multiquote.com and view the opportunity CA18692. Not registered: Visit https://suppliers.multiquote.com then register and quote CA18692 as the reason for registration. Any queries please contact MultiQuote on 0",
@@ -1512,15 +1485,6 @@
    "summary": "YOUTH FUTURES FOUNDATION LIMITED · Youth Futures Foundation, the national What Works Centre for youth employment, is seeking an experienced partner to design and build a model of the number of young people aged 16-24 in England who are not in education, employment or training (NEET). The model will be used mainly to compare policy scenarios; its baseline is a projection based on stated assumptions. It will project the number and proportion of you",
    "published": "2026-12-10T08:28:00.000Z",
    "deadline": "2027-01-18T12:00:00.000Z"
-  },
-  {
-   "source": "Contracts Finder UK",
-   "category": "مناقصات",
-   "title": "Reprocurement - ServiceNow Licenses",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/8f269bb8-42ce-42f2-be2a-d5359e917cde",
-   "summary": "Food Standards Agency · provision of ServiceNow reseller services, comprising ServiceNow software subscription licences and associated licence management services Additional information: To express interest and participate in the tender, please register and apply via Atamis e-sourcing portal https://health-family.force.com/s/Welcome. Should Tenderers have any queries, or having problems using the portal, they should contact Helpdesk at: Phone: 08",
-   "published": "2026-12-09T19:43:06.000Z",
-   "deadline": "2026-12-21T15:00:00.000Z"
   },
   {
    "source": "Contracts Finder UK",

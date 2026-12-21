@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-21T05:33:18.392Z",
+ "updated": "2026-12-21T15:08:20.356Z",
  "sources": {
   "bls": {
    "status": "ok",
-   "ok": "2026-12-21T05:33:18.392Z",
+   "ok": "2026-12-21T15:08:20.356Z",
    "n": 3
   },
   "cftc": {
    "status": "ok",
-   "ok": "2026-12-21T05:33:18.392Z",
+   "ok": "2026-12-21T15:08:20.356Z",
    "n": 8
   },
   "fred": {
@@ -19,12 +19,12 @@
   },
   "banks": {
    "status": "ok",
-   "ok": "2026-12-21T05:33:18.392Z",
+   "ok": "2026-12-21T15:08:20.356Z",
    "n": 3
   },
   "markets": {
    "status": "ok",
-   "ok": "2026-12-21T05:33:18.392Z",
+   "ok": "2026-12-21T15:08:20.356Z",
    "n": 8,
    "error": "stooq 403: <meta charset=utf-8><title>Stooq</title><center style=font-f"
   }
@@ -43,7 +43,7 @@
    "source": "U.S. Bureau of Labor Statistics",
    "sourceUrl": "https://data.bls.gov/timeseries/LNS14000000",
    "src": "bls",
-   "fetched": "2026-12-21T05:33:18.392Z"
+   "fetched": "2026-12-21T15:08:20.356Z"
   },
   {
    "id": "us-nfp",
@@ -58,7 +58,7 @@
    "source": "U.S. Bureau of Labor Statistics",
    "sourceUrl": "https://data.bls.gov/timeseries/CES0000000001",
    "src": "bls",
-   "fetched": "2026-12-21T05:33:18.392Z"
+   "fetched": "2026-12-21T15:08:20.356Z"
   },
   {
    "id": "us-cpi",
@@ -73,7 +73,7 @@
    "source": "U.S. Bureau of Labor Statistics",
    "sourceUrl": "https://data.bls.gov/timeseries/CUUR0000SA0",
    "src": "bls",
-   "fetched": "2026-12-21T05:33:18.392Z"
+   "fetched": "2026-12-21T15:08:20.356Z"
   },
   {
    "id": "cot-spx",
@@ -92,7 +92,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-21T05:33:18.392Z"
+   "fetched": "2026-12-21T15:08:20.356Z"
   },
   {
    "id": "cot-btc",
@@ -111,7 +111,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-21T05:33:18.392Z"
+   "fetched": "2026-12-21T15:08:20.356Z"
   },
   {
    "id": "cot-eur",
@@ -130,7 +130,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-21T05:33:18.392Z"
+   "fetched": "2026-12-21T15:08:20.356Z"
   },
   {
    "id": "cot-jpy",
@@ -149,7 +149,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-21T05:33:18.392Z"
+   "fetched": "2026-12-21T15:08:20.356Z"
   },
   {
    "id": "cot-gbp",
@@ -168,7 +168,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-21T05:33:18.392Z"
+   "fetched": "2026-12-21T15:08:20.356Z"
   },
   {
    "id": "cot-oil",
@@ -187,7 +187,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-21T05:33:18.392Z"
+   "fetched": "2026-12-21T15:08:20.356Z"
   },
   {
    "id": "cot-silver",
@@ -206,7 +206,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-21T05:33:18.392Z"
+   "fetched": "2026-12-21T15:08:20.356Z"
   },
   {
    "id": "cot-gold",
@@ -225,7 +225,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-21T05:33:18.392Z"
+   "fetched": "2026-12-21T15:08:20.356Z"
   }
  ],
  "banks": [
@@ -263,13 +263,32 @@
    "name": "البنك المركزي الأوروبي",
    "en": "European Central Bank",
    "latest": {
+    "title": "Philip R. Lane: The December 2026 monetary policy decision",
+    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+    "date": "2026-12-21",
+    "text": ""
+   },
+   "prev": {
     "title": "Monetary policy decisions",
     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
     "date": "2026-12-17",
     "text": "The Governing Council today decided to raise the three key ECB interest rates by 25 basis points. The energy shock that started in March has proved more persistent over recent months. This is expected to generate stronger inflationary pressures, especially in the near term. While the impact on underlying inflation and wages has been limited so far, the full effects of the shock are still unfolding. Supported by the global AI buildout and government spending on infrastructure and defence, the economy has continued to grow, albeit at a slower pace. Today’s decision will help to contain the pass-through from higher energy prices to broader inflation, by contributing to tighter financing conditions and keeping longer-term inflation expectations well anchored. The Governing Council is committed to setting monetary policy to ensure that inflation stabilises at its 2% target in the medium term.\nThe new Eurosystem staff projections see headline inflation averaging 3.1% in 2026 and 2027, 2.3% in 2028 and 2.0% in 2029. For inflation excluding energy and food, staff expect 2.4% in 2026, 2.8% in 2027, 2.4% in 2028 and 2.3% in 2029. The inflation path has been revised up compared with the September projections, mainly reflecting persistently higher energy prices, which also gradually feed into higher core inflation. Staff project the economy to grow by 1.1% in 2026 and by 1.4% in 2027, 2028 and 2029 respectively.\nThe outlook remains highly uncertain, and today’s decision incorporates a comprehensive assessment of risks surrounding the paths of inflation and growth. The risks to the growth outlook are still to the downside, particularly in the near term. While the risks to the inflation outlook are still to the upside, they have become more balanced.\nThe Governing Council remains well positioned to navigate the current elevated uncertainty. It will follow a data-dependent and meeting-by-meeting approach to determining the appropriate monetary policy stance. In particular, the Governing Council’s interest rate decisions will be based on its assessment of the inflation outlook and the risks surrounding it, in light of the incoming economic and financial data, as well as the dynamics of underlying inflation and the strength of monetary policy transmission. The Governing Council is not pre-committing to a particular rate path.\nThe Governing Council decided to raise the three key ECB interest rates by 25 basis points. Accordingly, the interest rates on the deposit facility, the main refinancing operations and the marginal lending facility will be increased to 2.75%, 2.90% and 3.15% respectively, with effect from 23 December 2026.\nThe APP and PEPP portfolios are declining at a measured and predictable pace, as the Eurosystem no longer reinvests the principal payments from maturing securities.\nThe Governing Council stands ready to adjust all of its instruments within its mandate to ensure that inflation stabilises at its 2% target in the medium term and to preserve the smooth functioning of monetary policy transmission. Moreover, the Transmission Protection Instrument is available to counter unwarranted, disorderly market dynamics that pose a serious threat to the transmission of monetary policy across all euro area countries, thus allowing the Governing Council to more effectively deliver on its price stability mandate.\nThe President of the ECB will comment on the considerations underlying these decisions at a press conference starting at 14:45 CET today.\nDisclaimer Please note that related topic tags are currently available for selected content only.\nReproduction is permitted provided that the source is acknowledged."
    },
-   "prev": null,
-   "diff": null
+   "diff": {
+    "added": [],
+    "removed": [
+     "The Governing Council today decided to raise the three key ECB interest rates by 25 basis points.",
+     "The energy shock that started in March has proved more persistent over recent months.",
+     "This is expected to generate stronger inflationary pressures, especially in the near term.",
+     "While the impact on underlying inflation and wages has been limited so far, the full effects of the shock are still unfolding.",
+     "Supported by the global AI buildout and government spending on infrastructure and defence, the economy has continued to grow, albeit at a slower pace.",
+     "Today’s decision will help to contain the pass-through from higher energy prices to broader inflation, by contributing to tighter financing conditions and keeping longer-term inflation expectations well anchored.",
+     "The Governing Council is committed to setting monetary policy to ensure that inflation stabilises at its 2% target in the medium term.",
+     "The new Eurosystem staff projections see headline inflation averaging 3.1% in 2026 and 2027, 2.3% in 2028 and 2.0% in 2029.",
+     "For inflation excluding energy and food, staff expect 2.4% in 2026, 2.8% in 2027, 2.4% in 2028 and 2.3% in 2029.",
+     "The inflation path has been revised up compared with the September projections, mainly reflecting persistently higher energy prices, which also gradually feed into higher core inflation."
+    ]
+   }
   },
   {
    "id": "boe",
@@ -321,10 +340,10 @@
    "label": "الدهب (أونصة بالدولار)",
    "unit": "$",
    "date": "2026-12-21",
-   "close": 3680.1001,
+   "close": 3643.3,
    "prev": 3677.8999,
-   "chg": 0.06,
-   "wk": -0.26,
+   "chg": -0.94,
+   "wk": -1.25,
    "source": "Yahoo Finance",
    "sourceUrl": "https://finance.yahoo.com/quote/GC%3DF"
   },
@@ -333,10 +352,10 @@
    "label": "الفضة (أونصة)",
    "unit": "$",
    "date": "2026-12-21",
-   "close": 43.31,
+   "close": 42.28,
    "prev": 42.746,
-   "chg": 1.32,
-   "wk": 3.79,
+   "chg": -1.09,
+   "wk": 1.32,
    "source": "Yahoo Finance",
    "sourceUrl": "https://finance.yahoo.com/quote/SI%3DF"
   },
@@ -345,10 +364,10 @@
    "label": "برنت",
    "unit": "$",
    "date": "2026-12-21",
-   "close": 88.23,
+   "close": 88.6,
    "prev": 90.02,
-   "chg": -1.99,
-   "wk": 4.07,
+   "chg": -1.58,
+   "wk": 4.51,
    "source": "Yahoo Finance",
    "sourceUrl": "https://finance.yahoo.com/quote/BZ%3DF"
   },
@@ -357,10 +376,10 @@
    "label": "خام أمريكي WTI",
    "unit": "$",
    "date": "2026-12-21",
-   "close": 81.21,
+   "close": 81.64,
    "prev": 81.25,
-   "chg": -0.05,
-   "wk": 4.76,
+   "chg": 0.48,
+   "wk": 5.31,
    "source": "Yahoo Finance",
    "sourceUrl": "https://finance.yahoo.com/quote/CL%3DF"
   },
@@ -369,10 +388,10 @@
    "label": "اليورو/دولار",
    "unit": "",
    "date": "2026-12-21",
-   "close": 1.0686,
+   "close": 1.0715,
    "prev": 1.0731,
-   "chg": -0.42,
-   "wk": -0.92,
+   "chg": -0.15,
+   "wk": -0.65,
    "source": "Yahoo Finance",
    "sourceUrl": "https://finance.yahoo.com/quote/EURUSD%3DX"
   },
@@ -381,10 +400,10 @@
    "label": "الدولار/الجنيه المصري",
    "unit": "ج",
    "date": "2026-12-21",
-   "close": 54.03,
+   "close": 53.87,
    "prev": 54.1263,
-   "chg": -0.18,
-   "wk": 2.39,
+   "chg": -0.47,
+   "wk": 2.09,
    "source": "Yahoo Finance",
    "sourceUrl": "https://finance.yahoo.com/quote/EGP%3DX"
   },
@@ -392,11 +411,11 @@
    "s": "^spx",
    "label": "مؤشر S&P 500",
    "unit": "",
-   "date": "2026-12-18",
-   "close": 7301.3301,
-   "prev": 7196.6001,
-   "chg": 1.46,
-   "wk": 3.33,
+   "date": "2026-12-21",
+   "close": 7324.7798,
+   "prev": 7301.3301,
+   "chg": 0.32,
+   "wk": 4.87,
    "source": "Yahoo Finance",
    "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC"
   },
@@ -405,10 +424,10 @@
    "label": "البيتكوين",
    "unit": "$",
    "date": "2026-12-21",
-   "close": 45538.9883,
-   "prev": 47046.8398,
-   "chg": -3.21,
-   "wk": 2.95,
+   "close": 45031.6484,
+   "prev": 46406.3281,
+   "chg": -2.96,
+   "wk": 2.37,
    "source": "Yahoo Finance",
    "sourceUrl": "https://finance.yahoo.com/quote/BTC-USD"
   }
