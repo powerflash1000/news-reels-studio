@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T15:07:45.840Z",
+ "generatedAt": "2026-12-21T22:37:03.493Z",
  "health": [
   {
    "source": "ICIJ",
@@ -23,11 +23,47 @@
   },
   {
    "source": "Contracts Finder UK",
-   "count": 0,
-   "status": "error"
+   "count": 100,
+   "status": "ok"
   }
  ],
  "items": [
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "GB-Leeds: 202627 8617 - Rapid Thermal Processor",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/c89e5aaa-b54f-4216-a7a0-cb53bd43de59",
+   "summary": "University of Leeds · Supply, installation and commissioning of a Rapid Thermal Processor Additional information: The contracting authority considers that this contract may be suitable for economic operators that are small or medium enterprises (SMEs). However, any selection of tenderers will be based solely on the criteria set out for the procurement.",
+   "published": "2026-12-21T14:10:06.000Z",
+   "deadline": "2027-02-01T12:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "CA18816 - Wigan & Leigh College HR & Payroll Software",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/9395a3a9-6c94-4ff6-acb5-b027701ec127",
+   "summary": "Wigan and Leigh College · HR & Payroll Software service requirement for Wigan & Leigh College. To access this competition: Registered: Login to https://suppliers.multiquote.com and view the opportunity CA18816. Not registered: Visit https://suppliers.multiquote.com then register and quote CA18816 as the reason for registration. Any queries please contact MultiQuote on 020 3920 8054.",
+   "published": "2026-12-21T13:21:07.000Z",
+   "deadline": "2027-01-28T12:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "M2728-02 - Decent Homes Programme - Electrical Rewires",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/e18c90a0-d633-457b-87c8-ea9c905a85f4",
+   "summary": "Southend City Council · Electrical Rewires to social housing managed by South Essex Homes on behalf of Southend City Council Additional information: ALL DOCUMENTS ARE FREELY AVAILABLEON https://procontract.due-north.com/",
+   "published": "2026-12-21T11:56:46.000Z",
+   "deadline": "2027-02-05T12:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "CA18811 - Milton Keynes College Engineering Equipment Supply and Installation",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/4977356e-5e46-4d53-9918-63c8016efa8f",
+   "summary": "Milton Keynes College · To procure, supply, deliver and install OFS Funded engineering equipment to the ITC Building at Chaffron Way Campus Milton Keynes College MK65LP. Note: The tender pack has been drafted by Panda CES Ltd and the procurement process is being administered by the CPC. To access this competition: Registered: Login to https://suppliers.multiquote.com and view the opportunity CA18811. Not registered: Visit https://suppliers.multiq",
+   "published": "2026-12-21T11:51:07.000Z",
+   "deadline": "2027-01-28T12:00:00.000Z"
+  },
   {
    "source": "ProPublica",
    "category": "تحقيقات",
@@ -38,6 +74,15 @@
    "deadline": null
   },
   {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "CA18866 - TECs Tender specification for employer-led intelligence and response service",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/ab874e3d-8108-4d21-b8ab-27e14840fbdc",
+   "summary": "BMet College · The three Regional Technical Excellence Colleges (TECs) are seeking to commission an employer-led intelligence and response service to strengthen the employer business to business service of the TEC's through Skills West Midlands and Warwickshire. The purpose of the service is to strengthen the link between employer demand, local skills planning and skills delivery. The successful tenderer will act as an employer-facing delivery an",
+   "published": "2026-12-21T10:00:28.000Z",
+   "deadline": "2027-01-08T12:00:00.000Z"
+  },
+  {
    "source": "ProPublica",
    "category": "تحقيقات",
    "title": "How a Politically Connected Alaska Company Shaped a Law Boosting Telecom Subsidies by 65%",
@@ -45,6 +90,42 @@
    "summary": "The post How a Politically Connected Alaska Company Shaped a Law Boosting Telecom Subsidies by 65% appeared first on ProPublica .",
    "published": "2026-12-21T10:00:00.000Z",
    "deadline": null
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "Emptying of Town Council owned litter and dog waste bins",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/ac1e4cbb-5f61-4673-901c-f339ae3b69ce",
+   "summary": "Seaford Town Council · Seaford has a population of around 27,000 and a further 67,000 people reside within the Lewes District. Seaford is well known for its position on the South Downs with tranquil coastal paths and views. Seaford is a favoured alternative for visitors seeking an uncomplicated seaside and coastal countryside destination. Seaford Town Council (the Council/'STC') is responsible for the provision and management of public litter and",
+   "published": "2026-12-21T09:51:33.000Z",
+   "deadline": "2027-01-17T23:59:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "1114EVEBS - Audio and Visual Equipment for City Hall and Wider Estate",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/0d298e2d-caf3-4860-84b1-6070a4e49fa1",
+   "summary": "Leicester City Council · Leicester City Council is seeking to appoint supplier(s) for the provision of audio-visual (AV) equipment across meeting and conference facilities within City Hall and the Council's wider operational estate. The procurement has been structured into two separate lots, with Lot 1 covering specified rooms within City Hall and Lot 2 covering requirements across the wider operational estate. The maximum potential contract dura",
+   "published": "2026-12-21T09:48:42.000Z",
+   "deadline": "2027-01-27T12:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "Nature Towns and Cities Study on the Economic Value of Nature-Based Prevention",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/89aed98e-bc69-402d-8220-2a0c402e24bf",
+   "summary": "THE NATIONAL TRUST FOR PLACES OF HISTORIC INTEREST OR NATURAL BEAUTY · Nature Towns and Cities is a growing coalition united by a shared mission to create greener, healthier and thriving towns and cities, where everyone has access to nature close to home. Together with The Crown Estate, we are commissioning a study to explore the economic value of investing in urban nature-based interventions, and how these could help prevent future costs, genera",
+   "published": "2026-12-21T08:38:05.000Z",
+   "deadline": "2027-01-15T18:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "Procurement of High-mobility 4x4 pickup-type vehicles with hardtop canopy, towbar, and winch",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/a78f7c46-0301-452e-b67c-989dfbfc5264",
+   "summary": "Chemonics International, Inc. · Chemonics Group UK Limited which is implementing the Partnership Fund for a Resilient Ukraine Phase 2 (PFRU-2) Project as part of international technical assistance (hereinafter referred to as Chemonics) invites you to submit a Tender for Procurement of High-mobility 4x4 pickup-type vehicles with hardtop canopy, towbar, and winch.",
+   "published": "2026-12-21T03:11:54.000Z",
+   "deadline": "2027-01-08T14:00:00.000Z"
   },
   {
    "source": "Federal Register",
@@ -292,15 +373,6 @@
   {
    "source": "Contracts Finder UK",
    "category": "مناقصات",
-   "title": "Emptying of Town Council owned litter and dog waste bins",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/ac1e4cbb-5f61-4673-901c-f339ae3b69ce",
-   "summary": "Seaford Town Council · Seaford has a population of around 27,000 and a further 67,000 people reside within the Lewes District. Seaford is well known for its position on the South Downs with tranquil coastal paths and views. Seaford is a favoured alternative for visitors seeking an uncomplicated seaside and coastal countryside destination. Seaford Town Council (the Council/'STC') is responsible for the provision and management of public litter and",
-   "published": "2026-12-18T15:21:31.000Z",
-   "deadline": "2027-01-17T23:59:00.000Z"
-  },
-  {
-   "source": "Contracts Finder UK",
-   "category": "مناقصات",
    "title": "Taxi and MPV (1-8 seats) Passenger Assistant - Taxi and MPV (1-8 seats) Passenger Assistant",
    "url": "https://www.contractsfinder.service.gov.uk/Notice/e5f20b6c-a7dd-476a-b424-607afb9503fb",
    "summary": "East Sussex County Council · Vehicle type: WAV Vehicle required Passenger Assistant Required: Yes, Epilepsy trained PA Proposed Taxi Route: From: BN27 1LY To: Summerdown School, The Southfield Centre, BN22 9PZ Frequency: Monday, Tuesday, Thursday and Friday Daily School Time: 09:00 - 15:00 Comments for Operator: Travels in wheelchair. WAV required. Epilepsy trained PA. This opportunity has been distributed on SProc.net",
@@ -400,9 +472,9 @@
   {
    "source": "ProPublica",
    "category": "تحقيقات",
-   "title": "“Why Won’t Anyone Do Anything?”: For These Women in Federal Prison, Rape Came With Their Sentence",
+   "title": "“Why Won’t Anyone Do Anything?”: For Some Women in Federal Prison, Rape Came With Their Sentence",
    "url": "https://www.propublica.org/article/womens-federal-prison-sexual-abuse-profiles",
-   "summary": "The post “Why Won’t Anyone Do Anything?”: For These Women in Federal Prison, Rape Came With Their Sentence appeared first on ProPublica .",
+   "summary": "The post “Why Won’t Anyone Do Anything?”: For Some Women in Federal Prison, Rape Came With Their Sentence appeared first on ProPublica .",
    "published": "2026-12-18T10:00:00.000Z",
    "deadline": null
   },
@@ -1539,15 +1611,6 @@
    "summary": "The National Nuclear Security Administration (NNSA) has released 148 pages of records to The Black Vault detailing its response to the July 2025 exploitation of Microsoft SharePoint vulnerabilities, an incident that affected the U.S. Department of Energy (DOE), including the agency responsible for overseeing the nation’s nuclear weapons stockpile. The records, received on December 7, [...] The post NNSA Releases 148 Pages on SharePoint Breach, Wi",
    "published": "2026-12-08T13:19:37.000Z",
    "deadline": null
-  },
-  {
-   "source": "Contracts Finder UK",
-   "category": "مناقصات",
-   "title": "Manchester International Airport Phase 2 - Precast Concrete Riser Units",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/adc17140-5ca7-4d45-99e3-0cfc563422cb",
-   "summary": "Kier Transportation - CP7 NWC · The planned introduction of longer train services to the Airport in response to future demand growth will mean that double stacking arrangements of trains as currently used will no longer be viable. Through the project's Delivery Steering Group, Northern and TransPennine Express have carried out analysis which has identified that additional platform capacity is needed at the airport in order to realise the full ben",
-   "published": "2026-12-08T08:40:02.000Z",
-   "deadline": "2026-12-21T17:00:00.000Z"
   },
   {
    "source": "Contracts Finder UK",
