@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T19:16:42.661Z",
+ "generatedAt": "2026-12-22T23:51:42.336Z",
  "health": [
   {
    "source": "ICIJ",
@@ -28,6 +28,15 @@
   }
  ],
  "items": [
+  {
+   "source": "ProPublica",
+   "category": "تحقيقات",
+   "title": "We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons",
+   "url": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial",
+   "summary": "The post We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons appeared first on ProPublica .",
+   "published": "2026-12-22T21:55:00.000Z",
+   "deadline": null
+  },
   {
    "source": "ProPublica",
    "category": "تحقيقات",
