@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T13:42:20.917Z",
+ "generatedAt": "2026-12-23T19:57:10.749Z",
  "health": [
   {
    "source": "ICIJ",
@@ -29,6 +29,24 @@
  ],
  "items": [
   {
+   "source": "ProPublica",
+   "category": "تحقيقات",
+   "title": "California Bill Would Require Greater Scrutiny of Theme Park Rides After Serious Injury",
+   "url": "https://www.propublica.org/article/california-bill-theme-park-injuries-six-flags-x2",
+   "summary": "The post California Bill Would Require Greater Scrutiny of Theme Park Rides After Serious Injury appeared first on ProPublica .",
+   "published": "2026-12-23T17:30:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "ICIJ",
+   "category": "تحقيقات",
+   "title": "‘Invariably about money’: A Q&#038;A with ICIJ’s Jacob Silverman on Gilded Rage",
+   "url": "https://www.icij.org/news/2026/12/invariably-about-money-a-qa-with-icijs-jacob-silverman-on-gilded-rage/",
+   "summary": "ICIJ’s newest reporter talks about his book charting the rise of the “tech right” and what it can teach us about U.S. politics going into 2027.",
+   "published": "2026-12-23T14:05:11.000Z",
+   "deadline": null
+  },
+  {
    "source": "Contracts Finder UK",
    "category": "مناقصات",
    "title": "P87- Project Fusion: Assessment Platforms",
@@ -36,6 +54,15 @@
    "summary": "NCFE · NCFE is a leading educational charity and awarding organisation, providing vocational and technical qualifications and assessment services across the UK. We are undertaking Project Fusion, a major business and technology transformation programme to support the delivery of our future awarding and assessment services, particularly in response to ongoing qualification reform. As part of this programme, we are seeking potential suppliers of sp",
    "published": "2026-12-23T11:24:58.000Z",
    "deadline": "2027-01-08T12:00:00.000Z"
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "Procurement of Office furniture",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/16f21f14-03c4-4704-8315-1b87ca44d69d",
+   "summary": "Chemonics International, Inc. · Partnership Fund for a Resilient Ukraine Phase 2 (PFRU-2) is a multi-year, multi-donor-funded programme managed by the UK's Foreign, Commonwealth and Development Office. As part of its project activities, PFRU-2 is seeking an organization to supply the Office furniture. Please note the following important tender provisions: the deadline for submitting proposals is December 30, 2026, at 15:00 Kyiv time; all question",
+   "published": "2026-12-23T11:04:20.000Z",
+   "deadline": "2026-12-30T15:00:00.000Z"
   },
   {
    "source": "ProPublica",
@@ -54,6 +81,231 @@
    "summary": "Chemonics International, Inc. · Partnership Fund for a Resilient Ukraine Phase 2 (PFRU-2) is a multi-year, multi-donor-funded programme managed by the UK's Foreign, Commonwealth and Development Office. As part of its project activities, PFRU-2 is seeking an organization to supply the Inflatable Pneumatic Frame Tent Sets with Additional Equipment. Please note the following important tender provisions: • the deadline for submitting proposals is Dec",
    "published": "2026-12-23T08:13:40.000Z",
    "deadline": "2027-01-08T15:00:00.000Z"
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Presidential Declaration of a Major Disaster for Public Assistance Only for the State of Alabama",
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26236/presidential-declaration-of-a-major-disaster-for-public-assistance-only-for-the-state-of-alabama",
+   "summary": "This is notice of the Presidential declaration of a major disaster for Public Assistance Only for the state of ALABAMA (FEMA- 4963-DR), dated December 1, 2026. Incident: Hurricane Isaias.",
+   "published": "2026-12-23T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Airworthiness Directives; ATR-GIE Avions de Transport Régional Airplanes",
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26231/airworthiness-directives-atr-gie-avions-de-transport-rgional-airplanes",
+   "summary": "The FAA is adopting a new airworthiness directive (AD) for all ATR--GIE Avions de Transport R[eacute]gional Model ATR42 and ATR72 airplanes. This AD was prompted by reports of uncommanded nose landing gear (NLG) retraction. This AD requires a leakage test of certain landing gear selector valves (LGSVs) and replacement, as applicable, and limits the installation of affected parts under certain conditions. The FAA is issuing this AD to address the ",
+   "published": "2026-12-23T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Airworthiness Directives; Bombardier, Inc. Airplanes",
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26230/airworthiness-directives-bombardier-inc-airplanes",
+   "summary": "The FAA is adopting a new airworthiness directive (AD) for certain Bombardier, Inc., Model BD-700-2A12 airplanes. This AD was prompted by reports of fuel leakage near rib 6 during production pressure testing. An investigation found oversized holes in a certain outboard shear-tie. This AD requires an inspection of the fasteners and fastener holes at rib 6 for discrepancies and applicable on-condition actions. The FAA is issuing this AD to address ",
+   "published": "2026-12-23T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Sunshine Act Meetings",
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26228/sunshine-act-meetings",
+   "summary": "",
+   "published": "2026-12-23T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Reconsideration of Reclassification of Areas in Illinois, Indiana, Michigan, and Wisconsin to Serious for the 2015 Ozone National Ambient Air Quality Standards",
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26227/reconsideration-of-reclassification-of-areas-in-illinois-indiana-michigan-and-wisconsin-to-serious",
+   "summary": "The U.S. Environmental Protection Agency (EPA) is seeking comment on a determination that the Allegan County, Michigan (MI); Berrien County, MI; Chicago, Illinois-Indiana-Wisconsin (IL-IN-WI); Milwaukee, WI; Muskegon County, MI; Sheboygan County, WI; and the Illinois portion of the St. Louis, Missouri (MO)-IL areas did not attain the 2015 ozone National Ambient Air Quality Standards (NAAQS) by the applicable attainment date. The effect of not att",
+   "published": "2026-12-23T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Medical Devices; General and Plastic Surgery Devices; Classification of the Anal Fistula Closure Device",
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26226/medical-devices-general-and-plastic-surgery-devices-classification-of-the-anal-fistula-closure",
+   "summary": "The Food and Drug Administration (FDA) is classifying the anal fistula closure device into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the anal fistula closure device. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of the safety and effe",
+   "published": "2026-12-23T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "60-Day Notice of Proposed Information Collection: Community Compass Technical Assistance Needs Assessment Tool",
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26225/60-day-notice-of-proposed-information-collection-community-compass-technical-assistance-needs",
+   "summary": "HUD is seeking approval from the Office of Management and Budget (OMB) for the information collection described below. In accordance with the Paperwork Reduction Act, HUD is requesting comments from all interested parties on the proposed collection of information. The purpose of this notice is to allow for 60 days of public comment.",
+   "published": "2026-12-23T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Submission for Office of Management and Budget Review; Annual Model Plan by the Low Income Home Energy Assistance Program",
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26224/submission-for-office-of-management-and-budget-review-annual-model-plan-by-the-low-income-home",
+   "summary": "The Office of Community Services (OCS), Administration for Children and Families (ACF), Department of Health and Human Services, is requesting approval from the Office of Management and Budget (OMB) for revisions to the Low Income Home Energy Assistance Program (LIHEAP) Model Plan Application (OMB #: 0970-0075, expiration February 28, 2027). This notice outlines proposed revisions to the Model Plan Application for Federal Fiscal Year 2028.",
+   "published": "2026-12-23T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Air Plan Approval; Pennsylvania; Revisions to Allegheny County Article XXI Permitting Fees",
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26223/air-plan-approval-pennsylvania-revisions-to-allegheny-county-article-xxi-permitting-fees",
+   "summary": "The Environmental Protection Agency (EPA) is proposing to approve revisions to the Allegheny County portion of the Pennsylvania state implementation plan (SIP) for the attainment and maintenance of the national ambient air quality standards (NAAQS). This proposed revision amends multiple sections of Allegheny County Health Department (ACHD), Article XXI, Air Pollution Control Rules and Regulations, as they relate to fees for permit applications, ",
+   "published": "2026-12-23T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to the Venture Global CP2 LNG Expansion Project on Monkey Island in Cameron Parish, Louisiana",
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26222/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to-the",
+   "summary": "Pursuant to the Marine Mammal Protection Act (MMPA), NMFS has received a request from Venture Global CP2 LNG, LLC (CP2 LNG) for authorization to take marine mammals incidental to in-water pile driving associated with the CP2 liquefied natural gas (LNG) Expansion Project on Monkey Island in Cameron Parish, Louisiana (LA). NMFS is requesting comments on its proposal to issue the requested incidental harassment authorization (IHA) and a possible one",
+   "published": "2026-12-23T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Air Quality State Implementation Plan Approval; Arizona; Infrastructure Requirements for the 2010 Sulfur Dioxide National Ambient Air Quality Standard",
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26221/air-quality-state-implementation-plan-approval-arizona-infrastructure-requirements-for-the-2010",
+   "summary": "Pursuant to the Federal Clean Air Act (CAA or the Act), the U.S. Environmental Protection Agency (EPA or \"the Agency\") is proposing to approve the portion of the State Implementation Plan (SIP) submittal from the State of Arizona demonstrating that the State satisfies the interstate transport requirements of CAA section 110(a)(2)(D)(i)(I), also known as the \"good neighbor\" provision, for the 2010 1-hour sulfur dioxide (SO 2 ) primary National Amb",
+   "published": "2026-12-23T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Reef Fish Fishery of the Gulf of America; Amendment 58B",
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26220/reef-fish-fishery-of-the-gulf-of-america-amendment-58b",
+   "summary": "NMFS issues regulations to implement management measures described in Amendment 58B to the Fishery Management Plan for the Reef Fish Resources of the Gulf (FMP). For the deep-water grouper (DWG) complex, this final rule revises the catch limits, sets a recreational annual catch limit (ACL), and revises the recreational accountability measure (AM). Amendment 58B also revises the status determination criteria and sector allocations for the DWG comp",
+   "published": "2026-12-23T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "HHS Enforcement Discretion Policy Regarding 503A Compounding by Pharmacies Using Certain Peptide Bulk Drug Substances; Availability",
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26219/hhs-enforcement-discretion-policy-regarding-503a-compounding-by-pharmacies-using-certain-peptide",
+   "summary": "The Department of Health and Human Services (HHS or we) is announcing the availability of a final enforcement discretion policy entitled \"HHS Enforcement Discretion Policy Regarding 503A Compounding by Pharmacies Using Certain Peptide Bulk Drug Substances.\"",
+   "published": "2026-12-23T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Designation of Areas for Air Quality Planning Purposes; California; Sacramento Metro Ozone Nonattainment Area; Reclassification to Severe",
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26218/designation-of-areas-for-air-quality-planning-purposes-california-sacramento-metro-ozone",
+   "summary": "Under the Clean Air Act (CAA or \"Act\"), the U.S. Environmental Protection Agency (EPA or \"Agency\") is proposing to approve a request from the State of California to reclassify the Sacramento Metro, California ozone nonattainment area from \"Serious\" to \"Severe\" for the 2015 ozone national ambient air quality standards (NAAQS or \"standards\"). We are also proposing to reclassify, in the same manner as State land, reservations and other area of India",
+   "published": "2026-12-23T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Pacific Ocean Perch in the Bering Sea Subarea of the Bering Sea and Aleutian Islands Management Area",
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26217/fisheries-of-the-exclusive-economic-zone-off-alaska-pacific-ocean-perch-in-the-bering-sea-subarea-of",
+   "summary": "NMFS is prohibiting directed fishing for Pacific ocean perch in the Bering Sea subarea of the Bering Sea and Aleutian Islands management area (BSAI). This action is necessary to prevent exceeding the 2026 Pacific ocean perch total allowable catch (TAC) in the Bering Sea subarea of the BSAI.",
+   "published": "2026-12-23T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Massachusetts Bay Transportation Authority's Request To Amend Its Positive Train Control Safety Plan and Positive Train Control System",
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26216/massachusetts-bay-transportation-authoritys-request-to-amend-its-positive-train-control-safety-plan",
+   "summary": "This document provides the public with notice that, on November 11, 2026, and supplemented on December 14, 2026, the Massachusetts Bay Transportation Authority (MBTA) submitted a request for amendment (RFA) to its FRA-approved Positive Train Control Safety Plan (PTCSP). As this RFA involves a request for FRA's approval of proposed material modifications to an FRA-certified positive train control (PTC) system, FRA is publishing this notice and inv",
+   "published": "2026-12-23T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Approval and Promulgation of State Air Quality Plans for Designated Facilities and Pollutants; Albuquerque-Bernalillo County, New Mexico; Control of Emissions From Existing Other Solid Waste Incineration Units",
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26215/approval-and-promulgation-of-state-air-quality-plans-for-designated-facilities-and-pollutants",
+   "summary": "Pursuant to the Federal Clean Air Act (CAA or the Act), the Environmental Protection Agency (EPA) is notifying the public that we have received a CAA section 111(d)/129 negative declaration from Albuquerque-Bernalillo County in New Mexico for existing incinerators subject to the Other Solid Waste Incineration units (OSWI) Emission Guidelines (EG). This negative declaration certifies that existing incinerators subject to the OSWI EG and the requir",
+   "published": "2026-12-23T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Combined Notice of Filings #1",
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26214/combined-notice-of-filings-1",
+   "summary": "",
+   "published": "2026-12-23T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Tennessee Gas Pipeline Company, L.L.C.; Notice of Availability of the Environmental Assessment for the Proposed South Texas Enhancement Project",
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26213/tennessee-gas-pipeline-company-llc-notice-of-availability-of-the-environmental-assessment-for-the",
+   "summary": "",
+   "published": "2026-12-23T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Freeport LNG Development, L.P.; FLNG Liquefaction, LLC; FLNG Liquefaction 2, LLC; FLNG Liquefaction 3, LLC; FLNG Liquefaction 4, LLC; Notice of Scoping Period Requesting Comments on Environmental Issues for the Proposed PTF Flaring Reduction Project",
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26212/freeport-lng-development-lp-flng-liquefaction-llc-flng-liquefaction-2-llc-flng-liquefaction-3-llc",
+   "summary": "",
+   "published": "2026-12-23T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "WBI Energy Transmission, Inc.",
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26211/wbi-energy-transmission-inc",
+   "summary": "",
+   "published": "2026-12-23T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Viking Gas Transmission Company; Notice of Request Under Blanket Authorization and Establishing Intervention and Protest Deadline",
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26210/viking-gas-transmission-company-notice-of-request-under-blanket-authorization-and-establishing",
+   "summary": "",
+   "published": "2026-12-23T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Notice of Availability of the Environmental Assessment for the Proposed Revisions to the Blanket Certificate Program for Interstate Natural Gas Pipelines",
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26209/notice-of-availability-of-the-environmental-assessment-for-the-proposed-revisions-to-the-blanket",
+   "summary": "",
+   "published": "2026-12-23T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Application of the Personal Responsibility and Work Opportunity Reconciliation Act of 1996 to the Refunded Portion of Certain Federal Refundable Tax Credits",
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26208/application-of-the-personal-responsibility-and-work-opportunity-reconciliation-act-of-1996-to-the",
+   "summary": "This document contains final regulations providing that the refunded portion of certain refundable Federal income tax credits available to individuals is a \"Federal public benefit\" under the Personal Responsibility and Work Opportunity Reconciliation Act of 1996 (PRWORA). As a result, aliens who are not \"qualified aliens\" under PRWORA are ineligible to receive the refunded portion of these refundable credits. These regulations generally affect al",
+   "published": "2026-12-23T00:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Federal Register",
+   "category": "وثائق",
+   "title": "Circular Welded Non-Alloy Steel Pipe From the Republic of Korea: Preliminary Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2024-2025",
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26207/circular-welded-non-alloy-steel-pipe-from-the-republic-of-korea-preliminary-results-and-rescission",
+   "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that Hyundai Steel Pipe Co., Ltd. (HSP) and Husteel Co., Ltd. (Husteel) made sales of subject merchandise at less than normal value (NV) during the period of review (POR), November 1, 2024, through October 31, 2025. In addition, we are rescinding the review with respect to 13 companies. Interested parties are invited to comment on these preliminary results of review.",
+   "published": "2026-12-23T00:00:00.000Z",
+   "deadline": null
   },
   {
    "source": "ProPublica",
@@ -1489,15 +1741,6 @@
   {
    "source": "Contracts Finder UK",
    "category": "مناقصات",
-   "title": "Procurement of Office furniture",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/16f21f14-03c4-4704-8315-1b87ca44d69d",
-   "summary": "Chemonics International, Inc. · Partnership Fund for a Resilient Ukraine Phase 2 (PFRU-2) is a multi-year, multi-donor-funded programme managed by the UK's Foreign, Commonwealth and Development Office. As part of its project activities, PFRU-2 is seeking an organization to supply the Office furniture. Please note the following important tender provisions: the deadline for submitting proposals is December 30, 2026, at 15:00 Kyiv time; all question",
-   "published": "2026-12-16T05:13:35.000Z",
-   "deadline": "2026-12-30T15:00:00.000Z"
-  },
-  {
-   "source": "Contracts Finder UK",
-   "category": "مناقصات",
    "title": "Muswell Hill Playing Fields - Urgent initial security works and long term robust installations",
    "url": "https://www.contractsfinder.service.gov.uk/Notice/8a5a1742-c14e-404d-bdff-6638e8462719",
    "summary": "London Borough of Haringey · The council is inviting suitably experienced and qualified Contractors/Suppliers to tender for the provision of a more robust security solution at the Coppetts Road entrance to Muswell Hill Playing Fields, in accordance with the ITT documents. Additional information: https://londonconstructionprogramme.co.uk/services/dynamic-purchasing-systems/",
@@ -1881,15 +2124,6 @@
    "summary": "YOUTH FUTURES FOUNDATION LIMITED · Youth Futures Foundation, the national What Works Centre for youth employment, is seeking an experienced partner to design and build a model of the number of young people aged 16-24 in England who are not in education, employment or training (NEET). The model will be used mainly to compare policy scenarios; its baseline is a projection based on stated assumptions. It will project the number and proportion of you",
    "published": "2026-12-10T08:28:00.000Z",
    "deadline": "2027-01-18T12:00:00.000Z"
-  },
-  {
-   "source": "Contracts Finder UK",
-   "category": "مناقصات",
-   "title": "Survey Data Processing",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/1e88c012-cb34-4bad-8f1c-bb3b49c4d10b",
-   "summary": "Ferrovial BAM Rail Systems · FBRS JV is seeking a survey data processing software solution to support the establishment and management of Survey Control Networks (SCN), processing of survey data, and production of Topographic and Engineering Survey Baseline (TESB) and as-built deliverables. The software should support the import, management, analysis, and processing of HS2-provided drawings and survey datasets, enabling the efficient production o",
-   "published": "2026-12-09T15:40:02.000Z",
-   "deadline": "2026-12-23T17:00:00.000Z"
   },
   {
    "source": "Contracts Finder UK",
