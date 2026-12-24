@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T07:24:21.262Z",
+ "generatedAt": "2026-12-24T15:41:09.780Z",
  "health": [
   {
    "source": "ICIJ",
@@ -28,6 +28,24 @@
   }
  ],
  "items": [
+  {
+   "source": "ProPublica",
+   "category": "تحقيقات",
+   "title": "The Most Read ProPublica Stories of 2026",
+   "url": "https://www.propublica.org/article/propublica-most-read-stories-2026",
+   "summary": "The post The Most Read ProPublica Stories of 2026 appeared first on ProPublica .",
+   "published": "2026-12-24T10:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "Contracts Finder UK",
+   "category": "مناقصات",
+   "title": "Procurement of Inflatable Pneumatic Frame Tent Sets with Additional Equipment",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/b5d6201c-09b0-47ae-bf21-c2e04423e879",
+   "summary": "Chemonics International, Inc. · Partnership Fund for a Resilient Ukraine Phase 2 (PFRU-2) is a multi-year, multi-donor-funded programme managed by the UK's Foreign, Commonwealth and Development Office. As part of its project activities, PFRU-2 is seeking an organization to supply the Inflatable Pneumatic Frame Tent Sets with Additional Equipment. Please note the following important tender provisions: • the deadline for submitting proposals is Dec",
+   "published": "2026-12-24T03:29:07.000Z",
+   "deadline": "2027-01-08T15:00:00.000Z"
+  },
   {
    "source": "ProPublica",
    "category": "تحقيقات",
@@ -72,15 +90,6 @@
    "summary": "The post One Year Later, the Devastation Dealt by ICE’s Operation Metro Surge Remains “Incalculable” appeared first on ProPublica .",
    "published": "2026-12-23T10:00:00.000Z",
    "deadline": null
-  },
-  {
-   "source": "Contracts Finder UK",
-   "category": "مناقصات",
-   "title": "Procurement of Inflatable Pneumatic Frame Tent Sets with Additional Equipment",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/b5d6201c-09b0-47ae-bf21-c2e04423e879",
-   "summary": "Chemonics International, Inc. · Partnership Fund for a Resilient Ukraine Phase 2 (PFRU-2) is a multi-year, multi-donor-funded programme managed by the UK's Foreign, Commonwealth and Development Office. As part of its project activities, PFRU-2 is seeking an organization to supply the Inflatable Pneumatic Frame Tent Sets with Additional Equipment. Please note the following important tender provisions: • the deadline for submitting proposals is Dec",
-   "published": "2026-12-23T08:13:40.000Z",
-   "deadline": "2027-01-08T15:00:00.000Z"
   },
   {
    "source": "Federal Register",
@@ -2124,15 +2133,6 @@
    "summary": "UNITE PROCUREMENT UK LIMITED · Unite Procurement UK Limited (part of Unite Holding SE), on behalf of the Ministry of Defence, is seeking suppliers to join the Unite Procurement Platform to support the Specialised Military Containers The procurement covers; • Supply of specialised military containers, including standard and bespoke configurations for the storage, transport and deployment of equipment and materiel. • Modification and fit-out servic",
    "published": "2026-12-09T15:13:26.000Z",
    "deadline": "2027-01-11T16:00:00.000Z"
-  },
-  {
-   "source": "Contracts Finder UK",
-   "category": "مناقصات",
-   "title": "Procurement of flatbed Trucks with Loader Cranes (10 t)",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/17a3e080-d69c-47ca-84e9-79195ab044c6",
-   "summary": "Chemonics International, Inc. · Chemonics Group UK Limited which is implementing the Partnership Fund for a Resilient Ukraine Phase 2 (PFRU-2) Project as part of international technical assistance (hereinafter referred to as Chemonics) invites you to submit a Tender for Procurement of Flatbed Trucks with Loader Cranes (10 t)",
-   "published": "2026-12-09T06:46:08.000Z",
-   "deadline": "2026-12-24T15:00:00.000Z"
   },
   {
    "source": "Contracts Finder UK",
