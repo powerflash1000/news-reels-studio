@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T15:41:44.859Z",
+ "updated": "2026-12-24T21:17:50.320Z",
  "sources": {
   "bls": {
    "status": "ok",
@@ -19,12 +19,12 @@
   },
   "banks": {
    "status": "ok",
-   "ok": "2026-12-24T15:41:44.859Z",
+   "ok": "2026-12-24T21:17:50.320Z",
    "n": 3
   },
   "markets": {
    "status": "ok",
-   "ok": "2026-12-24T15:41:44.859Z",
+   "ok": "2026-12-24T21:17:50.320Z",
    "n": 8,
    "error": "stooq 403: <meta charset=utf-8><title>Stooq</title><center style=font-f"
   }
@@ -340,10 +340,10 @@
    "label": "الدهب (أونصة بالدولار)",
    "unit": "$",
    "date": "2026-12-24",
-   "close": 3655.7,
+   "close": 3646.7,
    "prev": 3618.6001,
-   "chg": 1.03,
-   "wk": -2.11,
+   "chg": 0.78,
+   "wk": -2.35,
    "source": "Yahoo Finance",
    "sourceUrl": "https://finance.yahoo.com/quote/GC%3DF"
   },
@@ -352,10 +352,10 @@
    "label": "الفضة (أونصة)",
    "unit": "$",
    "date": "2026-12-24",
-   "close": 42.845,
+   "close": 42.753,
    "prev": 41.461,
-   "chg": 3.34,
-   "wk": -1.1,
+   "chg": 3.12,
+   "wk": -1.31,
    "source": "Yahoo Finance",
    "sourceUrl": "https://finance.yahoo.com/quote/SI%3DF"
   },
@@ -364,10 +364,10 @@
    "label": "برنت",
    "unit": "$",
    "date": "2026-12-24",
-   "close": 87.96,
+   "close": 88.22,
    "prev": 90.65,
-   "chg": -2.97,
-   "wk": -1.9,
+   "chg": -2.68,
+   "wk": -1.61,
    "source": "Yahoo Finance",
    "sourceUrl": "https://finance.yahoo.com/quote/BZ%3DF"
   },
@@ -376,10 +376,10 @@
    "label": "خام أمريكي WTI",
    "unit": "$",
    "date": "2026-12-24",
-   "close": 80.77,
+   "close": 80.93,
    "prev": 81.29,
-   "chg": -0.64,
-   "wk": -0.91,
+   "chg": -0.44,
+   "wk": -0.71,
    "source": "Yahoo Finance",
    "sourceUrl": "https://finance.yahoo.com/quote/CL%3DF"
   },
@@ -388,10 +388,10 @@
    "label": "اليورو/دولار",
    "unit": "",
    "date": "2026-12-24",
-   "close": 1.0712,
+   "close": 1.0707,
    "prev": 1.0703,
-   "chg": 0.09,
-   "wk": 0.38,
+   "chg": 0.03,
+   "wk": 0.33,
    "source": "Yahoo Finance",
    "sourceUrl": "https://finance.yahoo.com/quote/EURUSD%3DX"
   },
@@ -412,10 +412,10 @@
    "label": "مؤشر S&P 500",
    "unit": "",
    "date": "2026-12-24",
-   "close": 7429.75,
+   "close": 7430.9302,
    "prev": 7378.4399,
-   "chg": 0.7,
-   "wk": 3.24,
+   "chg": 0.71,
+   "wk": 3.26,
    "source": "Yahoo Finance",
    "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC"
   },
@@ -424,10 +424,10 @@
    "label": "البيتكوين",
    "unit": "$",
    "date": "2026-12-24",
-   "close": 49366.5,
+   "close": 48446.7109,
    "prev": 46998.7852,
-   "chg": 5.04,
-   "wk": 4.93,
+   "chg": 3.08,
+   "wk": 2.98,
    "source": "Yahoo Finance",
    "sourceUrl": "https://finance.yahoo.com/quote/BTC-USD"
   }
