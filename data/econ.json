@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-25T08:58:33.173Z",
+ "updated": "2026-12-25T16:33:26.675Z",
  "sources": {
   "bls": {
    "status": "ok",
-   "ok": "2026-12-25T08:58:33.173Z",
+   "ok": "2026-12-25T16:33:26.675Z",
    "n": 3
   },
   "cftc": {
    "status": "ok",
-   "ok": "2026-12-25T08:58:33.173Z",
+   "ok": "2026-12-25T16:33:26.675Z",
    "n": 8
   },
   "fred": {
@@ -19,12 +19,12 @@
   },
   "banks": {
    "status": "ok",
-   "ok": "2026-12-25T08:58:33.173Z",
+   "ok": "2026-12-25T16:33:26.675Z",
    "n": 3
   },
   "markets": {
    "status": "ok",
-   "ok": "2026-12-25T08:58:33.173Z",
+   "ok": "2026-12-25T16:33:26.675Z",
    "n": 8,
    "error": "stooq 403: <meta charset=utf-8><title>Stooq</title><center style=font-f"
   }
@@ -43,7 +43,7 @@
    "source": "U.S. Bureau of Labor Statistics",
    "sourceUrl": "https://data.bls.gov/timeseries/LNS14000000",
    "src": "bls",
-   "fetched": "2026-12-25T08:58:33.173Z"
+   "fetched": "2026-12-25T16:33:26.675Z"
   },
   {
    "id": "us-nfp",
@@ -58,7 +58,7 @@
    "source": "U.S. Bureau of Labor Statistics",
    "sourceUrl": "https://data.bls.gov/timeseries/CES0000000001",
    "src": "bls",
-   "fetched": "2026-12-25T08:58:33.173Z"
+   "fetched": "2026-12-25T16:33:26.675Z"
   },
   {
    "id": "us-cpi",
@@ -73,7 +73,7 @@
    "source": "U.S. Bureau of Labor Statistics",
    "sourceUrl": "https://data.bls.gov/timeseries/CUUR0000SA0",
    "src": "bls",
-   "fetched": "2026-12-25T08:58:33.173Z"
+   "fetched": "2026-12-25T16:33:26.675Z"
   },
   {
    "id": "cot-spx",
@@ -92,7 +92,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-25T08:58:33.173Z"
+   "fetched": "2026-12-25T16:33:26.675Z"
   },
   {
    "id": "cot-btc",
@@ -111,7 +111,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-25T08:58:33.173Z"
+   "fetched": "2026-12-25T16:33:26.675Z"
   },
   {
    "id": "cot-eur",
@@ -130,7 +130,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-25T08:58:33.173Z"
+   "fetched": "2026-12-25T16:33:26.675Z"
   },
   {
    "id": "cot-jpy",
@@ -149,7 +149,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-25T08:58:33.173Z"
+   "fetched": "2026-12-25T16:33:26.675Z"
   },
   {
    "id": "cot-gbp",
@@ -168,7 +168,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-25T08:58:33.173Z"
+   "fetched": "2026-12-25T16:33:26.675Z"
   },
   {
    "id": "cot-oil",
@@ -187,7 +187,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-25T08:58:33.173Z"
+   "fetched": "2026-12-25T16:33:26.675Z"
   },
   {
    "id": "cot-silver",
@@ -206,7 +206,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-25T08:58:33.173Z"
+   "fetched": "2026-12-25T16:33:26.675Z"
   },
   {
    "id": "cot-gold",
@@ -225,7 +225,7 @@
    "source": "CFTC — Commitments of Traders",
    "sourceUrl": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
    "src": "cftc",
-   "fetched": "2026-12-25T08:58:33.173Z"
+   "fetched": "2026-12-25T16:33:26.675Z"
   }
  ],
  "banks": [
@@ -424,10 +424,10 @@
    "label": "البيتكوين",
    "unit": "$",
    "date": "2026-12-25",
-   "close": 50068.0508,
+   "close": 49422.4609,
    "prev": 49187.4961,
-   "chg": 1.79,
-   "wk": 7.89,
+   "chg": 0.48,
+   "wk": 6.5,
    "source": "Yahoo Finance",
    "sourceUrl": "https://finance.yahoo.com/quote/BTC-USD"
   }
