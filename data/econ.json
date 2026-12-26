@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:20:53.991Z",
+ "updated": "2026-12-26T20:51:19.467Z",
  "sources": {
   "bls": {
    "status": "ok",
@@ -19,14 +19,14 @@
   },
   "banks": {
    "status": "ok",
-   "ok": "2026-12-26T16:20:53.991Z",
+   "ok": "2026-12-26T20:51:19.467Z",
    "n": 3
   },
   "markets": {
    "status": "ok",
-   "ok": "2026-12-26T16:20:53.991Z",
+   "ok": "2026-12-26T20:51:19.467Z",
    "n": 8,
-   "error": "stooq: fetch failed"
+   "error": "stooq 403: <meta charset=utf-8><title>Stooq</title><center style=font-f"
   }
  },
  "items": [
@@ -424,10 +424,10 @@
    "label": "البيتكوين",
    "unit": "$",
    "date": "2026-12-26",
-   "close": 49366.8008,
+   "close": 49385.0391,
    "prev": 49856.1289,
-   "chg": -0.98,
-   "wk": 9.74,
+   "chg": -0.94,
+   "wk": 9.78,
    "source": "Yahoo Finance",
    "sourceUrl": "https://finance.yahoo.com/quote/BTC-USD"
   }
