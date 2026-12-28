@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T06:19:26.845Z",
+ "generatedAt": "2026-12-28T17:44:08.237Z",
  "health": [
   {
    "source": "ICIJ",
@@ -28,6 +28,24 @@
   }
  ],
  "items": [
+  {
+   "source": "ProPublica",
+   "category": "تحقيقات",
+   "title": "David Ortiz Claims He Was a Victim in Partnership That Made Him Millions",
+   "url": "https://www.propublica.org/article/david-ortiz-interview-dominican-baseball-santo-caraballo",
+   "summary": "The post David Ortiz Claims He Was a Victim in Partnership That Made Him Millions appeared first on ProPublica .",
+   "published": "2026-12-28T11:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "ProPublica",
+   "category": "تحقيقات",
+   "title": "Trump Promised to “Take Good Care” of Veterans. My Investigation at a VA Hospital Shows Otherwise.",
+   "url": "https://www.propublica.org/article/va-hospital-staff-shortages-propublica-investigation",
+   "summary": "The post Trump Promised to “Take Good Care” of Veterans. My Investigation at a VA Hospital Shows Otherwise. appeared first on ProPublica .",
+   "published": "2026-12-28T10:00:00.000Z",
+   "deadline": null
+  },
   {
    "source": "Federal Register",
    "category": "وثائق",
