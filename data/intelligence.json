@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T09:29:31.554Z",
+ "generatedAt": "2026-12-29T17:57:35.473Z",
  "health": [
   {
    "source": "ICIJ",
@@ -28,6 +28,33 @@
   }
  ],
  "items": [
+  {
+   "source": "ProPublica",
+   "category": "تحقيقات",
+   "title": "Life After Dilley: A Mom and Her Daughter Spent 50 Days in Detention. Once Home, They Still Didn’t Feel Free.",
+   "url": "https://www.propublica.org/article/life-after-dilley-ariana-velasquez",
+   "summary": "The post Life After Dilley: A Mom and Her Daughter Spent 50 Days in Detention. Once Home, They Still Didn’t Feel Free. appeared first on ProPublica .",
+   "published": "2026-12-29T11:00:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "ProPublica",
+   "category": "تحقيقات",
+   "title": "Some Parents Are Rejecting the Vitamin K Shot and Choosing Unapproved Drops. We Tested Them.",
+   "url": "https://www.propublica.org/article/vitamin-k-drops-testing",
+   "summary": "The post Some Parents Are Rejecting the Vitamin K Shot and Choosing Unapproved Drops. We Tested Them. appeared first on ProPublica .",
+   "published": "2026-12-29T10:30:00.000Z",
+   "deadline": null
+  },
+  {
+   "source": "ProPublica",
+   "category": "تحقيقات",
+   "title": "10 Stories Behind Our Journalism This Year",
+   "url": "https://www.propublica.org/article/propublica-saturday-story-newsletter-round-up",
+   "summary": "The post 10 Stories Behind Our Journalism This Year appeared first on ProPublica .",
+   "published": "2026-12-29T10:00:00.000Z",
+   "deadline": null
+  },
   {
    "source": "ProPublica",
    "category": "تحقيقات",
