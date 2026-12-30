@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T06:14:50.831Z",
+ "generatedAt": "2026-12-30T14:19:36.738Z",
  "health": [
   {
    "source": "ICIJ",
@@ -23,11 +23,20 @@
   },
   {
    "source": "Contracts Finder UK",
-   "count": 0,
-   "status": "error"
+   "count": 100,
+   "status": "ok"
   }
  ],
  "items": [
+  {
+   "source": "ProPublica",
+   "category": "تحقيقات",
+   "title": "A Private School Network Created Its Own Accreditor. It’s Now Unlocked Millions in Taxpayer Dollars.",
+   "url": "https://www.propublica.org/article/private-schools-accreditation-conflicts-acton-academies",
+   "summary": "The post A Private School Network Created Its Own Accreditor. It’s Now Unlocked Millions in Taxpayer Dollars. appeared first on ProPublica .",
+   "published": "2026-12-30T11:00:00.000Z",
+   "deadline": null
+  },
   {
    "source": "ProPublica",
    "category": "تحقيقات",
