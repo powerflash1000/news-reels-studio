@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T02:38:29.968Z",
+ "generatedAt": "2026-12-31T10:47:13.904Z",
  "health": [
   {
    "source": "ICIJ",
@@ -28,6 +28,15 @@
   }
  ],
  "items": [
+  {
+   "source": "ProPublica",
+   "category": "تحقيقات",
+   "title": "I Investigated Child Deaths in a Faith-Healing Sect. Oregon Offers One Way to Prevent Them.",
+   "url": "https://www.propublica.org/article/faith-healing-child-deaths-oregon-idaho",
+   "summary": "The post I Investigated Child Deaths in a Faith-Healing Sect. Oregon Offers One Way to Prevent Them. appeared first on ProPublica .",
+   "published": "2026-12-31T10:00:00.000Z",
+   "deadline": null
+  },
   {
    "source": "The Black Vault",
    "category": "وثائق",
