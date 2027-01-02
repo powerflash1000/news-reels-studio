@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:43:53.952Z",
+ "updated": "2027-01-02T03:27:27.069Z",
  "sources": {
   "bls": {
    "status": "ok",
@@ -19,12 +19,12 @@
   },
   "banks": {
    "status": "ok",
-   "ok": "2027-01-01T22:43:53.952Z",
+   "ok": "2027-01-02T03:27:27.069Z",
    "n": 3
   },
   "markets": {
    "status": "ok",
-   "ok": "2027-01-01T22:43:53.952Z",
+   "ok": "2027-01-02T03:27:27.069Z",
    "n": 8,
    "error": "stooq 403: <meta charset=utf-8><title>Stooq</title><center style=font-f"
   }
@@ -387,11 +387,11 @@
    "s": "eurusd",
    "label": "اليورو/دولار",
    "unit": "",
-   "date": "2027-01-01",
-   "close": 1.0544,
-   "prev": 1.0597,
-   "chg": -0.5,
-   "wk": -1.22,
+   "date": "2026-12-31",
+   "close": 1.0597,
+   "prev": 1.0629,
+   "chg": -0.3,
+   "wk": -0.99,
    "source": "Yahoo Finance",
    "sourceUrl": "https://finance.yahoo.com/quote/EURUSD%3DX"
   },
@@ -423,11 +423,11 @@
    "s": "btcusd",
    "label": "البيتكوين",
    "unit": "$",
-   "date": "2027-01-01",
-   "close": 47407.2891,
+   "date": "2027-01-02",
+   "close": 47261.5117,
    "prev": 49323.1875,
-   "chg": -3.88,
-   "wk": -3.72,
+   "chg": -4.18,
+   "wk": -4.01,
    "source": "Yahoo Finance",
    "sourceUrl": "https://finance.yahoo.com/quote/BTC-USD"
   }
